@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-16",
-  "updated_at": "2026-12-16T11:24:41.585164+09:00",
+  "date": "2026-12-17",
+  "updated_at": "2026-12-17T08:28:09.690480+09:00",
   "ai_summarized": false,
   "count": 24,
   "cards": [
@@ -8,60 +8,60 @@
       "id": "ainews-0",
       "category": "ainews",
       "source": "AI타임스",
-      "title": "오픈AI, 완전한 RSI 추진 않기로...\"인간 이해 못 따라가면 중단\"",
-      "original_title": "오픈AI, 완전한 RSI 추진 않기로...\"인간 이해 못 따라가면 중단\"",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218495",
-      "image_url": "https://cdn.aitimes.com/news/photo/202612/218495_223138_4225.png",
-      "easy_explain": "RSI는 AI가 사람 도움 없이 스스로 더 똑똑한 다음 세대 AI를 만들어내는 기술을 말해요. AI 모델은 방대한 글·이미지·코드를 학습해 사람처럼 이해하고 만들어내는 인공지능 두뇌를 말해요.",
+      "title": "[12월16일] 마침내 '자비스'가 등장했다는 말이 나오는 이유",
+      "original_title": "[12월16일] 마침내 '자비스'가 등장했다는 말이 나오는 이유",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218500",
+      "image_url": "https://cdn.aitimes.com/news/photo/202612/218500_223143_187.png",
+      "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요.",
       "how_to_use": [],
       "metrics": [],
       "summary_lines": [
-        "오픈AI가 인간의 개입 없이 AI가 차세대 AI를 개발하는 '완전한 재귀적 자기개선(Full RSI)'을 추진하지 않겠다고 선언했다.",
-        "최근 앤트로픽이 RSI에 속도 제한을 도입한 데 이어, 오픈AI도 인간의 이해와 검증 능력을 AI 개발 속도의 기준으로 제시했다.",
-        "오픈AI는 14일(현지시간) 공식 블로그에 ' 초지능 시대에 인간의 이해 능력 보존(Preserving human understanding in the age of superintelligence) '이라는 글을 게재했다."
+        "AI 에이전트가 본격적으로 등장한 이후 지난 몇년간 영화 '아이언맨'의 AI 비서 '자비스(JARVIS)'는 완성형 에이전트의 상징과도 같았습니다.",
+        "사람의 말을 알아듣고 자연스럽게 대화를 나누는 것은 물론, 사람이 보고 있는 것을 이해하고 외부에서 필요한 정보를 찾아 업무까지 처리합니다.",
+        "일일이 지시하지 않아도 상황을 파악해 필요한 일을 알아서 진행합니다."
       ],
-      "one_liner": "오픈AI가 인간의 개입 없이 AI가 차세대 AI를 개발하는 '완전한 재귀적 자기개선(Full RSI)'을 추진하지 않겠다고 선언했다.",
+      "one_liner": "AI 에이전트가 본격적으로 등장한 이후 지난 몇년간 영화 '아이언맨'의 AI 비서 '자비스(JARVIS)'는 완성형 에이전트의 상징과도 같았습니다.",
       "tags": [
         "AI타임스"
       ],
       "importance": 4,
-      "published_at": "2026-12-16T18:40:16+09:00"
+      "published_at": "2026-12-17T16:00:00+09:00"
     },
     {
       "id": "library-1",
       "category": "library",
       "source": "MCP · 라이브러리",
-      "title": "affaan-m/ECC — 에이전트 하네스 성능 최적화 시스템입니다. Claude Code, Codex, Opencode, Cursor 등을 위한 기술, 본능, 기억력, 보안 및 연구 우선 개발.",
-      "original_title": "affaan-m/ECC — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "url": "https://github.com/affaan-m/ECC",
-      "image_url": "https://opengraph.githubassets.com/1/affaan-m/ECC",
-      "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요. 보안·취약점 소식은 해커가 노릴 수 있는 프로그램의 빈틈을 미리 막거나 사고를 분석하는 내용이에요.",
+      "title": "NousResearch/hermes-agent — 당신과 함께 성장하는 에이전트",
+      "original_title": "NousResearch/hermes-agent — The agent that grows with you",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "image_url": "https://opengraph.githubassets.com/1/NousResearch/hermes-agent",
+      "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요. 오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요.",
       "how_to_use": [
-        "저장소 복제: `git clone https://github.com/affaan-m/ECC.git`",
-        "폴더로 이동 후 `npm install` (또는 `pnpm install`)을 실행해 의존성을 설치합니다.",
-        "자세한 설정 옵션과 예제는 하단 '원문 보기'(https://github.com/affaan-m/ECC)에서 확인하세요."
+        "저장소 복제: `git clone https://github.com/NousResearch/hermes-agent.git`",
+        "폴더로 이동 후 가상환경에서 `pip install -r requirements.txt` 또는 `uv sync`로 패키지를 설치합니다.",
+        "자세한 설정 옵션과 예제는 하단 '원문 보기'(https://github.com/NousResearch/hermes-agent)에서 확인하세요."
       ],
       "metrics": [
         {
           "label": "GitHub 스타",
-          "value": "⭐ 323.5k"
+          "value": "⭐ 273.5k"
         },
         {
           "label": "주요 언어",
-          "value": "JavaScript"
+          "value": "Python"
         }
       ],
       "summary_lines": [
-        "에이전트 하네스 성능 최적화 시스템.",
-        "Claude Code, Codex, Opencode, Cursor 등을 위한 기술, 본능, 기억력, 보안 및 연구 우선 개발.",
-        "현재 323,538개의 스타와 47,322개의 포크를 기록 중인 오픈소스 프로젝트입니다."
+        "당신과 함께 성장하는 에이전트",
+        "현재 273,542개의 스타와 62,470개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
+        "관련 분야: ai, ai-agent, ai-agents, anthropic."
       ],
-      "one_liner": "에이전트 하네스 성능 최적화 시스템.",
+      "one_liner": "당신과 함께 성장하는 에이전트",
       "tags": [
         "MCP · 라이브러리"
       ],
       "importance": 4,
-      "published_at": "2026-12-16T11:19:49+09:00"
+      "published_at": "2026-12-17T08:27:02+09:00"
     },
     {
       "id": "github-2",
@@ -80,7 +80,7 @@
       "metrics": [
         {
           "label": "GitHub 스타",
-          "value": "⭐ 14.0k"
+          "value": "⭐ 14.7k"
         },
         {
           "label": "주요 언어",
@@ -88,100 +88,325 @@
         }
       ],
       "summary_lines": [
-        "현재 14,042개의 스타와 1,553개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
+        "현재 14,730개의 스타와 1,642개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
         "관련 분야: android, ios, virtual-machine."
       ],
-      "one_liner": "현재 14,042개의 스타와 1,553개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
+      "one_liner": "현재 14,730개의 스타와 1,642개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
       "tags": [
         "GitHub 급상승"
       ],
       "importance": 4,
-      "published_at": "2026-12-16T11:11:50+09:00"
+      "published_at": "2026-12-17T08:11:26+09:00"
     },
     {
       "id": "tech-3",
       "category": "tech",
       "source": "긱뉴스",
-      "title": "Show GN: 러스트로 크로미움을 변환하는 프로젝트",
-      "original_title": "Show GN: 러스트로 크로미움을 변환하는 프로젝트",
-      "url": "https://news.hada.io/topic?id=39093&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "image_url": "",
-      "easy_explain": "AI 모델은 방대한 글·이미지·코드를 학습해 사람처럼 이해하고 만들어내는 인공지능 두뇌를 말해요.",
+      "title": "Gemini Live 1과 Gemini Live Duplex 1 - 다국어 음성 에이전트용 모델과 전이중 영상 대화 모델",
+      "original_title": "Gemini Live 1과 Gemini Live Duplex 1 - 다국어 음성 에이전트용 모델과 전이중 영상 대화 모델",
+      "url": "https://news.hada.io/topic?id=39142&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "image_url": "https://social.news.hada.io/topic/39142/pa42699ef7bcd11cdd5242a9d8be5218",
+      "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요. AI 모델은 방대한 글·이미지·코드를 학습해 사람처럼 이해하고 만들어내는 인공지능 두뇌를 말해요.",
       "how_to_use": [],
       "metrics": [],
       "summary_lines": [
-        "기존 브라우저들의 과도한 메모리 점유율과 불필요한 백그라운드 AI/추적 기능을 덜어내기 위해 만든 크로미움 포크를 공개합니다.",
-        "메모리 & 리소스 다이어트: V8 semi-space 축소(32MB → 16MB), bfcache 페이지 제한(6 → 2), Warm spare renderer 및 온디바이스 AI 모델 비활성화",
-        "Chromium 내장 Rust 기능 활성화: RustyJpegFeature, HttpChunkedDecoderInRust, RustBrotliInNet, PdfEnableFontations 등 메모리 안전한 Rust 구현체 기본 활성화"
+        "Google이 실시간 음성 및 영상 대화 모델로 70개 이상 언어를 지원하는 Gemini Live 1 과 주로 영어에 최적화한 Gemini Live Duplex 1 을 공개함",
+        "Gemini Live Duplex 1은 전이중(full-duplex) 방식 으로 말하는 동안에도 사용자 음성과 영상을 계속 처리해, 대화 흐름을 끊지 않고 맞장구를 치거나 중간에 끼어들 수 있음",
+        "Artificial Analysis Speech-to-Speech Index에서 Gemini Live Duplex 1은 종합 1위 , Gemini Live 1은 3위를 기록함"
       ],
-      "one_liner": "기존 브라우저들의 과도한 메모리 점유율과 불필요한 백그라운드 AI/추적 기능을 덜어내기 위해 만든 크로미움 포크를 공개합니다.",
+      "one_liner": "Google이 실시간 음성 및 영상 대화 모델로 70개 이상 언어를 지원하는 Gemini Live 1 과 주로 영어에 최적화한 Gemini Live Duplex 1 을 공개함",
       "tags": [
         "긱뉴스"
       ],
       "importance": 3,
-      "published_at": "2026-12-16T11:02:18+09:00"
+      "published_at": "2026-12-17T07:47:04+09:00"
     },
     {
       "id": "ainews-4",
       "category": "ainews",
       "source": "테크크런치 AI",
-      "title": "Allstate는 마침내 AI 기반 사이버 공격으로 인해 대규모 기술 중단이 발생했음을 인정했습니다.",
-      "original_title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?resize=1200,628",
-      "easy_explain": "보안·취약점 소식은 해커가 노릴 수 있는 프로그램의 빈틈을 미리 막거나 사고를 분석하는 내용이에요.",
+      "title": "구글, 최초의 프론티어 전용 사이버 모델인 티타늄 출시",
+      "original_title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/06/gemini-app-GettyImages-2276204472.jpg?w=1024",
+      "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요. 보안·취약점 소식은 해커가 노릴 수 있는 프로그램의 빈틈을 미리 막거나 사고를 분석하는 내용이에요.",
       "how_to_use": [],
       "metrics": [],
       "summary_lines": [
-        "“2026년 11월 18일부터 Allstate Corporation은 기술 환경에서 의심스러운 활동 기간을 식별했습니다.”라고 서류에 설명되어 있습니다.",
-        "올스테이트(Allstate) 웹사이트가 더 이상 고객에게 서비스를 제공할 수 없게 되면서 미국 추수감사절 연휴를 앞두고 중단 사태가 대중의 주목을 끌었습니다.",
-        "회사 측은 아직 알려지지 않은 '사건의 전체 범위, 성격, 영향'을 조사 중이라고 밝혔습니다."
+        "구글은 수요일 블로그 게시물을 통해 “공격자들이 사이버 공격을 자동화하기 위해 에이전트를 사용하기 시작하면서 표준 방어만으로는 더 이상 충분하지 않다”고 밝혔습니다.",
+        "\"Titanium은 범용 모델이 안전하게 제공할 수 있는 수준을 뛰어넘어 가장 까다로운 보안 테스트 워크플로 전반에 걸쳐 엔드투엔드 최전선 성능을 제공하도록 제작되었습니다.\"",
+        "티타늄은 10월 말에 출시된 Google의 최신 프론티어 모델인 Gemini 4 Carbon을 따릅니다."
       ],
-      "one_liner": "“2026년 11월 18일부터 Allstate Corporation은 기술 환경에서 의심스러운 활동 기간을 식별했습니다.”라고 서류에 설명되어 있습니다.",
+      "one_liner": "구글은 수요일 블로그 게시물을 통해 “공격자들이 사이버 공격을 자동화하기 위해 에이전트를 사용하기 시작하면서 표준 방어만으로는 더 이상 충분하지 않다”고 밝혔습니다.",
       "tags": [
         "테크크런치 AI"
       ],
       "importance": 3,
-      "published_at": "2026-12-16T08:48:41+09:00"
+      "published_at": "2026-12-17T07:01:11+09:00"
     },
     {
       "id": "library-5",
       "category": "library",
       "source": "MCP · 라이브러리",
-      "title": "NousResearch/hermes-agent — 당신과 함께 성장하는 에이전트",
-      "original_title": "NousResearch/hermes-agent — The agent that grows with you",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "image_url": "https://opengraph.githubassets.com/1/NousResearch/hermes-agent",
+      "title": "obra/superpowers — 작동하는 에이전트 기술 프레임워크 및 소프트웨어 개발 방법론입니다.",
+      "original_title": "obra/superpowers — An agentic skills framework & software development methodology that works.",
+      "url": "https://github.com/obra/superpowers",
+      "image_url": "https://opengraph.githubassets.com/1/obra/superpowers",
       "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요. 오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요.",
       "how_to_use": [
-        "저장소 복제: `git clone https://github.com/NousResearch/hermes-agent.git`",
-        "폴더로 이동 후 가상환경에서 `pip install -r requirements.txt` 또는 `uv sync`로 패키지를 설치합니다.",
-        "자세한 설정 옵션과 예제는 하단 '원문 보기'(https://github.com/NousResearch/hermes-agent)에서 확인하세요."
+        "저장소 복제: `git clone https://github.com/obra/superpowers.git`",
+        "GitHub 저장소의 README 안내에 따라 설치 및 실행 명령을 따라 합니다.",
+        "자세한 설정 옵션과 예제는 하단 '원문 보기'(https://github.com/obra/superpowers)에서 확인하세요."
       ],
       "metrics": [
         {
           "label": "GitHub 스타",
-          "value": "⭐ 273.1k"
+          "value": "⭐ 339.2k"
         },
         {
           "label": "주요 언어",
-          "value": "Python"
+          "value": "Shell"
         }
       ],
       "summary_lines": [
-        "당신과 함께 성장하는 에이전트",
-        "현재 273,064개의 스타와 62,574개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
-        "관련 분야: ai, ai-agent, ai-agents, anthropic."
+        "효과적인 에이전트 기술 프레임워크 및 소프트웨어 개발 방법론.",
+        "현재 339,195개의 스타와 30,254개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
+        "관련 분야: ai, brainstorming, coding, obra."
       ],
-      "one_liner": "당신과 함께 성장하는 에이전트",
+      "one_liner": "효과적인 에이전트 기술 프레임워크 및 소프트웨어 개발 방법론.",
       "tags": [
         "MCP · 라이브러리"
       ],
       "importance": 3,
-      "published_at": "2026-12-16T11:16:19+09:00"
+      "published_at": "2026-12-17T03:56:55+09:00"
     },
     {
       "id": "github-6",
+      "category": "github",
+      "source": "GitHub 블로그",
+      "title": "평가판을 사용하여 GitHub Copilot을 더욱 효과적으로 만드는 방법",
+      "original_title": "How to use evals to make GitHub Copilot more effective",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "image_url": "https://blog.github.com/media/blog/how-to-use-evals-to-make-github-copilot-more-effective/header.png",
+      "easy_explain": "오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요. AI 모델은 방대한 글·이미지·코드를 학습해 사람처럼 이해하고 만들어내는 인공지능 두뇌를 말해요.",
+      "how_to_use": [
+        "하단 '원문 보기'에서 공식 문서나 설치 명령어를 확인합니다.",
+        "로컬 테스트 환경에서 예제 코드를 먼저 실행해 본 뒤 내 프로젝트에 적용하세요."
+      ],
+      "metrics": [],
+      "summary_lines": [
+        "이 단계별 가이드는 매일 사용하는 기술을 익히고 향상시키는 데 도움이 될 것입니다.",
+        "기술을 사용하여 GitHub Copilot이 반복 작업을 처리하도록 합니다.",
+        "하지만 기술이 실제로 다양한 입력과 다양한 모델을 사용하여 작업의 모든 부분을 제대로 수행하는지 어떻게 알 수 있습니까?"
+      ],
+      "one_liner": "이 단계별 가이드는 매일 사용하는 기술을 익히고 향상시키는 데 도움이 될 것입니다.",
+      "tags": [
+        "GitHub 블로그"
+      ],
+      "importance": 3,
+      "published_at": "2026-12-17T02:31:44+09:00"
+    },
+    {
+      "id": "tech-7",
+      "category": "tech",
+      "source": "AWS AI/ML",
+      "title": "AWS Quick and Listen Labs를 사용하여 상담적인 고객 조사 워크플로 구축",
+      "original_title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
+      "image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/15/ML-22300-featured-image-1121x630.png",
+      "easy_explain": "MCP는 AI가 내 파일·앱·외부 도구를 직접 연결해 쓸 수 있게 해주는 '공용 어댑터' 같은 기술이에요. AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요.",
+      "how_to_use": [
+        "AWS 콘솔(Bedrock / SageMaker 등 해당 서비스)에 접속해 리전을 선택합니다.",
+        "공식 블로그의 아키텍처 예시와 샘플 코드를 참고해 테스트 환경에 먼저 적용해 보세요."
+      ],
+      "metrics": [],
+      "summary_lines": [
+        "Listen Labs MCP 서버를 AWS Quick에 연결하면 한 번의 대화로 목표부터 결과까지 고객 조사를 실행할 수 있습니다."
+      ],
+      "one_liner": "Listen Labs MCP 서버를 AWS Quick에 연결하면 한 번의 대화로 목표부터 결과까지 고객 조사를 실행할 수 있습니다.",
+      "tags": [
+        "AWS AI/ML"
+      ],
+      "importance": 3,
+      "published_at": "2026-12-17T05:36:31+09:00"
+    },
+    {
+      "id": "ainews-8",
+      "category": "ainews",
+      "source": "더버지 AI",
+      "title": "구글, 학교에서 AI 요약 검색을 허용하도록 강제할 계획",
+      "original_title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+      "easy_explain": "지금 AI 업계에서 가장 주목받는 핵심 흐름과 변화를 한눈에 짚어주는 소식이에요.",
+      "how_to_use": [],
+      "metrics": [],
+      "summary_lines": [
+        "홈페이지 The Verge The Verge 로고.",
+        "햄버거 탐색 버튼",
+        "더버지 더버지 로고."
+      ],
+      "one_liner": "홈페이지 The Verge The Verge 로고.",
+      "tags": [
+        "더버지 AI"
+      ],
+      "importance": 3,
+      "published_at": "2026-12-17T05:13:54+09:00"
+    },
+    {
+      "id": "library-9",
+      "category": "library",
+      "source": "MCP · 라이브러리",
+      "title": "mattpocock/skills — 실제 엔지니어를 위한 기술. 내 .agents 디렉토리에서 바로.",
+      "original_title": "mattpocock/skills — Skills for Real Engineers. Straight from my .agents directory.",
+      "url": "https://github.com/mattpocock/skills",
+      "image_url": "https://opengraph.githubassets.com/1/mattpocock/skills",
+      "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요. 오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요.",
+      "how_to_use": [
+        "저장소 복제: `git clone https://github.com/mattpocock/skills.git`",
+        "GitHub 저장소의 README 안내에 따라 설치 및 실행 명령을 따라 합니다.",
+        "자세한 설정 옵션과 예제는 하단 '원문 보기'(https://github.com/mattpocock/skills)에서 확인하세요."
+      ],
+      "metrics": [
+        {
+          "label": "GitHub 스타",
+          "value": "⭐ 349.5k"
+        },
+        {
+          "label": "주요 언어",
+          "value": "Shell"
+        }
+      ],
+      "summary_lines": [
+        "실제 엔지니어를 위한 기술.",
+        "내 .agents 디렉토리에서 바로.",
+        "현재 349,541개의 스타와 29,681개의 포크를 기록 중인 오픈소스 프로젝트입니다."
+      ],
+      "one_liner": "실제 엔지니어를 위한 기술.",
+      "tags": [
+        "MCP · 라이브러리"
+      ],
+      "importance": 3,
+      "published_at": "2026-12-16T17:07:36+09:00"
+    },
+    {
+      "id": "github-10",
+      "category": "github",
+      "source": "GitHub 급상승",
+      "title": "nvdriver/nvdriver — 재고 580/620 CUDA, NVML, Vulkan 및 DRM/KMS 호환성을 갖춘 NVIDIA GPU(Maxwell ~ Blackwell)용 클린룸 Rust Linux 커널 드라이버",
+      "original_title": "nvdriver/nvdriver — Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
+      "url": "https://github.com/nvdriver/nvdriver",
+      "image_url": "https://opengraph.githubassets.com/1/nvdriver/nvdriver",
+      "easy_explain": "엔비디아(GPU)는 AI를 학습시키고 빠르게 돌리는 데 꼭 필요한 'AI 전용 엔진 칩'을 만드는 핵심 회사예요. 오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요.",
+      "how_to_use": [
+        "저장소 복제: `git clone https://github.com/nvdriver/nvdriver.git`",
+        "GitHub 릴리즈(Releases) 페이지에서 내 운영체제용 실행 파일을 내려받거나 소스에서 빌드합니다.",
+        "자세한 설정 옵션과 예제는 하단 '원문 보기'(https://github.com/nvdriver/nvdriver)에서 확인하세요."
+      ],
+      "metrics": [
+        {
+          "label": "GitHub 스타",
+          "value": "⭐ 9.1k"
+        },
+        {
+          "label": "주요 언어",
+          "value": "Rust"
+        }
+      ],
+      "summary_lines": [
+        "기본 580/620 CUDA, NVML, Vulkan 및 DRM/KMS 호환성을 갖춘 NVIDIA GPU(Maxwell ~ Blackwell)용 클린룸 Rust Linux 커널 드라이버",
+        "현재 9,139개의 스타와 1,143개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
+        "관련 분야: cuda, drm, gpu-driver, linux-kernel."
+      ],
+      "one_liner": "기본 580/620 CUDA, NVML, Vulkan 및 DRM/KMS 호환성을 갖춘 NVIDIA GPU(Maxwell ~ Blackwell)용 클린룸 Rust Linux 커널 드라이버",
+      "tags": [
+        "GitHub 급상승"
+      ],
+      "importance": 3,
+      "published_at": "2026-12-17T07:18:06+09:00"
+    },
+    {
+      "id": "tech-11",
+      "category": "tech",
+      "source": "Google AI",
+      "title": "Gemini Titanium으로 첨단 사이버 방어 발전",
+      "original_title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp",
+      "easy_explain": "보안·취약점 소식은 해커가 노릴 수 있는 프로그램의 빈틈을 미리 막거나 사고를 분석하는 내용이에요. AI 모델은 방대한 글·이미지·코드를 학습해 사람처럼 이해하고 만들어내는 인공지능 두뇌를 말해요.",
+      "how_to_use": [],
+      "metrics": [],
+      "summary_lines": [
+        "Google은 취약점 발견, 패치 적용, 레드팀 구성을 위한 최첨단 사이버 보안 모델인 Gemini Titanium을 출시합니다."
+      ],
+      "one_liner": "Google은 취약점 발견, 패치 적용, 레드팀 구성을 위한 최첨단 사이버 보안 모델인 Gemini Titanium을 출시합니다.",
+      "tags": [
+        "Google AI"
+      ],
+      "importance": 3,
+      "published_at": "2026-12-17T01:00:00+09:00"
+    },
+    {
+      "id": "ainews-12",
+      "category": "ainews",
+      "source": "허깅페이스",
+      "title": "포옹 얼굴 메모 시리즈",
+      "original_title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "image_url": "https://cdn-uploads.huggingface.co/production/uploads/69e4f82040d9346df5107200/n5Q0fFQLJjq-wA6Sfpd6g.png",
+      "easy_explain": "지금 AI 업계에서 가장 주목받는 핵심 흐름과 변화를 한눈에 짚어주는 소식이에요.",
+      "how_to_use": [],
+      "metrics": [],
+      "summary_lines": [
+        "브리짓 투시낭",
+        ":마지막 자식]:mb-0\">",
+        "오픈 소스 커뮤니티는 역사적으로 분산되어 있으며 다양한 기여자, 의견 및 목소리가 있습니다."
+      ],
+      "one_liner": "브리짓 투시낭",
+      "tags": [
+        "허깅페이스"
+      ],
+      "importance": 3,
+      "published_at": "2026-12-16T21:20:44+09:00"
+    },
+    {
+      "id": "library-13",
+      "category": "library",
+      "source": "MCP · 라이브러리",
+      "title": "affaan-m/ECC — 에이전트 하네스 성능 최적화 시스템입니다. Claude Code, Codex, Opencode, Cursor 등을 위한 기술, 본능, 기억력, 보안 및 연구 우선 개발.",
+      "original_title": "affaan-m/ECC — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "url": "https://github.com/affaan-m/ECC",
+      "image_url": "https://opengraph.githubassets.com/1/affaan-m/ECC",
+      "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요. 보안·취약점 소식은 해커가 노릴 수 있는 프로그램의 빈틈을 미리 막거나 사고를 분석하는 내용이에요.",
+      "how_to_use": [
+        "저장소 복제: `git clone https://github.com/affaan-m/ECC.git`",
+        "폴더로 이동 후 `npm install` (또는 `pnpm install`)을 실행해 의존성을 설치합니다.",
+        "자세한 설정 옵션과 예제는 하단 '원문 보기'(https://github.com/affaan-m/ECC)에서 확인하세요."
+      ],
+      "metrics": [
+        {
+          "label": "GitHub 스타",
+          "value": "⭐ 323.9k"
+        },
+        {
+          "label": "주요 언어",
+          "value": "JavaScript"
+        }
+      ],
+      "summary_lines": [
+        "에이전트 하네스 성능 최적화 시스템.",
+        "Claude Code, Codex, Opencode, Cursor 등을 위한 기술, 본능, 기억력, 보안 및 연구 우선 개발.",
+        "현재 323,933개의 스타와 47,378개의 포크를 기록 중인 오픈소스 프로젝트입니다."
+      ],
+      "one_liner": "에이전트 하네스 성능 최적화 시스템.",
+      "tags": [
+        "MCP · 라이브러리"
+      ],
+      "importance": 3,
+      "published_at": "2026-12-16T11:51:03+09:00"
+    },
+    {
+      "id": "github-14",
       "category": "github",
       "source": "GitHub 블로그",
       "title": "GitHub Copilot Fusion이 코딩 에이전트 작업에서 에너지를 절약하는 방법",
@@ -212,234 +437,6 @@
       "published_at": "2026-12-16T01:00:00+09:00"
     },
     {
-      "id": "tech-7",
-      "category": "tech",
-      "source": "AWS AI/ML",
-      "title": "Churchill Downs가 Amazon Bedrock의 Derby 규모를 위해 Paddock PRO를 준비한 방법",
-      "original_title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
-      "image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/11/ML-22525-featured-image-1121x630.png",
-      "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요. AWS는 내 컴퓨터 대신 인터넷 너머의 초대형 서버를 빌려 AI 서비스를 쉽게 만들고 운영하게 해주는 플랫폼이에요.",
-      "how_to_use": [],
-      "metrics": [],
-      "summary_lines": [
-        "Churchill Downs는 Kentucky Derby 규모를 위해 Amazon Bedrock의 에이전트 AI 베팅 도우미인 Paddock PRO를 준비했습니다."
-      ],
-      "one_liner": "Churchill Downs는 Kentucky Derby 규모를 위해 Amazon Bedrock의 에이전트 AI 베팅 도우미인 Paddock PRO를 준비했습니다.",
-      "tags": [
-        "AWS AI/ML"
-      ],
-      "importance": 3,
-      "published_at": "2026-12-16T05:43:18+09:00"
-    },
-    {
-      "id": "ainews-8",
-      "category": "ainews",
-      "source": "더버지 AI",
-      "title": "Gemini의 컴퓨터 사용은 이제 Mac에서 무료입니다",
-      "original_title": "Gemini’s computer use is now free on Mac",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Gemini-for-MacOS.webp?quality=90&strip=all&crop=0,3.4199101935869,100,93.160179612826",
-      "easy_explain": "지금 AI 업계에서 가장 주목받는 핵심 흐름과 변화를 한눈에 짚어주는 소식이에요.",
-      "how_to_use": [],
-      "metrics": [],
-      "summary_lines": [
-        "홈페이지 The Verge The Verge 로고.",
-        "햄버거 탐색 버튼",
-        "더버지 더버지 로고."
-      ],
-      "one_liner": "홈페이지 The Verge The Verge 로고.",
-      "tags": [
-        "더버지 AI"
-      ],
-      "importance": 3,
-      "published_at": "2026-12-16T08:20:39+09:00"
-    },
-    {
-      "id": "library-9",
-      "category": "library",
-      "source": "MCP · 라이브러리",
-      "title": "obra/superpowers — 작동하는 에이전트 기술 프레임워크 및 소프트웨어 개발 방법론입니다.",
-      "original_title": "obra/superpowers — An agentic skills framework & software development methodology that works.",
-      "url": "https://github.com/obra/superpowers",
-      "image_url": "https://opengraph.githubassets.com/1/obra/superpowers",
-      "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요. 오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요.",
-      "how_to_use": [
-        "저장소 복제: `git clone https://github.com/obra/superpowers.git`",
-        "GitHub 저장소의 README 안내에 따라 설치 및 실행 명령을 따라 합니다.",
-        "자세한 설정 옵션과 예제는 하단 '원문 보기'(https://github.com/obra/superpowers)에서 확인하세요."
-      ],
-      "metrics": [
-        {
-          "label": "GitHub 스타",
-          "value": "⭐ 338.6k"
-        },
-        {
-          "label": "주요 언어",
-          "value": "Shell"
-        }
-      ],
-      "summary_lines": [
-        "효과적인 에이전트 기술 프레임워크 및 소프트웨어 개발 방법론.",
-        "현재 338,572개의 스타와 30,209개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
-        "관련 분야: ai, brainstorming, coding, obra."
-      ],
-      "one_liner": "효과적인 에이전트 기술 프레임워크 및 소프트웨어 개발 방법론.",
-      "tags": [
-        "MCP · 라이브러리"
-      ],
-      "importance": 3,
-      "published_at": "2026-12-16T08:21:03+09:00"
-    },
-    {
-      "id": "github-10",
-      "category": "github",
-      "source": "GitHub 급상승",
-      "title": "nvdriver/nvdriver — 재고 580/620 CUDA, NVML, Vulkan 및 DRM/KMS 호환성을 갖춘 NVIDIA GPU(Maxwell ~ Blackwell)용 클린룸 Rust Linux 커널 드라이버",
-      "original_title": "nvdriver/nvdriver — Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
-      "url": "https://github.com/nvdriver/nvdriver",
-      "image_url": "https://opengraph.githubassets.com/1/nvdriver/nvdriver",
-      "easy_explain": "엔비디아(GPU)는 AI를 학습시키고 빠르게 돌리는 데 꼭 필요한 'AI 전용 엔진 칩'을 만드는 핵심 회사예요. 오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요.",
-      "how_to_use": [
-        "저장소 복제: `git clone https://github.com/nvdriver/nvdriver.git`",
-        "GitHub 릴리즈(Releases) 페이지에서 내 운영체제용 실행 파일을 내려받거나 소스에서 빌드합니다.",
-        "자세한 설정 옵션과 예제는 하단 '원문 보기'(https://github.com/nvdriver/nvdriver)에서 확인하세요."
-      ],
-      "metrics": [
-        {
-          "label": "GitHub 스타",
-          "value": "⭐ 8.8k"
-        },
-        {
-          "label": "주요 언어",
-          "value": "Rust"
-        }
-      ],
-      "summary_lines": [
-        "기본 580/620 CUDA, NVML, Vulkan 및 DRM/KMS 호환성을 갖춘 NVIDIA GPU(Maxwell ~ Blackwell)용 클린룸 Rust Linux 커널 드라이버",
-        "현재 8,819개의 스타와 1,105개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
-        "관련 분야: cuda, drm, gpu-driver, linux-kernel."
-      ],
-      "one_liner": "기본 580/620 CUDA, NVML, Vulkan 및 DRM/KMS 호환성을 갖춘 NVIDIA GPU(Maxwell ~ Blackwell)용 클린룸 Rust Linux 커널 드라이버",
-      "tags": [
-        "GitHub 급상승"
-      ],
-      "importance": 3,
-      "published_at": "2026-12-16T11:08:52+09:00"
-    },
-    {
-      "id": "tech-11",
-      "category": "tech",
-      "source": "Google AI",
-      "title": "Google Flow의 더욱 유용한 크리에이티브 에이전트",
-      "original_title": "A more helpful creative agent in Google Flow",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp",
-      "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요.",
-      "how_to_use": [],
-      "metrics": [
-        {
-          "label": "사용하여",
-          "value": "60초"
-        }
-      ],
-      "summary_lines": [
-        "새로운 Google Flow 에이전트 미리보기를 사용하여 60초짜리 멀티샷 동영상을 만드세요.",
-        "샷을 계획하고, 영상을 생성하고, 음악을 믹싱하세요."
-      ],
-      "one_liner": "새로운 Google Flow 에이전트 미리보기를 사용하여 60초짜리 멀티샷 동영상을 만드세요.",
-      "tags": [
-        "Google AI"
-      ],
-      "importance": 3,
-      "published_at": "2026-12-16T03:00:00+09:00"
-    },
-    {
-      "id": "ainews-12",
-      "category": "ainews",
-      "source": "허깅페이스",
-      "title": "NVIDIA Kumo-Labs 테이블 형식 언어 예측 모델은 LLM에 테이블 형식 상황별 학습을 제공합니다.",
-      "original_title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "image_url": "https://cdn-uploads.huggingface.co/production/uploads/6a3a5406ee74945e9f5fa547/u9vCeCzVpPfYz-xp9lgbe.png",
-      "easy_explain": "엔비디아(GPU)는 AI를 학습시키고 빠르게 돌리는 데 꼭 필요한 'AI 전용 엔진 칩'을 만드는 핵심 회사예요. AI 모델은 방대한 글·이미지·코드를 학습해 사람처럼 이해하고 만들어내는 인공지능 두뇌를 말해요.",
-      "how_to_use": [
-        "하단 '원문 보기'로 Hugging Face 모델/스페이스 페이지에 접속합니다.",
-        "웹 데모(Spaces)에서 바로 체험하거나, `transformers` 라이브러리로 모델을 불러와 사용합니다."
-      ],
-      "metrics": [],
-      "summary_lines": [
-        "기업 + 기사",
-        "압둘라 알치하비",
-        "아론 졸나이-루카스"
-      ],
-      "one_liner": "기업 + 기사",
-      "tags": [
-        "허깅페이스"
-      ],
-      "importance": 3,
-      "published_at": "2026-12-16T03:00:53+09:00"
-    },
-    {
-      "id": "library-13",
-      "category": "library",
-      "source": "MCP · 라이브러리",
-      "title": "mattpocock/skills — 실제 엔지니어를 위한 기술. 내 .agents 디렉토리에서 바로.",
-      "original_title": "mattpocock/skills — Skills for Real Engineers. Straight from my .agents directory.",
-      "url": "https://github.com/mattpocock/skills",
-      "image_url": "https://opengraph.githubassets.com/1/mattpocock/skills",
-      "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요. 오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요.",
-      "how_to_use": [
-        "저장소 복제: `git clone https://github.com/mattpocock/skills.git`",
-        "GitHub 저장소의 README 안내에 따라 설치 및 실행 명령을 따라 합니다.",
-        "자세한 설정 옵션과 예제는 하단 '원문 보기'(https://github.com/mattpocock/skills)에서 확인하세요."
-      ],
-      "metrics": [
-        {
-          "label": "GitHub 스타",
-          "value": "⭐ 348.4k"
-        },
-        {
-          "label": "주요 언어",
-          "value": "Shell"
-        }
-      ],
-      "summary_lines": [
-        "실제 엔지니어를 위한 기술.",
-        "내 .agents 디렉토리에서 바로.",
-        "현재 348,391개의 스타와 29,591개의 포크를 기록 중인 오픈소스 프로젝트입니다."
-      ],
-      "one_liner": "실제 엔지니어를 위한 기술.",
-      "tags": [
-        "MCP · 라이브러리"
-      ],
-      "importance": 3,
-      "published_at": "2026-12-15T22:20:28+09:00"
-    },
-    {
-      "id": "github-14",
-      "category": "github",
-      "source": "GitHub 블로그",
-      "title": "2026년 5월 GitHub 보안 사고에 대한 업데이트",
-      "original_title": "Update on the May 2026 GitHub security incident",
-      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-      "image_url": "https://blog.github.com/media/blog/update-on-the-may-2026-github-security-incident/header.png",
-      "easy_explain": "보안·취약점 소식은 해커가 노릴 수 있는 프로그램의 빈틈을 미리 막거나 사고를 분석하는 내용이에요. 오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요.",
-      "how_to_use": [],
-      "metrics": [],
-      "summary_lines": [
-        "우리는 이 사건에 대한 검토를 완료했습니다.",
-        "이 게시물에서는 근본 원인, 영향, 변경 내용을 공유합니다.",
-        "우리는 사고 중에 복사된 데이터에 대한 광범위한 검토를 완료하고 영향을 받은 고객에게 알렸기 때문에 지금 이 업데이트를 게시하게 되었습니다."
-      ],
-      "one_liner": "우리는 이 사건에 대한 검토를 완료했습니다.",
-      "tags": [
-        "GitHub 블로그"
-      ],
-      "importance": 3,
-      "published_at": "2026-12-11T07:01:44+09:00"
-    },
-    {
       "id": "tech-15",
       "category": "tech",
       "source": "NVIDIA 공식",
@@ -466,24 +463,28 @@
       "id": "ainews-16",
       "category": "ainews",
       "source": "오픈AI 공식",
-      "title": "심판의 거품",
-      "original_title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=1600&h=900&fit=fill",
-      "easy_explain": "AI 모델은 방대한 글·이미지·코드를 학습해 사람처럼 이해하고 만들어내는 인공지능 두뇌를 말해요.",
-      "how_to_use": [],
+      "title": "Deutsche Telekom이 대화를 연결로 바꾸는 방법",
+      "original_title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/7a167cvwcnjPwXHAPjX8h3/8af485d502f7687f26be2e80ff4f416f/Deutsche-Telekom-Option-A-SEO-review-v3.png?w=1600&h=900&fit=fill",
+      "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요. AI 모델은 방대한 글·이미지·코드를 학습해 사람처럼 이해하고 만들어내는 인공지능 두뇌를 말해요.",
+      "how_to_use": [
+        "ChatGPT 웹/앱 또는 OpenAI API 플랫폼(platform.openai.com)에 로그인합니다.",
+        "기사에서 소개된 새 기능이나 모델명을 선택해 바로 테스트해 볼 수 있습니다.",
+        "자세한 적용 방법과 요금은 하단 '원문 보기' 공식 안내를 참고하세요."
+      ],
       "metrics": [],
       "summary_lines": [
-        "초지능이 우리를 위해 할 수 없는 일",
-        "작성자: Hemanth Asirvatham 및 Elliott Mokski",
-        "저자의 주: 이것은 차세대 경제에 관한 시리즈의 세 번째 에세이입니다."
+        "Deutsche Telekom은 OpenAI 모델과 Codex를 사용하여 Magenta AI Assistant를 구축하고 실시간 번역 등을 통해 사람들이 이해할 수 있도록 돕습니다.",
+        "연결되었지만 이해되지 않음",
+        "수십 년 동안 Deutsche Telekom ⁠(새 창에서 열림)은 사람들의 연결을 도왔습니다."
       ],
-      "one_liner": "초지능이 우리를 위해 할 수 없는 일",
+      "one_liner": "Deutsche Telekom은 OpenAI 모델과 Codex를 사용하여 Magenta AI Assistant를 구축하고 실시간 번역 등을 통해 사람들이 이해할 수 있도록 돕습니다.",
       "tags": [
         "오픈AI 공식"
       ],
       "importance": 3,
-      "published_at": "2026-12-16T03:00:00+09:00"
+      "published_at": "2026-12-16T09:00:00+09:00"
     },
     {
       "id": "library-17",
@@ -502,7 +503,7 @@
       "metrics": [
         {
           "label": "GitHub 스타",
-          "value": "⭐ 214.0k"
+          "value": "⭐ 214.7k"
         },
         {
           "label": "주요 언어",
@@ -512,7 +513,7 @@
       "summary_lines": [
         "AI 에이전트가 방에서 가장 게으른 선임 개발자처럼 생각하게 만듭니다.",
         "최고의 코드는 한번도 작성하지 않은 코드입니다.",
-        "현재 213,991개의 스타와 12,704개의 포크를 기록 중인 오픈소스 프로젝트입니다."
+        "현재 214,686개의 스타와 12,602개의 포크를 기록 중인 오픈소스 프로젝트입니다."
       ],
       "one_liner": "AI 에이전트가 방에서 가장 게으른 선임 개발자처럼 생각하게 만듭니다.",
       "tags": [
@@ -525,83 +526,83 @@
       "id": "github-18",
       "category": "github",
       "source": "GitHub 급상승",
-      "title": "skuza-oss/vodka — VODKA — skuza의 고성능 Windows D3D12 Xbox 시리즈 호환 레이어 및 데스크톱 실행 프로그램입니다. 커뮤니티: https://fluxer.gg/KWtkSeP9",
-      "original_title": "skuza-oss/vodka — VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-      "url": "https://github.com/skuza-oss/vodka",
-      "image_url": "https://opengraph.githubassets.com/1/skuza-oss/vodka",
-      "easy_explain": "오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요.",
+      "title": "walidboulanouar/freefall — OpenAI Skydive에 대한 최고의 오픈 소스 대안입니다. 말하면 딸깍 소리가납니다. 모든 모델에서 작동하는 macOS용 음성 + 화면 에이전트입니다.",
+      "original_title": "walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "image_url": "https://opengraph.githubassets.com/1/walidboulanouar/freefall",
+      "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요. 오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요.",
       "how_to_use": [
-        "저장소 복제: `git clone https://github.com/skuza-oss/vodka.git`",
-        "GitHub 저장소의 README 안내에 따라 설치 및 실행 명령을 따라 합니다.",
-        "자세한 설정 옵션과 예제는 하단 '원문 보기'(https://github.com/skuza-oss/vodka)에서 확인하세요."
+        "저장소 복제: `git clone https://github.com/walidboulanouar/freefall.git`",
+        "폴더로 이동 후 가상환경에서 `pip install -r requirements.txt` 또는 `uv sync`로 패키지를 설치합니다.",
+        "자세한 설정 옵션과 예제는 하단 '원문 보기'(https://github.com/walidboulanouar/freefall)에서 확인하세요."
       ],
       "metrics": [
         {
           "label": "GitHub 스타",
-          "value": "⭐ 11.5k"
+          "value": "⭐ 18.1k"
         },
         {
           "label": "주요 언어",
-          "value": "HLSL"
+          "value": "Python"
         }
       ],
       "summary_lines": [
-        "VODKA — skuza의 고성능 Windows D3D12 Xbox 시리즈 호환성 레이어 및 데스크톱 실행 프로그램입니다.",
-        "커뮤니티: https://fluxer.gg/KWtkSeP9",
-        "현재 11,517개의 스타와 1,240개의 포크를 기록 중인 오픈소스 프로젝트입니다."
+        "OpenAI Skydive에 대한 최고의 오픈 소스 대안입니다.",
+        "모든 모델에서 작동하는 macOS용 음성 + 화면 에이전트입니다.",
+        "현재 18,066개의 스타와 3,247개의 포크를 기록 중인 오픈소스 프로젝트입니다."
       ],
-      "one_liner": "VODKA — skuza의 고성능 Windows D3D12 Xbox 시리즈 호환성 레이어 및 데스크톱 실행 프로그램입니다.",
+      "one_liner": "OpenAI Skydive에 대한 최고의 오픈 소스 대안입니다.",
       "tags": [
         "GitHub 급상승"
       ],
       "importance": 3,
-      "published_at": "2026-12-16T10:10:41+09:00"
+      "published_at": "2026-12-17T06:40:52+09:00"
     },
     {
       "id": "tech-19",
       "category": "tech",
       "source": "긱뉴스",
-      "title": "미국 의회에 보내는 공개서한과 공개 청원: 오픈소스와 오픈웨이트 AI 보호 촉구",
-      "original_title": "미국 의회에 보내는 공개서한과 공개 청원: 오픈소스와 오픈웨이트 AI 보호 촉구",
-      "url": "https://news.hada.io/topic?id=39092&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "image_url": "",
-      "easy_explain": "오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요. AI 모델은 방대한 글·이미지·코드를 학습해 사람처럼 이해하고 만들어내는 인공지능 두뇌를 말해요.",
+      "title": "Redis, 침해 사고 확인…고객 데이터베이스 26개의 백업 데이터 8.4MB 탈취돼",
+      "original_title": "Redis, 침해 사고 확인…고객 데이터베이스 26개의 백업 데이터 8.4MB 탈취돼",
+      "url": "https://news.hada.io/topic?id=39141&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "image_url": "https://social.news.hada.io/topic/39141/p24e1420ad5b02623888e7196ecdcbc1",
+      "easy_explain": "오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요.",
       "how_to_use": [],
       "metrics": [],
       "summary_lines": [
-        "연구자, 엔지니어, 기업가, 교육자 등이 미국 의회에 오픈소스와 오픈웨이트 AI 보호 를 촉구하고 현재 발의된 TRACE Act에 반대함",
-        "초당적으로 발의된 TRACE Act (H.R.",
-        "11301)는 온라인 플랫폼이 지정된 외국산 AI 모델과 그 파생 모델의 업로드 및 다운로드 기록에 이용자 신원을 연결해 보관하도록 요구함"
+        "공격자가 탈취한 GitHub 토큰 으로 Redis의 공개 및 내부 저장소에 악성 워크플로를 추가하고 빌드 및 테스트 시스템에서 무단으로 코드를 실행해 일부 인증 정보가 노출됨",
+        "백업 데이터 유출은 서드파티 서비스를 통해 구매한 입문형 요금제 데이터베이스 26개 에 한정되며, Redis는 해당 데이터베이스 소유자 모두에게 직접 통지함",
+        "Redis는 탈취된 토큰을 폐기하고 개발 및 테스트 시스템을 격리했으며, 저장소 208개 에서 GitHub Actions를 비활성화함"
       ],
-      "one_liner": "연구자, 엔지니어, 기업가, 교육자 등이 미국 의회에 오픈소스와 오픈웨이트 AI 보호 를 촉구하고 현재 발의된 TRACE Act에 반대함",
+      "one_liner": "공격자가 탈취한 GitHub 토큰 으로 Redis의 공개 및 내부 저장소에 악성 워크플로를 추가하고 빌드 및 테스트 시스템에서 무단으로 코드를 실행해 일부 인증 정보가 노출됨",
       "tags": [
         "긱뉴스"
       ],
       "importance": 3,
-      "published_at": "2026-12-16T10:41:18+09:00"
+      "published_at": "2026-12-17T07:44:04+09:00"
     },
     {
       "id": "ainews-20",
       "category": "ainews",
       "source": "AI타임스",
-      "title": "[AI리더의 서가] 뚫려도 털리지 않는 회사",
-      "original_title": "[AI리더의 서가] 뚫려도 털리지 않는 회사",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218280",
-      "image_url": "https://cdn.aitimes.com/news/photo/202612/218280_222816_315.jpg",
-      "easy_explain": "보안·취약점 소식은 해커가 노릴 수 있는 프로그램의 빈틈을 미리 막거나 사고를 분석하는 내용이에요.",
+      "title": "구글, 사이버 보안 모델 '제미나이 티타늄' 출시...미소스도 앞서",
+      "original_title": "구글, 사이버 보안 모델 '제미나이 티타늄' 출시...미소스도 앞서",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218530",
+      "image_url": "https://cdn.aitimes.com/news/photo/202612/218530_223186_4121.jpeg",
+      "easy_explain": "보안·취약점 소식은 해커가 노릴 수 있는 프로그램의 빈틈을 미리 막거나 사고를 분석하는 내용이에요. AI 모델은 방대한 글·이미지·코드를 학습해 사람처럼 이해하고 만들어내는 인공지능 두뇌를 말해요.",
       "how_to_use": [],
       "metrics": [],
       "summary_lines": [
-        "저자는 30년 사이버보안 경험을 바탕으로 완벽한 방어가 불가능한 현실에서 기업이 취해야 할 경영 차원의 보안 전략을 제시합니다.",
-        "이 책은 갖춘 보안에서 실제로 작동하는 보안으로 나아가는 길을 보여주며, AI 해킹 시대 기업의 생존 전략을 담습니다.",
-        "취약점이 처음 공개된 뒤 공격 코드가 나오기까지 얼마나 걸릴까."
+        "구글이 소프트웨어 취약점 발견부터 해킹 가능성 검증, 보안 패치 작성까지 자동으로 처리하는 사이버 보안 특화 AI 모델을 출시했다.",
+        "주요 평가에서 앤트로픽의 비공개 모델 '클로드 미소스'까지 앞섰으며, 악용 가능성을 고려해 검증된 파트너에게만 제공하기로 했다.",
+        "구글 딥마인드는 16일(현지시간) 공식 블로그를 통해 사이버 보안 특화 모델 ' 제미나이 티타늄(Gemini Titanium) '을 출시했다고 밝혔다."
       ],
-      "one_liner": "저자는 30년 사이버보안 경험을 바탕으로 완벽한 방어가 불가능한 현실에서 기업이 취해야 할 경영 차원의 보안 전략을 제시합니다.",
+      "one_liner": "구글이 소프트웨어 취약점 발견부터 해킹 가능성 검증, 보안 패치 작성까지 자동으로 처리하는 사이버 보안 특화 AI 모델을 출시했다.",
       "tags": [
         "AI타임스"
       ],
       "importance": 3,
-      "published_at": "2026-12-16T18:00:00+09:00"
+      "published_at": "2026-12-17T14:48:04+09:00"
     },
     {
       "id": "library-21",
@@ -620,7 +621,7 @@
       "metrics": [
         {
           "label": "GitHub 스타",
-          "value": "⭐ 208.5k"
+          "value": "⭐ 208.7k"
         },
         {
           "label": "주요 언어",
@@ -629,7 +630,7 @@
       ],
       "summary_lines": [
         "상담원 기술을 위한 공개 저장소",
-        "현재 208,461개의 스타와 24,417개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
+        "현재 208,727개의 스타와 24,442개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
         "관련 분야: agent-skills."
       ],
       "one_liner": "상담원 기술을 위한 공개 저장소",
@@ -643,46 +644,45 @@
       "id": "github-22",
       "category": "github",
       "source": "GitHub 블로그",
-      "title": "GitHub 가용성 보고서: 2026년 11월",
-      "original_title": "GitHub availability report: November 2026",
-      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
-      "image_url": "https://blog.github.com/wp-content/uploads/2025/09/wallpaper-generic-blog-header.png",
-      "easy_explain": "오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요.",
+      "title": "2026년 5월 GitHub 보안 사고에 대한 업데이트",
+      "original_title": "Update on the May 2026 GitHub security incident",
+      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+      "image_url": "https://blog.github.com/media/blog/update-on-the-may-2026-github-security-incident/header.png",
+      "easy_explain": "보안·취약점 소식은 해커가 노릴 수 있는 프로그램의 빈틈을 미리 막거나 사고를 분석하는 내용이에요. 오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요.",
       "how_to_use": [],
       "metrics": [],
       "summary_lines": [
-        "11월에는 GitHub 서비스 전반에 걸쳐 성능 저하를 초래하는 5건의 사고가 발생했습니다.",
-        "우리는 GitHub의 가용성과 안정성을 뒷받침하는 작업에 대한 월간 업데이트를 계속해서 공유합니다.",
-        "11월의 간략한 버전: 이제 github.com은 대부분 독립적으로 확장 가능한 Azure 용량에서 실행되며 두 번째 Azure 지역에서 트래픽을 제공하기 시작했습니다."
+        "우리는 이 사건에 대한 검토를 완료했습니다.",
+        "이 게시물에서는 근본 원인, 영향, 변경 내용을 공유합니다.",
+        "우리는 사고 중에 복사된 데이터에 대한 광범위한 검토를 완료하고 영향을 받은 고객에게 알렸기 때문에 지금 이 업데이트를 게시하게 되었습니다."
       ],
-      "one_liner": "11월에는 GitHub 서비스 전반에 걸쳐 성능 저하를 초래하는 5건의 사고가 발생했습니다.",
+      "one_liner": "우리는 이 사건에 대한 검토를 완료했습니다.",
       "tags": [
         "GitHub 블로그"
       ],
       "importance": 3,
-      "published_at": "2026-12-10T10:36:41+09:00"
+      "published_at": "2026-12-11T07:01:44+09:00"
     },
     {
       "id": "tech-23",
       "category": "tech",
       "source": "AWS AI/ML",
-      "title": "Amazon Bedrock AgentCore 정책 작성에서 Amazon Bedrock Guardrails를 사용한 새로운 효과에 대한 지원 소개",
-      "original_title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
-      "image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/15/ML-22466-featured-image-1-1121x630.png",
+      "title": "Sevii가 Amazon Bedrock을 사용하여 자율 사이버 방어 에이전트를 구축하는 방법",
+      "original_title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
+      "image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/09/ML-21580-featured-image-1121x630.png",
       "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요. AWS는 내 컴퓨터 대신 인터넷 너머의 초대형 서버를 빌려 AI 서비스를 쉽게 만들고 운영하게 해주는 플랫폼이에요.",
       "how_to_use": [],
       "metrics": [],
       "summary_lines": [
-        "Amazon Bedrock Guardrails는 이제 AgentCore 정책에서 redactInput, redactOutput, SuppressOutput 및 InterruptOutput이라는 네 가지 새로운 효과를 지원합니다.",
-        "이러한 제어를 자연어로 표현하고 이를 도구 출력과 모델 입력 및 출력에 적용되는 Dogwood 정책으로 변환하는 방법을 알아보세요."
+        "이 게시물에서는 Sevii를 살펴봅니다."
       ],
-      "one_liner": "Amazon Bedrock Guardrails는 이제 AgentCore 정책에서 redactInput, redactOutput, SuppressOutput 및 InterruptOutput이라는 네 가지 새로운 효과를 지원합니다.",
+      "one_liner": "이 게시물에서는 Sevii를 살펴봅니다.",
       "tags": [
         "AWS AI/ML"
       ],
       "importance": 3,
-      "published_at": "2026-12-16T04:38:01+09:00"
+      "published_at": "2026-12-17T04:53:32+09:00"
     }
   ]
 }
