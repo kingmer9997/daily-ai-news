@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#f4f5f7" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="AI 브리핑" />
+  <title>오늘의 AI·테크 브리핑</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="apple-touch-icon" href="./icon.svg" />
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- 상단 진행률 바 -->
+    <div class="progress-track" aria-hidden="true">
+      <div id="progressBar" class="progress-fill"></div>
+    </div>
+
+    <!-- 상단 오버레이 헤더 -->
+    <header class="top-bar">
+      <div class="top-row">
+        <div class="brand">
+          <span class="brand-dot"></span>
+          <span class="brand-title">AI 브리핑</span>
+          <span id="cardCounter" class="counter-pill">0 / 0</span>
+        </div>
+        <div class="top-controls">
+          <select id="dateSelect" class="date-select" aria-label="날짜 선택">
+            <option value="latest">오늘</option>
+          </select>
+          <button id="themeToggle" class="theme-btn" type="button" aria-label="화면 테마 전환" title="라이트/다크 전환">
+            🌙
+          </button>
+        </div>
+      </div>
+      <nav class="filter-tabs" role="tablist" aria-label="뉴스 출처 필터">
+        <button class="tab-btn active" data-filter="all" role="tab" aria-selected="true">전체</button>
+        <button class="tab-btn" data-filter="ainews" role="tab" aria-selected="false">AI 뉴스</button>
+        <button class="tab-btn" data-filter="library" role="tab" aria-selected="false">라이브러리</button>
+        <button class="tab-btn" data-filter="github" role="tab" aria-selected="false">GitHub</button>
+        <button class="tab-btn" data-filter="tech" role="tab" aria-selected="false">기술</button>
+        <button class="tab-btn" data-filter="saved" role="tab" aria-selected="false">저장 ★</button>
+      </nav>
+    </header>
+
+    <!-- 틱톡 스타일 세로 스와이프 카드 피드 -->
+    <main id="feed" class="feed" aria-live="polite">
+      <section class="card card--state">
+        <div class="state-box">
+          <div class="spinner"></div>
+          <p>오늘의 뉴스를 불러오는 중...</p>
+        </div>
+      </section>
+    </main>
+
+    <!-- 스와이프 안내 힌트 (첫 이동 시 자동 숨김) -->
+    <div id="swipeHint" class="swipe-hint" aria-hidden="true">
+      <span>위로 스와이프해서 다음 뉴스</span>
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 19V5M5 12l7-7 7 7" />
+      </svg>
+    </div>
+
+    <!-- 토스트 알림 -->
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

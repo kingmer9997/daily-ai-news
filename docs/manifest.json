@@ -1,0 +1,18 @@
+{
+  "name": "오늘의 AI·테크 브리핑",
+  "short_name": "AI 브리핑",
+  "description": "긱뉴스, AI타임스, 해외 AI 뉴스를 틱톡처럼 한눈에 보는 매일 아침 카드 피드",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#07090e",
+  "theme_color": "#07090e",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
