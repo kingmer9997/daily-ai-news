@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-19",
-  "updated_at": "2026-12-19T10:57:25.740892+09:00",
+  "date": "2026-12-20",
+  "updated_at": "2026-12-20T10:44:49.216873+09:00",
   "ai_summarized": false,
   "count": 24,
   "cards": [
@@ -8,33 +8,24 @@
       "id": "ainews-0",
       "category": "ainews",
       "source": "AI타임스",
-      "title": "일본, 독자 AI 개발 첫 성과...오픈AI 'GPT-OSS'·알리바바 '큐원3' 앞서",
-      "original_title": "일본, 독자 AI 개발 첫 성과...오픈AI 'GPT-OSS'·알리바바 '큐원3' 앞서",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218634",
-      "image_url": "https://cdn.aitimes.com/news/photo/202612/218634_223319_4839.jpg",
-      "easy_explain": "AI 모델은 방대한 글·이미지·코드를 학습해 사람처럼 이해하고 만들어내는 인공지능 두뇌를 말해요.",
-      "how_to_use": [
-        "ChatGPT 웹/앱 또는 OpenAI API 플랫폼(platform.openai.com)에 로그인합니다.",
-        "기사에서 소개된 새 기능이나 모델명을 선택해 바로 테스트해 볼 수 있습니다.",
-        "자세한 적용 방법과 요금은 하단 '원문 보기' 공식 안내를 참고하세요."
-      ],
-      "metrics": [
-        {
-          "label": "착수한",
-          "value": "5개월"
-        }
-      ],
+      "title": "콘솔 전용 'GTA 6', 출시 2주 만에 PC서 실행...AI가 불법 복제도 가속",
+      "original_title": "콘솔 전용 'GTA 6', 출시 2주 만에 PC서 실행...AI가 불법 복제도 가속",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218654",
+      "image_url": "https://cdn.aitimes.com/news/photo/202612/218654_223349_5026.png",
+      "easy_explain": "오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요. AI 모델은 방대한 글·이미지·코드를 학습해 사람처럼 이해하고 만들어내는 인공지능 두뇌를 말해요.",
+      "how_to_use": [],
+      "metrics": [],
       "summary_lines": [
-        "일본 정부와 주요 기업들이 추진하는 독자 AI 개발 사업에서 첫 대형언어모델(LLM) 2종이 나왔다.",
-        "본격적인 연구개발에 착수한 지 5개월 만으로, 자체 종합 평가에서 지난해 출시된 오픈AI의 'GPT-OSS'와 알리바바의 '큐원3'를 앞섰다.",
-        "일본 AI 기업 노에트라(Noetra)는 18일 공식 발표 를 통해 경제산업성과 신에너지·산업기술종합개발기구(NEDO)가 추진하는 '프론티어(FRONTia)' 프로젝트의 첫 성과로 1100억개와 2260억개의 매개변수를 갖춘 LLM 2종을 공개했다."
+        "10년 가까이 개발한 대작 게임 '그랜드 테프트 오토 6(GTA 6)'가 콘솔 출시 불과 2주 만에 PC에서도 실행되는 모습이 공개됐다.",
+        "정식 PC 버전 출시 일정조차 발표되지 않은 가운데, 일부 게임 팬들이 유출된 개발용 버전과 AI 코딩 도구를 활용해 PC용으로 변환하는 데 성공했다.",
+        "CNBC는 19일(현지시간) 게임 팬들이 앤트로픽의 '클로드' 등을 활용해 락스타게임즈의 GTA 6를 PC에서 실행할 수 있는 비공식 버전을 잇달아 개발하고 있다고 전했다."
       ],
-      "one_liner": "일본 정부와 주요 기업들이 추진하는 독자 AI 개발 사업에서 첫 대형언어모델(LLM) 2종이 나왔다.",
+      "one_liner": "10년 가까이 개발한 대작 게임 '그랜드 테프트 오토 6(GTA 6)'가 콘솔 출시 불과 2주 만에 PC에서도 실행되는 모습이 공개됐다.",
       "tags": [
         "AI타임스"
       ],
       "importance": 4,
-      "published_at": "2026-12-19T19:51:57+09:00"
+      "published_at": "2026-12-20T18:56:07+09:00"
     },
     {
       "id": "library-1",
@@ -53,7 +44,7 @@
       "metrics": [
         {
           "label": "GitHub 스타",
-          "value": "⭐ 274.3k"
+          "value": "⭐ 274.6k"
         },
         {
           "label": "주요 언어",
@@ -62,7 +53,7 @@
       ],
       "summary_lines": [
         "당신과 함께 성장하는 에이전트",
-        "현재 274,286개의 스타와 62,667개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
+        "현재 274,608개의 스타와 62,736개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
         "관련 분야: ai, ai-agent, ai-agents, anthropic."
       ],
       "one_liner": "당신과 함께 성장하는 에이전트",
@@ -70,7 +61,7 @@
         "MCP · 라이브러리"
       ],
       "importance": 4,
-      "published_at": "2026-12-19T10:51:01+09:00"
+      "published_at": "2026-12-20T10:42:37+09:00"
     },
     {
       "id": "github-2",
@@ -89,7 +80,7 @@
       "metrics": [
         {
           "label": "GitHub 스타",
-          "value": "⭐ 16.3k"
+          "value": "⭐ 17.1k"
         },
         {
           "label": "주요 언어",
@@ -97,84 +88,80 @@
         }
       ],
       "summary_lines": [
-        "현재 16,304개의 스타와 1,860개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
+        "현재 17,088개의 스타와 1,944개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
         "관련 분야: android, ios, ios-on-android."
       ],
-      "one_liner": "현재 16,304개의 스타와 1,860개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
+      "one_liner": "현재 17,088개의 스타와 1,944개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
       "tags": [
         "GitHub 급상승"
       ],
       "importance": 4,
-      "published_at": "2026-12-19T10:33:33+09:00"
+      "published_at": "2026-12-20T08:42:06+09:00"
     },
     {
       "id": "tech-3",
       "category": "tech",
       "source": "긱뉴스",
-      "title": "Anthropic이 같은 제품을 직접 만든다면, 스타트업은 어떻게 이길 수 있을까?",
-      "original_title": "Anthropic이 같은 제품을 직접 만든다면, 스타트업은 어떻게 이길 수 있을까?",
-      "url": "https://news.hada.io/topic?id=39276&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "image_url": "https://social.news.hada.io/topic/39276/p78d3bdc86f3c7c18e42c45420551e02",
-      "easy_explain": "오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요. AI 모델은 방대한 글·이미지·코드를 학습해 사람처럼 이해하고 만들어내는 인공지능 두뇌를 말해요.",
-      "how_to_use": [
-        "ChatGPT 웹/앱 또는 OpenAI API 플랫폼(platform.openai.com)에 로그인합니다.",
-        "기사에서 소개된 새 기능이나 모델명을 선택해 바로 테스트해 볼 수 있습니다.",
-        "자세한 적용 방법과 요금은 하단 '원문 보기' 공식 안내를 참고하세요."
-      ],
+      "title": "미 검찰 “캘리포니아 남부 경찰관, Flock 카메라로 2년간 아내 추적”",
+      "original_title": "미 검찰 “캘리포니아 남부 경찰관, Flock 카메라로 2년간 아내 추적”",
+      "url": "https://news.hada.io/topic?id=39329&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "image_url": "https://social.news.hada.io/topic/39329/p7f8f89cf6fb996fd2e4f67a6e880af4",
+      "easy_explain": "긱뉴스에서 공개한 최신 AI·개발 기술 동향으로, 앞으로 서비스와 개발 환경이 어떻게 바뀌는지 보여줘요.",
+      "how_to_use": [],
       "metrics": [],
       "summary_lines": [
-        "금융팀용 AI 도구를 만드는 스타트업 Windkey의 창업자 Abraham Thomas 가 Anthropic과 OpenAI도 탐낼 만큼 큰 시장에서 스타트업이 경쟁할 방법을 정리",
-        "Claude Code는 소프트웨어 엔지니어들이 매일 직접 쓰며 다듬은 제품으로, 다른 산업에서 같은 성과를 내려면 현장마다 다른 예외와 업무 관행을 파악해야 함",
-        "스타트업은 경쟁사 모델까지 작업별로 조합 하고 더 나은 모델이 나올 때마다 교체해 모델 기업 간 경쟁을 제품 개선에 활용할 수 있음"
+        "뉴포트비치 경찰관 Erik Geoffroy가 경찰서의 Flock 자동 차량번호판 인식 시스템 으로 이혼 절차 중인 아내와 10대 딸을 추적한 혐의로 기소됨",
+        "검찰에 따르면 2024년 6월부터 2026년 6월까지 두 사람이 운전한 차량의 번호판 4개를 1,000회 이상 조회 함",
+        "Flock에서는 조회할 때마다 수사와 관련된 사유를 입력해야 하지만, Geoffroy는 관련 없는 경찰 보고서 번호 를 입력해 이 요건을 우회한 혐의를 받음"
       ],
-      "one_liner": "금융팀용 AI 도구를 만드는 스타트업 Windkey의 창업자 Abraham Thomas 가 Anthropic과 OpenAI도 탐낼 만큼 큰 시장에서 스타트업이 경쟁할 방법을 정리",
+      "one_liner": "뉴포트비치 경찰관 Erik Geoffroy가 경찰서의 Flock 자동 차량번호판 인식 시스템 으로 이혼 절차 중인 아내와 10대 딸을 추적한 혐의로 기소됨",
       "tags": [
         "긱뉴스"
       ],
       "importance": 3,
-      "published_at": "2026-12-19T10:20:02+09:00"
+      "published_at": "2026-12-20T08:37:21+09:00"
     },
     {
       "id": "ainews-4",
       "category": "ainews",
-      "source": "테크크런치 AI",
-      "title": "a16z 스타 마틴 카사도(Martin Casado)가 AI 보안 종말을 두려워해서는 안 되는 이유에 대해 설명합니다.",
-      "original_title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800",
-      "easy_explain": "보안·취약점 소식은 해커가 노릴 수 있는 프로그램의 빈틈을 미리 막거나 사고를 분석하는 내용이에요. 오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요.",
+      "source": "더버지 AI",
+      "title": "AI가 좋아지고 반발이 심해진 해",
+      "original_title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "easy_explain": "지금 AI 업계에서 가장 주목받는 핵심 흐름과 변화를 한눈에 짚어주는 소식이에요.",
       "how_to_use": [],
       "metrics": [],
       "summary_lines": [
-        "그러나 Andreessen Horowitz의 스타 AI 투자자인 Martin Casado는 AI에 관해 그를 괴롭히는 모든 것 중에서 사이버 보안이 그를 두렵게 하지 않는다고 말했습니다.",
-        "Casado는 최근 인터뷰에서 TechCrunch에 “사이버 보안은 일반적으로 매우 심각한 문제입니다.”라고 말했습니다.",
-        "“AI를 사용하면 누구나 세계 최고의 해커가 될 수 있지만 누구나 세계 최고의 방어자가 될 수도 있습니다."
+        "홈페이지 The Verge The Verge 로고.",
+        "햄버거 탐색 버튼",
+        "더버지 더버지 로고."
       ],
-      "one_liner": "그러나 Andreessen Horowitz의 스타 AI 투자자인 Martin Casado는 AI에 관해 그를 괴롭히는 모든 것 중에서 사이버 보안이 그를 두렵게 하지 않는다고 말했습니다.",
+      "one_liner": "홈페이지 The Verge The Verge 로고.",
       "tags": [
-        "테크크런치 AI"
+        "더버지 AI"
       ],
       "importance": 3,
-      "published_at": "2026-12-19T08:43:27+09:00"
+      "published_at": "2026-12-20T09:06:08+09:00"
     },
     {
       "id": "library-5",
       "category": "library",
       "source": "MCP · 라이브러리",
-      "title": "obra/superpowers — 작동하는 에이전트 기술 프레임워크 및 소프트웨어 개발 방법론입니다.",
-      "original_title": "obra/superpowers — An agentic skills framework & software development methodology that works.",
-      "url": "https://github.com/obra/superpowers",
-      "image_url": "https://opengraph.githubassets.com/1/obra/superpowers",
+      "title": "mattpocock/skills — 실제 엔지니어를 위한 기술. 내 .agents 디렉토리에서 바로.",
+      "original_title": "mattpocock/skills — Skills for Real Engineers. Straight from my .agents directory.",
+      "url": "https://github.com/mattpocock/skills",
+      "image_url": "https://opengraph.githubassets.com/1/mattpocock/skills",
       "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요. 오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요.",
       "how_to_use": [
-        "저장소 복제: `git clone https://github.com/obra/superpowers.git`",
+        "저장소 복제: `git clone https://github.com/mattpocock/skills.git`",
         "GitHub 저장소의 README 안내에 따라 설치 및 실행 명령을 따라 합니다.",
-        "자세한 설정 옵션과 예제는 하단 '원문 보기'(https://github.com/obra/superpowers)에서 확인하세요."
+        "자세한 설정 옵션과 예제는 하단 '원문 보기'(https://github.com/mattpocock/skills)에서 확인하세요."
       ],
       "metrics": [
         {
           "label": "GitHub 스타",
-          "value": "⭐ 340.5k"
+          "value": "⭐ 353.1k"
         },
         {
           "label": "주요 언어",
@@ -182,16 +169,16 @@
         }
       ],
       "summary_lines": [
-        "작동하는 에이전트 기술 프레임워크 및 소프트웨어 개발 방법론.",
-        "현재 340,469개의 스타와 30,300개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
-        "관련 분야: ai, brainstorming, coding, obra."
+        "실제 엔지니어를 위한 기술.",
+        "내 .agents 디렉토리에서 바로.",
+        "현재 353,086개의 스타와 29,930개의 포크를 기록 중인 오픈소스 프로젝트입니다."
       ],
-      "one_liner": "작동하는 에이전트 기술 프레임워크 및 소프트웨어 개발 방법론.",
+      "one_liner": "실제 엔지니어를 위한 기술.",
       "tags": [
         "MCP · 라이브러리"
       ],
       "importance": 3,
-      "published_at": "2026-12-19T02:52:18+09:00"
+      "published_at": "2026-12-19T22:36:11+09:00"
     },
     {
       "id": "github-6",
@@ -244,25 +231,25 @@
     {
       "id": "ainews-8",
       "category": "ainews",
-      "source": "더버지 AI",
-      "title": "ChatGPT의 Skydive 음성 제어가 이제 Windows에 있습니다",
-      "original_title": "ChatGPT’s Skydive voice control is now on Windows",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
-      "easy_explain": "AI 모델은 방대한 글·이미지·코드를 학습해 사람처럼 이해하고 만들어내는 인공지능 두뇌를 말해요.",
+      "source": "테크크런치 AI",
+      "title": "FAA 내부 고발자는 AI 출시로 인해 항공 교통 관제사가 '혼란과 좌절'을 겪고 있다고 말합니다.",
+      "original_title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024",
+      "easy_explain": "지금 AI 업계에서 가장 주목받는 핵심 흐름과 변화를 한눈에 짚어주는 소식이에요.",
       "how_to_use": [],
       "metrics": [],
       "summary_lines": [
-        "홈페이지 The Verge The Verge 로고.",
-        "햄버거 탐색 버튼",
-        "더버지 더버지 로고."
+        "연방 항공국 항공 교통 관제사는 SMART 시스템이라는 AI 도구의 \"성급한 통합\"으로 인해 동료들이 \"혼란스럽고 좌절감을 느꼈다\"고 말했습니다.",
+        "이러한 비판은 최근 의회에 대한 내부 고발자 공개를 통해 자신의 불만 사항을 공개한 Michael Rejent에게서 나왔습니다.",
+        "지난 달 FAA는 전국적으로 지상 정지 명령을 내려 수천 편의 항공편이 취소 및 지연되었습니다."
       ],
-      "one_liner": "홈페이지 The Verge The Verge 로고.",
+      "one_liner": "연방 항공국 항공 교통 관제사는 SMART 시스템이라는 AI 도구의 \"성급한 통합\"으로 인해 동료들이 \"혼란스럽고 좌절감을 느꼈다\"고 말했습니다.",
       "tags": [
-        "더버지 AI"
+        "테크크런치 AI"
       ],
       "importance": 3,
-      "published_at": "2026-12-19T08:04:08+09:00"
+      "published_at": "2026-12-20T05:43:28+09:00"
     },
     {
       "id": "library-9",
@@ -281,7 +268,7 @@
       "metrics": [
         {
           "label": "GitHub 스타",
-          "value": "⭐ 324.7k"
+          "value": "⭐ 325.2k"
         },
         {
           "label": "주요 언어",
@@ -291,50 +278,50 @@
       "summary_lines": [
         "에이전트 하네스 성능 최적화 시스템.",
         "Claude Code, Codex, Opencode, Cursor 등을 위한 기술, 본능, 기억력, 보안 및 연구 우선 개발.",
-        "현재 324,733개의 스타와 47,480개의 포크를 기록 중인 오픈소스 프로젝트입니다."
+        "현재 325,176개의 스타와 47,552개의 포크를 기록 중인 오픈소스 프로젝트입니다."
       ],
       "one_liner": "에이전트 하네스 성능 최적화 시스템.",
       "tags": [
         "MCP · 라이브러리"
       ],
       "importance": 3,
-      "published_at": "2026-12-19T02:17:26+09:00"
+      "published_at": "2026-12-19T19:14:38+09:00"
     },
     {
       "id": "github-10",
       "category": "github",
       "source": "GitHub 급상승",
-      "title": "walidboulanouar/freefall — OpenAI Skydive에 대한 최고의 오픈 소스 대안입니다. 말하면 클릭됩니다. 모든 모델에서 작동하는 macOS용 음성 + 화면 에이전트입니다.",
-      "original_title": "walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "url": "https://github.com/walidboulanouar/freefall",
-      "image_url": "https://opengraph.githubassets.com/1/walidboulanouar/freefall",
-      "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요. 오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요.",
+      "title": "LewisOrton/tailremote — 가장 빠른 원격 데스크톱. Tailscale 및 LAN을 통한 0.5MB 기본 호스트(macOS · Windows · Omarchy), 매우 짧은 대기 시간, 버터 스무드.",
+      "original_title": "LewisOrton/tailremote — The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "image_url": "https://opengraph.githubassets.com/1/LewisOrton/tailremote",
+      "easy_explain": "오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요.",
       "how_to_use": [
-        "저장소 복제: `git clone https://github.com/walidboulanouar/freefall.git`",
-        "폴더로 이동 후 가상환경에서 `pip install -r requirements.txt` 또는 `uv sync`로 패키지를 설치합니다.",
-        "자세한 설정 옵션과 예제는 하단 '원문 보기'(https://github.com/walidboulanouar/freefall)에서 확인하세요."
+        "저장소 복제: `git clone https://github.com/LewisOrton/tailremote.git`",
+        "GitHub 릴리즈(Releases) 페이지에서 내 운영체제용 실행 파일을 내려받거나 소스에서 빌드합니다.",
+        "자세한 설정 옵션과 예제는 하단 '원문 보기'(https://github.com/LewisOrton/tailremote)에서 확인하세요."
       ],
       "metrics": [
         {
           "label": "GitHub 스타",
-          "value": "⭐ 30.8k"
+          "value": "⭐ 11.8k"
         },
         {
           "label": "주요 언어",
-          "value": "Python"
+          "value": "C"
         }
       ],
       "summary_lines": [
-        "OpenAI Skydive에 대한 최고의 오픈 소스 대안입니다.",
-        "모든 모델에서 작동하는 macOS용 음성 + 화면 에이전트입니다.",
-        "현재 30,789개의 스타와 5,338개의 포크를 기록 중인 오픈소스 프로젝트입니다."
+        "가장 빠른 원격 데스크톱.",
+        "Tailscale 및 LAN을 통한 0.5MB 기본 호스트(macOS · Windows · Omarchy), 매우 짧은 대기 시간, 버터 스무드.",
+        "현재 11,781개의 스타와 1,006개의 포크를 기록 중인 오픈소스 프로젝트입니다."
       ],
-      "one_liner": "OpenAI Skydive에 대한 최고의 오픈 소스 대안입니다.",
+      "one_liner": "가장 빠른 원격 데스크톱.",
       "tags": [
         "GitHub 급상승"
       ],
       "importance": 3,
-      "published_at": "2026-12-18T16:10:27+09:00"
+      "published_at": "2026-12-19T23:05:45+09:00"
     },
     {
       "id": "tech-11",
@@ -385,20 +372,20 @@
       "id": "library-13",
       "category": "library",
       "source": "MCP · 라이브러리",
-      "title": "mattpocock/skills — 실제 엔지니어를 위한 기술. 내 .agents 디렉토리에서 바로.",
-      "original_title": "mattpocock/skills — Skills for Real Engineers. Straight from my .agents directory.",
-      "url": "https://github.com/mattpocock/skills",
-      "image_url": "https://opengraph.githubassets.com/1/mattpocock/skills",
+      "title": "obra/superpowers — 작동하는 에이전트 기술 프레임워크 및 소프트웨어 개발 방법론입니다.",
+      "original_title": "obra/superpowers — An agentic skills framework & software development methodology that works.",
+      "url": "https://github.com/obra/superpowers",
+      "image_url": "https://opengraph.githubassets.com/1/obra/superpowers",
       "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요. 오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요.",
       "how_to_use": [
-        "저장소 복제: `git clone https://github.com/mattpocock/skills.git`",
+        "저장소 복제: `git clone https://github.com/obra/superpowers.git`",
         "GitHub 저장소의 README 안내에 따라 설치 및 실행 명령을 따라 합니다.",
-        "자세한 설정 옵션과 예제는 하단 '원문 보기'(https://github.com/mattpocock/skills)에서 확인하세요."
+        "자세한 설정 옵션과 예제는 하단 '원문 보기'(https://github.com/obra/superpowers)에서 확인하세요."
       ],
       "metrics": [
         {
           "label": "GitHub 스타",
-          "value": "⭐ 352.1k"
+          "value": "⭐ 340.9k"
         },
         {
           "label": "주요 언어",
@@ -406,16 +393,16 @@
         }
       ],
       "summary_lines": [
-        "실제 엔지니어를 위한 기술.",
-        "내 .agents 디렉토리에서 바로.",
-        "현재 352,088개의 스타와 29,851개의 포크를 기록 중인 오픈소스 프로젝트입니다."
+        "효과적인 에이전트 기술 프레임워크 및 소프트웨어 개발 방법론.",
+        "현재 340,912개의 스타와 30,336개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
+        "관련 분야: ai, brainstorming, coding, obra."
       ],
-      "one_liner": "실제 엔지니어를 위한 기술.",
+      "one_liner": "효과적인 에이전트 기술 프레임워크 및 소프트웨어 개발 방법론.",
       "tags": [
         "MCP · 라이브러리"
       ],
       "importance": 3,
-      "published_at": "2026-12-18T23:01:40+09:00"
+      "published_at": "2026-12-19T02:52:18+09:00"
     },
     {
       "id": "github-14",
@@ -506,7 +493,7 @@
       "metrics": [
         {
           "label": "GitHub 스타",
-          "value": "⭐ 209.5k"
+          "value": "⭐ 209.9k"
         },
         {
           "label": "주요 언어",
@@ -515,7 +502,7 @@
       ],
       "summary_lines": [
         "상담원 기술을 위한 공개 저장소",
-        "현재 209,536개의 스타와 24,529개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
+        "현재 209,914개의 스타와 24,555개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
         "관련 분야: agent-skills."
       ],
       "one_liner": "상담원 기술을 위한 공개 저장소",
@@ -529,96 +516,83 @@
       "id": "github-18",
       "category": "github",
       "source": "GitHub 급상승",
-      "title": "LewisOrton/tailremote — 가장 빠른 원격 데스크톱. Tailscale 및 LAN을 통한 0.5MB 기본 호스트(macOS · Windows · Omarchy), 매우 짧은 대기 시간, 버터 스무드.",
-      "original_title": "LewisOrton/tailremote — The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-      "url": "https://github.com/LewisOrton/tailremote",
-      "image_url": "https://opengraph.githubassets.com/1/LewisOrton/tailremote",
+      "title": "skuza-oss/vodka — VODKA — skuza의 고성능 Windows D3D12 Xbox 시리즈 호환 레이어 및 데스크톱 실행 프로그램입니다. 커뮤니티: https://fluxer.gg/KWtkSeP9",
+      "original_title": "skuza-oss/vodka — VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+      "url": "https://github.com/skuza-oss/vodka",
+      "image_url": "https://opengraph.githubassets.com/1/skuza-oss/vodka",
       "easy_explain": "오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요.",
       "how_to_use": [
-        "저장소 복제: `git clone https://github.com/LewisOrton/tailremote.git`",
-        "GitHub 릴리즈(Releases) 페이지에서 내 운영체제용 실행 파일을 내려받거나 소스에서 빌드합니다.",
-        "자세한 설정 옵션과 예제는 하단 '원문 보기'(https://github.com/LewisOrton/tailremote)에서 확인하세요."
+        "저장소 복제: `git clone https://github.com/skuza-oss/vodka.git`",
+        "GitHub 저장소의 README 안내에 따라 설치 및 실행 명령을 따라 합니다.",
+        "자세한 설정 옵션과 예제는 하단 '원문 보기'(https://github.com/skuza-oss/vodka)에서 확인하세요."
       ],
       "metrics": [
         {
           "label": "GitHub 스타",
-          "value": "⭐ 11.2k"
+          "value": "⭐ 15.0k"
         },
         {
           "label": "주요 언어",
-          "value": "C"
+          "value": "HLSL"
         }
       ],
       "summary_lines": [
-        "가장 빠른 원격 데스크톱.",
-        "Tailscale 및 LAN을 통한 0.5MB 기본 호스트(macOS · Windows · Omarchy), 매우 짧은 대기 시간, 버터 스무드.",
-        "현재 11,153개의 스타와 962개의 포크를 기록 중인 오픈소스 프로젝트입니다."
+        "VODKA — skuza의 고성능 Windows D3D12 Xbox 시리즈 호환성 레이어 및 데스크톱 실행 프로그램입니다.",
+        "커뮤니티: https://fluxer.gg/KWtkSeP9",
+        "현재 15,034개의 스타와 1,798개의 포크를 기록 중인 오픈소스 프로젝트입니다."
       ],
-      "one_liner": "가장 빠른 원격 데스크톱.",
+      "one_liner": "VODKA — skuza의 고성능 Windows D3D12 Xbox 시리즈 호환성 레이어 및 데스크톱 실행 프로그램입니다.",
       "tags": [
         "GitHub 급상승"
       ],
       "importance": 3,
-      "published_at": "2026-12-18T14:09:13+09:00"
+      "published_at": "2026-12-19T14:31:05+09:00"
     },
     {
       "id": "tech-19",
       "category": "tech",
       "source": "긱뉴스",
-      "title": "2026 AI 보고서 - AI 기업은 빠르게 성장하지만 수익성은 어떻게 확보할까?",
-      "original_title": "2026 AI 보고서 - AI 기업은 빠르게 성장하지만 수익성은 어떻게 확보할까?",
-      "url": "https://news.hada.io/topic?id=39275&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "image_url": "https://social.news.hada.io/topic/39275/pf583ce5ecd67d80dbae1287ba1662ce",
-      "easy_explain": "AWS는 내 컴퓨터 대신 인터넷 너머의 초대형 서버를 빌려 AI 서비스를 쉽게 만들고 운영하게 해주는 플랫폼이에요. AI 모델은 방대한 글·이미지·코드를 학습해 사람처럼 이해하고 만들어내는 인공지능 두뇌를 말해요.",
+      "title": "Claude 구독을 해지하고 AI 연구의 개방성을 지키자",
+      "original_title": "Claude 구독을 해지하고 AI 연구의 개방성을 지키자",
+      "url": "https://news.hada.io/topic?id=39328&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "image_url": "https://social.news.hada.io/topic/39328/p3c6696f7c5a5e5804a82090e00eb77f",
+      "easy_explain": "오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요. AI 모델은 방대한 글·이미지·코드를 학습해 사람처럼 이해하고 만들어내는 인공지능 두뇌를 말해요.",
       "how_to_use": [],
-      "metrics": [
-        {
-          "label": "매출",
-          "value": "10억 달러"
-        },
-        {
-          "label": "기업의",
-          "value": "3분"
-        }
-      ],
+      "metrics": [],
       "summary_lines": [
-        "Battery Ventures의 2026 AI 현황 보고서 에 따르면 AI 선도 기업이 연환산 매출 10억 달러에 도달하는 데 걸린 시간은 인터넷과 클라우드 선도 기업의 3분의 1, 당시 직원 수는 5분의 1 수준이었음",
-        "AI 기업은 시장 수요를 확인한 뒤에도 모델 추론 비용과 고객사에 엔지니어를 배치하는 비용 을 낮춰야 사업 규모를 키울 수 있다고 분석함",
-        "2026년 11월 Vercel AI Gateway에서 오픈웨이트 모델이 차지한 비중은 토큰 처리량의 66%, 지출액의 27% 였음"
+        "Dump Claude 는 Anthropic의 AI 모델 개발 제한에 반대해 Claude 구독 해지를 촉구하고 참여자들의 해지 내역을 공개하는 캠페인임",
+        "캠페인에 따르면 차기 Opus 는 대규모 언어 모델(LLM) 사전 학습 작업을 차단할 예정이지만, Anthropic의 내부 연구용 모델 에는 이 제한이 적용되지 않음",
+        "Anthropic이 PyTorch와 JAX 등 오픈소스를 활용해 Claude를 개발하면서도 모델 가중치 는 공개하지 않는 점을 비판함"
       ],
-      "one_liner": "Battery Ventures의 2026 AI 현황 보고서 에 따르면 AI 선도 기업이 연환산 매출 10억 달러에 도달하는 데 걸린 시간은 인터넷과 클라우드 선도 기업의 3분의 1, 당시 직원 수는 5분의 1 수준이었음",
+      "one_liner": "Dump Claude 는 Anthropic의 AI 모델 개발 제한에 반대해 Claude 구독 해지를 촉구하고 참여자들의 해지 내역을 공개하는 캠페인임",
       "tags": [
         "긱뉴스"
       ],
       "importance": 3,
-      "published_at": "2026-12-19T10:10:02+09:00"
+      "published_at": "2026-12-20T08:34:21+09:00"
     },
     {
       "id": "ainews-20",
       "category": "ainews",
       "source": "AI타임스",
-      "title": "오픈AI, 공익법인 전환 후 첫 공익 영향 보고서 공개",
-      "original_title": "오픈AI, 공익법인 전환 후 첫 공익 영향 보고서 공개",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218633",
-      "image_url": "https://cdn.aitimes.com/news/photo/202612/218633_223317_3139.jpg",
-      "easy_explain": "지금 AI 업계에서 가장 주목받는 핵심 흐름과 변화를 한눈에 짚어주는 소식이에요.",
-      "how_to_use": [
-        "ChatGPT 웹/앱 또는 OpenAI API 플랫폼(platform.openai.com)에 로그인합니다.",
-        "기사에서 소개된 새 기능이나 모델명을 선택해 바로 테스트해 볼 수 있습니다.",
-        "자세한 적용 방법과 요금은 하단 '원문 보기' 공식 안내를 참고하세요."
-      ],
+      "title": "광주 AI 자율주행 실증 확대…무인차 운행구역 바꾸려면 1500km 추가 검증",
+      "original_title": "광주 AI 자율주행 실증 확대…무인차 운행구역 바꾸려면 1500km 추가 검증",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218588",
+      "image_url": "https://cdn.aitimes.com/news/photo/202612/218588_223264_2351.jpg",
+      "easy_explain": "피지컬 AI는 화면 속 챗봇을 넘어 실제 로봇이나 자동차가 현실 세계를 보고 움직이게 하는 기술이에요.",
+      "how_to_use": [],
       "metrics": [],
       "summary_lines": [
-        "오픈AI가 공익목적회사(PBC)로 전환한 이후 처음으로 공익 영향 보고서를 공개했다.",
-        "AI 개발과 보급, 안전성 확보, 사회적 기여 및 환경 영향 등을 종합적으로 정리했다.",
-        "오픈AI는 17일(현지시간) 2026년 공익 영향 보고서 를 통해 AGI가 인류 전체에 혜택을 제공하도록 한다는 설립 취지에 따라 올해 추진한 주요 사업과 성과를 소개했다."
+        "내년 광주에서 AI 자율주행 실증차량이 1000대까지 확대될 예정이다.",
+        "지난 7월 마련된 무인 자율주행차 안전운행 가이드라인에 따르면 이미 무인 임시운행허가를 받은 차량과 동일한 자율주행시스템으로 운행가능영역을 새로 신청하거나 기존 영역을 변경하려면 해당 지역에서 최소 1500km의 적응 주행 실적을 확보해야 한다.",
+        "국토교통부는 17일 '자율주행 AI 실증 및 상용화 로드맵'을 발표했다."
       ],
-      "one_liner": "오픈AI가 공익목적회사(PBC)로 전환한 이후 처음으로 공익 영향 보고서를 공개했다.",
+      "one_liner": "내년 광주에서 AI 자율주행 실증차량이 1000대까지 확대될 예정이다.",
       "tags": [
         "AI타임스"
       ],
       "importance": 3,
-      "published_at": "2026-12-19T19:40:23+09:00"
+      "published_at": "2026-12-20T18:25:00+09:00"
     },
     {
       "id": "library-21",
@@ -637,7 +611,7 @@
       "metrics": [
         {
           "label": "GitHub 스타",
-          "value": "⭐ 216.1k"
+          "value": "⭐ 216.7k"
         },
         {
           "label": "주요 언어",
@@ -647,7 +621,7 @@
       "summary_lines": [
         "AI 에이전트가 방에서 가장 게으른 선임 개발자처럼 생각하게 만듭니다.",
         "최고의 코드는 한번도 작성하지 않은 코드입니다.",
-        "현재 216,059개의 스타와 12,697개의 포크를 기록 중인 오픈소스 프로젝트입니다."
+        "현재 216,666개의 스타와 12,749개의 포크를 기록 중인 오픈소스 프로젝트입니다."
       ],
       "one_liner": "AI 에이전트가 방에서 가장 게으른 선임 개발자처럼 생각하게 만듭니다.",
       "tags": [
@@ -694,9 +668,9 @@
       "how_to_use": [],
       "metrics": [],
       "summary_lines": [
-        "Amazon SageMaker AI 추론 권장 사항은 이제 숫자 성능 목표를 지원합니다."
+        "Amazon SageMaker AI 추론 권장 사항은 이제 수치적 성능 목표를 지원합니다."
       ],
-      "one_liner": "Amazon SageMaker AI 추론 권장 사항은 이제 숫자 성능 목표를 지원합니다.",
+      "one_liner": "Amazon SageMaker AI 추론 권장 사항은 이제 수치적 성능 목표를 지원합니다.",
       "tags": [
         "AWS AI/ML"
       ],
