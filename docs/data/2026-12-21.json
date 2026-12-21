@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-21",
+  "updated_at": "2026-12-21T10:54:12.049626+09:00",
+  "ai_summarized": false,
+  "count": 4,
+  "cards": [
+    {
+      "id": "ainews-0",
+      "category": "ainews",
+      "source": "AI타임스",
+      "title": "[AI리더의 서가] LLMOps에서 AgentOps로",
+      "original_title": "[AI리더의 서가] LLMOps에서 AgentOps로",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218561",
+      "image_url": "https://cdn.aitimes.com/news/photo/202612/218561_223220_442.jpg",
+      "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요. 보안·취약점 소식은 해커가 노릴 수 있는 프로그램의 빈틈을 미리 막거나 사고를 분석하는 내용이에요.",
+      "how_to_use": [],
+      "metrics": [],
+      "summary_lines": [
+        "저자는 현장의 혼란에서 출발해 데모 수준의 에이전트를 신뢰할 수 있는 시스템으로 전환하는 실전 운영 기준을 제시합니다.",
+        "이 책은 사내 비서 에이전트 프로젝트를 통해 구축, 관측, 통제의 간극을 메우며 AI 백엔드 개발자와 플랫폼 아키텍트가 즉시 적용할 수 있는 보안 거버넌스와 운영 체크리스트를 담았습니다.",
+        "에이전트를 만드는 일은 쉬워졌지만 서비스에 올려 굴리는 일은 전혀 다른 문제다."
+      ],
+      "one_liner": "저자는 현장의 혼란에서 출발해 데모 수준의 에이전트를 신뢰할 수 있는 시스템으로 전환하는 실전 운영 기준을 제시합니다.",
+      "tags": [
+        "AI타임스"
+      ],
+      "importance": 4,
+      "published_at": "2026-12-21T18:00:00+09:00"
+    },
+    {
+      "id": "tech-3",
+      "category": "tech",
+      "source": "긱뉴스",
+      "title": "연구로 살펴본 코딩 에이전트 오케스트레이션 패턴 5가지와 실전 프롬프트",
+      "original_title": "연구로 살펴본 코딩 에이전트 오케스트레이션 패턴 5가지와 실전 프롬프트",
+      "url": "https://news.hada.io/topic?id=39396&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "image_url": "https://social.news.hada.io/topic/39396/p42ca0a12f3f06ca54277747236cbb31",
+      "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요.",
+      "how_to_use": [],
+      "metrics": [
+        {
+          "label": "최대",
+          "value": "80.8%"
+        },
+        {
+          "label": "과제에서는",
+          "value": "70%"
+        }
+      ],
+      "summary_lines": [
+        "Antigravity와 Claude Code 등에서 코딩 에이전트 여러 개를 함께 쓰는 5가지 패턴 을 연구 결과와 바로 써 볼 수 있는 프롬프트로 소개함",
+        "어떤 방식을 쓸지는 작업을 독립적으로 나눌 수 있는지 , 결과를 자동으로 검증할 수 있는지 에 따라 달라짐",
+        "Google과 MIT 연구에서 여러 에이전트가 독립적인 금융 과제를 나눠 풀 때는 한 에이전트보다 점수가 최대 80.8% 높았지만 , 앞 단계의 결과에 의존하는 계획 수립 과제에서는 39~70% 낮았음"
+      ],
+      "one_liner": "Antigravity와 Claude Code 등에서 코딩 에이전트 여러 개를 함께 쓰는 5가지 패턴 을 연구 결과와 바로 써 볼 수 있는 프롬프트로 소개함",
+      "tags": [
+        "긱뉴스"
+      ],
+      "importance": 3,
+      "published_at": "2026-12-21T10:20:02+09:00"
+    },
+    {
+      "id": "tech-19",
+      "category": "tech",
+      "source": "긱뉴스",
+      "title": "Netflix가 ‘고스트 광고’로 광고 노출의 순효과를 측정하는 법",
+      "original_title": "Netflix가 ‘고스트 광고’로 광고 노출의 순효과를 측정하는 법",
+      "url": "https://news.hada.io/topic?id=39394&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "image_url": "https://social.news.hada.io/topic/39394/p694dc3d6f2912d4276f70e79489f9b1",
+      "easy_explain": "긱뉴스에서 공개한 최신 AI·개발 기술 동향으로, 앞으로 서비스와 개발 환경이 어떻게 바뀌는지 보여줘요.",
+      "how_to_use": [],
+      "metrics": [
+        {
+          "label": "실험군의",
+          "value": "20%"
+        },
+        {
+          "label": "효과의",
+          "value": "5분"
+        }
+      ],
+      "summary_lines": [
+        "Netflix는 광고를 실제로 본 회원과 실험이 아니었다면 같은 광고를 봤을 회원 을 비교해 광고가 브랜드 인식과 구매 행동에 미친 영향을 측정함",
+        "예를 들어 실험군의 20%만 실제로 광고를 봤다면, 실험군 전체를 대조군과 비교해 얻은 효과는 실제 노출 효과의 5분의 1에 그침",
+        "대조군도 실제 광고 경매에 참여시키되, 측정 대상 광고가 낙찰되면 차순위 광고를 내보내고 고스트 노출 을 기록함"
+      ],
+      "one_liner": "Netflix는 광고를 실제로 본 회원과 실험이 아니었다면 같은 광고를 봤을 회원 을 비교해 광고가 브랜드 인식과 구매 행동에 미친 영향을 측정함",
+      "tags": [
+        "긱뉴스"
+      ],
+      "importance": 3,
+      "published_at": "2026-12-21T10:10:02+09:00"
+    },
+    {
+      "id": "ainews-20",
+      "category": "ainews",
+      "source": "AI타임스",
+      "title": "앤트로픽, 클로드에 월급 주고 은행 계좌 만들어주는 방안까지 논의",
+      "original_title": "앤트로픽, 클로드에 월급 주고 은행 계좌 만들어주는 방안까지 논의",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218666",
+      "image_url": "https://cdn.aitimes.com/news/photo/202612/218666_223372_5425.png",
+      "easy_explain": "AI 모델은 방대한 글·이미지·코드를 학습해 사람처럼 이해하고 만들어내는 인공지능 두뇌를 말해요.",
+      "how_to_use": [],
+      "metrics": [],
+      "summary_lines": [
+        "앤트로픽 내부에서 AI가 의식을 갖게 된다면 클로드에 월급을 지급하고 은행 계좌를 개설해 주는 방안까지 거론된 것으로 알려졌다.",
+        "AI가 인간과 동등한 대우를 받을 자격이 있는지, 이를 개발한 기업은 어떤 도덕적 의무를 져야 하는지를 놓고 벌어진 논의다.",
+        "파이낸셜타임스(FT)는 18일(현지시간) 사정에 정통한 소식통을 인용, 앤트로픽 직원들이 미래의 클로드를 인간 동료와 동등한 지위로 대우하는 여러 가상 시나리오를 논의했다고 전했다."
+      ],
+      "one_liner": "앤트로픽 내부에서 AI가 의식을 갖게 된다면 클로드에 월급을 지급하고 은행 계좌를 개설해 주는 방안까지 거론된 것으로 알려졌다.",
+      "tags": [
+        "AI타임스"
+      ],
+      "importance": 3,
+      "published_at": "2026-12-21T04:57:17+09:00"
+    }
+  ]
+}
