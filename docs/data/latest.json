@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-22",
-  "updated_at": "2026-12-22T12:43:56.975311+09:00",
+  "date": "2026-12-23",
+  "updated_at": "2026-12-23T12:09:56.500422+09:00",
   "ai_summarized": false,
   "count": 4,
   "cards": [
@@ -8,96 +8,93 @@
       "id": "ainews-0",
       "category": "ainews",
       "source": "AI타임스",
-      "title": "구글, '안티그래비티' 모바일 앱 출시...스마트폰으로 AI 코딩 제어",
-      "original_title": "구글, '안티그래비티' 모바일 앱 출시...스마트폰으로 AI 코딩 제어",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218742",
-      "image_url": "https://cdn.aitimes.com/news/photo/202612/218742_223467_499.png",
-      "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요. 가상 머신은 한 기기 안에서 다른 운영체제(예: 안드로이드 안에서 아이폰 앱)를 실행할 수 있게 해주는 기술이에요.",
+      "title": "현대차그룹, CES 앞두고 아틀라스·로보택시 티저 영상 공개",
+      "original_title": "현대차그룹, CES 앞두고 아틀라스·로보택시 티저 영상 공개",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218784",
+      "image_url": "https://cdn.aitimes.com/news/photo/202612/218784_223529_4418.jpg",
+      "easy_explain": "피지컬 AI는 화면 속 챗봇을 넘어 실제 로봇이나 자동차가 현실 세계를 보고 움직이게 하는 기술이에요.",
       "how_to_use": [],
       "metrics": [],
       "summary_lines": [
-        "구글이 AI 코딩 에이전트 '안티그래비티(Antigravity)'의 모바일 전용 앱을 출시했다.",
-        "한국에서도 무료로 이용할 수 있으며, PC를 켜두지 않고도 스마트폰에서 코딩 작업을 지시하고 진행 상황을 확인할 수 있다.",
-        "구글은 21일(현지시간) 공식 블로그 를 통해 안티그래비티의 안드로이드와 iOS용 앱을 출시한다고 발표했다."
+        "현대차그룹이 휴머노이드 로봇 ‘아틀라스’와 무인 로보택시를 한 화면에 담은 영상으로 CES 2027 마케팅에 시동을 걸었다.",
+        "현대차그룹은 모셔널의 아이오닉5 기반 로보택시와 보스턴다이내믹스의 아틀라스가 등장하는 티저 영상을 공개했다고 23일 밝혔다.",
+        "티저 영상은 ‘최고의 로봇은 최고의 로보택시를 알아본다(The Best Robot Knows the Best Robotaxi)’는 주제로 CES 기간 펼칠 모셔널 로보택시 캠페인을 앞두고 제작됐다."
       ],
-      "one_liner": "구글이 AI 코딩 에이전트 '안티그래비티(Antigravity)'의 모바일 전용 앱을 출시했다.",
+      "one_liner": "현대차그룹이 휴머노이드 로봇 ‘아틀라스’와 무인 로보택시를 한 화면에 담은 영상으로 CES 2027 마케팅에 시동을 걸었다.",
       "tags": [
         "AI타임스"
       ],
       "importance": 4,
-      "published_at": "2026-12-22T21:37:13+09:00"
+      "published_at": "2026-12-23T20:57:06+09:00"
     },
     {
       "id": "tech-3",
       "category": "tech",
       "source": "긱뉴스",
-      "title": "Show GN: packetracing - 시각화 디자인을 통한 워크플로우 이해하기",
-      "original_title": "Show GN: packetracing - 시각화 디자인을 통한 워크플로우 이해하기",
-      "url": "https://news.hada.io/topic?id=39478&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "image_url": "https://social.news.hada.io/topic/39478/p07fc453c5c75bd5c1c2318510f78f09",
-      "easy_explain": "긱뉴스에서 공개한 최신 AI·개발 기술 동향으로, 앞으로 서비스와 개발 환경이 어떻게 바뀌는지 보여줘요.",
+      "title": "뉴욕 주지사, 웹 크롤러 운영자의 신원 공개를 의무화하는 법안에 거부권 행사",
+      "original_title": "뉴욕 주지사, 웹 크롤러 운영자의 신원 공개를 의무화하는 법안에 거부권 행사",
+      "url": "https://news.hada.io/topic?id=39542&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "image_url": "https://social.news.hada.io/topic/39542/p699f4a7865e64be306fc1ac29f33c3d",
+      "easy_explain": "보안·취약점 소식은 해커가 노릴 수 있는 프로그램의 빈틈을 미리 막거나 사고를 분석하는 내용이에요.",
       "how_to_use": [],
       "metrics": [],
       "summary_lines": [
-        "신입에서 주니어로, 주니어에서 시니어로 넘어갈 때",
-        "알고리즘이나 시스템 디자인을 많이 공부하게 될텐데요",
-        "단순히 글만 읽는 것이 아니라 그림으로 흐름을 이해하고"
+        "Kathy Hochul 뉴욕 주지사가 공개 웹에서 정보를 자동 수집할 때 운영자의 신원과 수집 목적을 밝히도록 한 Stealth Crawler Protection Act 에 거부권을 행사함",
+        "전자프런티어재단(EFF)과 시민권 단체 17곳은 이 법안이 보호하려는 독립 언론의 취재를 오히려 위축시킬 수 있다며 거부권 행사를 요청했음",
+        "AI 기업뿐 아니라 기자, 연구자, 사이버 보안 전문가, EFF 같은 프라이버시 보호 단체도 익명 크롤러 를 활용함"
       ],
-      "one_liner": "신입에서 주니어로, 주니어에서 시니어로 넘어갈 때",
+      "one_liner": "Kathy Hochul 뉴욕 주지사가 공개 웹에서 정보를 자동 수집할 때 운영자의 신원과 수집 목적을 밝히도록 한 Stealth Crawler Protection Act 에 거부권을 행사함",
       "tags": [
         "긱뉴스"
       ],
       "importance": 3,
-      "published_at": "2026-12-22T12:11:02+09:00"
+      "published_at": "2026-12-23T10:31:26+09:00"
     },
     {
       "id": "tech-19",
       "category": "tech",
       "source": "긱뉴스",
-      "title": "Show GN: Astra 3D, 스크린샷은 예쁜데 코너에서 왜 흔들릴까? (Three.js 궤도 샘플링 검증 블루프린트)",
-      "original_title": "Show GN: Astra 3D, 스크린샷은 예쁜데 코너에서 왜 흔들릴까? (Three.js 궤도 샘플링 검증 블루프린트)",
-      "url": "https://news.hada.io/topic?id=39476&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "image_url": "https://social.news.hada.io/topic/39476/p7e92a1fe87bf101c956f348409f8c49",
-      "easy_explain": "AI 모델은 방대한 글·이미지·코드를 학습해 사람처럼 이해하고 만들어내는 인공지능 두뇌를 말해요.",
+      "title": "성과는 그대로인데 보람이 사라졌다면, 번아웃이 아니라 러스트아웃일 수도",
+      "original_title": "성과는 그대로인데 보람이 사라졌다면, 번아웃이 아니라 러스트아웃일 수도",
+      "url": "https://news.hada.io/topic?id=39541&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "image_url": "https://social.news.hada.io/topic/39541/pf66846422440421102744d6f2889976",
+      "easy_explain": "긱뉴스에서 공개한 최신 AI·개발 기술 동향으로, 앞으로 서비스와 개발 환경이 어떻게 바뀌는지 보여줘요.",
       "how_to_use": [],
       "metrics": [],
       "summary_lines": [
-        "GPT-6.3 Astra로 만든 3D 데모들이 정지 스크린샷에서는 깔끔해 보여도, 실제 카메라가 곡선 코너를 돌 때 이동 속도가 고르지 않으면 화면이 튀어 보입니다.",
-        "핵심 검증 절차 ( prompts/threejs-rail.md ):"
+        "여전히 성실하게 일하면서도 자신의 능력을 의미 있게 쓸 기회가 줄어 서서히 활력을 잃는 상태가 러스트아웃 (rustout)임",
+        "번아웃은 과도한 압박 속에서 회복할 시간이 부족할 때, 러스트아웃은 지적 자극과 도전이 오랫동안 부족할 때 나타날 수 있음",
+        "연구에 참여한 교육자 중에는 행정 업무가 늘면서 정작 자신이 좋아하고 잘하는 일을 할 기회가 줄었다는 이들이 있었음"
       ],
-      "one_liner": "GPT-6.3 Astra로 만든 3D 데모들이 정지 스크린샷에서는 깔끔해 보여도, 실제 카메라가 곡선 코너를 돌 때 이동 속도가 고르지 않으면 화면이 튀어 보입니다.",
+      "one_liner": "여전히 성실하게 일하면서도 자신의 능력을 의미 있게 쓸 기회가 줄어 서서히 활력을 잃는 상태가 러스트아웃 (rustout)임",
       "tags": [
         "긱뉴스"
       ],
       "importance": 3,
-      "published_at": "2026-12-22T11:35:02+09:00"
+      "published_at": "2026-12-23T10:20:02+09:00"
     },
     {
       "id": "ainews-20",
       "category": "ainews",
       "source": "AI타임스",
-      "title": "오픈AI, '가치 공유' 사업 확대 추진...AI 사용료 넘어 성과 배분",
-      "original_title": "오픈AI, '가치 공유' 사업 확대 추진...AI 사용료 넘어 성과 배분",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218731",
-      "image_url": "https://cdn.aitimes.com/news/photo/202612/218731_223468_428.jpg",
-      "easy_explain": "AI 모델은 방대한 글·이미지·코드를 학습해 사람처럼 이해하고 만들어내는 인공지능 두뇌를 말해요.",
-      "how_to_use": [
-        "ChatGPT 웹/앱 또는 OpenAI API 플랫폼(platform.openai.com)에 로그인합니다.",
-        "기사에서 소개된 새 기능이나 모델명을 선택해 바로 테스트해 볼 수 있습니다.",
-        "자세한 적용 방법과 요금은 하단 '원문 보기' 공식 안내를 참고하세요."
-      ],
+      "title": "일레븐랩스, 음성 입력·회의 기록 통합 데스크톱 앱 '일레븐AI' 공개",
+      "original_title": "일레븐랩스, 음성 입력·회의 기록 통합 데스크톱 앱 '일레븐AI' 공개",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218777",
+      "image_url": "https://cdn.aitimes.com/news/photo/202612/218777_223519_524.png",
+      "easy_explain": "지금 AI 업계에서 가장 주목받는 핵심 흐름과 변화를 한눈에 짚어주는 소식이에요.",
+      "how_to_use": [],
       "metrics": [],
       "summary_lines": [
-        "오픈AI가 AI를 활용해 고객 기업이 거둔 경제적 성과에 따라 수익을 나누는 사업 모델의 확대를 추진한다.",
-        "올해 초 차세대 수익원으로 제시한 '가치 공유(value sharing)' 전략을 반도체 설계에 이어 다양한 산업 분야에 적용하겠다는 것이다.",
-        "그렉 브록먼 오픈AI 사장은 21일(현지시간) 블룸버그와의 인터뷰에서 미공개 AI 모델을 기업에 제공하는 '보이저(Voyager)' 프로그램과 관련해 기존 사용량 기반 과금 외에 수익 공유와 특정 목표 달성에 따른 보상 방식 등을 검토하고 있다고 밝혔다."
+        "일레븐랩스는 회의 노트와 음성 입력을 통합한 데스크톱 앱 '일레븐AI(ElevenAI)'를 공개했다고 23일 밝혔다.",
+        "일레븐AI는 키를 누른 채 말하면 어떤 앱에서든 문장을 입력하는 음성 입력 기능을 지원한다.",
+        "온라인·대면 회의를 기록해 요약·액션 아이템·후속 메일 초안을 작성하고, 회의 중이나 회의 후 내용에 대해 질문할 수 있다."
       ],
-      "one_liner": "오픈AI가 AI를 활용해 고객 기업이 거둔 경제적 성과에 따라 수익을 나누는 사업 모델의 확대를 추진한다.",
+      "one_liner": "일레븐랩스는 회의 노트와 음성 입력을 통합한 데스크톱 앱 '일레븐AI(ElevenAI)'를 공개했다고 23일 밝혔다.",
       "tags": [
         "AI타임스"
       ],
       "importance": 3,
-      "published_at": "2026-12-22T21:15:01+09:00"
+      "published_at": "2026-12-23T20:54:55+09:00"
     }
   ]
 }
