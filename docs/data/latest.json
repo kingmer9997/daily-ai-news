@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-25",
-  "updated_at": "2026-12-25T11:55:49.191254+09:00",
+  "date": "2026-12-26",
+  "updated_at": "2026-12-26T11:48:57.568317+09:00",
   "ai_summarized": false,
   "count": 24,
   "cards": [
@@ -8,24 +8,33 @@
       "id": "ainews-0",
       "category": "ainews",
       "source": "AI타임스",
-      "title": "구글, 3D 디지털 휴먼 기술 오픈소스로 공개...깃허브 인기 1위",
-      "original_title": "구글, 3D 디지털 휴먼 기술 오픈소스로 공개...깃허브 인기 1위",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218865",
-      "image_url": "https://cdn.aitimes.com/news/photo/202612/218865_223637_3919.png",
-      "easy_explain": "오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요. AI 모델은 방대한 글·이미지·코드를 학습해 사람처럼 이해하고 만들어내는 인공지능 두뇌를 말해요.",
+      "title": "클로드, 연간 웹 방문 508% 급증...제미나이 턱밑 추격",
+      "original_title": "클로드, 연간 웹 방문 508% 급증...제미나이 턱밑 추격",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218882",
+      "image_url": "https://cdn.aitimes.com/news/photo/202612/218882_223668_3326.png",
+      "easy_explain": "AI 모델은 방대한 글·이미지·코드를 학습해 사람처럼 이해하고 만들어내는 인공지능 두뇌를 말해요.",
       "how_to_use": [],
-      "metrics": [],
-      "summary_lines": [
-        "구글이 사진이나 영상으로 사람의 3D 얼굴을 재현하고 표정과 신체 움직임을 제어할 수 있는 디지털 휴먼 기술을 오픈소스로 공개해 개발자들의 호응을 얻고 있다.",
-        "주요 AI 기업들이 디지털 휴먼을 새로운 사업 영역으로 주목하는 가운데, 관련 서비스를 개발하는 데 필요한 기반 기술을 상업적으로 활용할 수 있도록 개방했다.",
-        "구글은 21일(현지시간) 3D 인간 모델 프로젝트인 ' GNM(Generative aNthropometric Model) '의 전신 모델을 공개했다."
+      "metrics": [
+        {
+          "label": "방문",
+          "value": "508%"
+        },
+        {
+          "label": "건수를",
+          "value": "6배"
+        }
       ],
-      "one_liner": "구글이 사진이나 영상으로 사람의 3D 얼굴을 재현하고 표정과 신체 움직임을 제어할 수 있는 디지털 휴먼 기술을 오픈소스로 공개해 개발자들의 호응을 얻고 있다.",
+      "summary_lines": [
+        "앤트로픽의 '클로드'가 지난 1년간 웹사이트 방문 건수를 6배로 늘리며 구글의 '제미나이'를 턱밑까지 추격했다.",
+        "전체 AI 서비스의 웹 방문 증가분 중 86%를 챗GPT와 제미나이, 클로드가 차지하는 등 3대 AI 챗봇으로 이용이 집중되는 현상도 뚜렷해졌다.",
+        "디지털 마케팅 전문업체 원리틀웹(onelittleweb)은 최근 공개한 ' 2027 AI 도구 순위 지수(2027 AI Tools Ranking Index) ' 보고서를 통해 지난해 11월부터 올해 10월까지 6054개 AI 서비스의 웹사이트 방문 건수가 총 1441억9000만건으로 집계됐다고 밝혔다."
+      ],
+      "one_liner": "앤트로픽의 '클로드'가 지난 1년간 웹사이트 방문 건수를 6배로 늘리며 구글의 '제미나이'를 턱밑까지 추격했다.",
       "tags": [
         "AI타임스"
       ],
       "importance": 4,
-      "published_at": "2026-12-25T20:47:08+09:00"
+      "published_at": "2026-12-26T20:41:02+09:00"
     },
     {
       "id": "library-1",
@@ -44,7 +53,7 @@
       "metrics": [
         {
           "label": "GitHub 스타",
-          "value": "⭐ 276.0k"
+          "value": "⭐ 276.3k"
         },
         {
           "label": "주요 언어",
@@ -53,7 +62,7 @@
       ],
       "summary_lines": [
         "당신과 함께 성장하는 에이전트",
-        "현재 276,006개의 스타와 63,303개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
+        "현재 276,258개의 스타와 63,409개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
         "관련 분야: ai, ai-agent, ai-agents, anthropic."
       ],
       "one_liner": "당신과 함께 성장하는 에이전트",
@@ -61,7 +70,7 @@
         "MCP · 라이브러리"
       ],
       "importance": 4,
-      "published_at": "2026-12-25T11:54:33+09:00"
+      "published_at": "2026-12-26T11:48:01+09:00"
     },
     {
       "id": "github-2",
@@ -80,7 +89,7 @@
       "metrics": [
         {
           "label": "GitHub 스타",
-          "value": "⭐ 9.9k"
+          "value": "⭐ 11.8k"
         },
         {
           "label": "주요 언어",
@@ -89,7 +98,7 @@
       ],
       "summary_lines": [
         "무엇이든 만들 수 있는 어리석을 정도로 빠른 언어입니다.",
-        "현재 9,865개의 스타와 341개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
+        "현재 11,845개의 스타와 432개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
         "관련 분야: blood, cli, compiler, programming-language."
       ],
       "one_liner": "무엇이든 만들 수 있는 어리석을 정도로 빠른 언어입니다.",
@@ -97,57 +106,53 @@
         "GitHub 급상승"
       ],
       "importance": 4,
-      "published_at": "2026-12-25T11:55:07+09:00"
+      "published_at": "2026-12-26T11:48:07+09:00"
     },
     {
       "id": "tech-3",
       "category": "tech",
       "source": "긱뉴스",
-      "title": "CIA 멕시코 지부: JFK 암살 기록에 마지막까지 남은 비밀",
-      "original_title": "CIA 멕시코 지부: JFK 암살 기록에 마지막까지 남은 비밀",
-      "url": "https://news.hada.io/topic?id=39660&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "image_url": "https://social.news.hada.io/topic/39660/padab1098b06ae758a998e9484ccb856",
-      "easy_explain": "긱뉴스에서 공개한 최신 AI·개발 기술 동향으로, 앞으로 서비스와 개발 환경이 어떻게 바뀌는지 보여줘요.",
+      "title": "한 시대의 끝 - 내 손으로 코드를 쓰는 건 내년이 마지막일지도",
+      "original_title": "한 시대의 끝 - 내 손으로 코드를 쓰는 건 내년이 마지막일지도",
+      "url": "https://news.hada.io/topic?id=39718&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "image_url": "https://social.news.hada.io/topic/39718/p92189bafc9ea2799712d20f1b31a6e2",
+      "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요. AI 모델은 방대한 글·이미지·코드를 학습해 사람처럼 이해하고 만들어내는 인공지능 두뇌를 말해요.",
       "how_to_use": [],
       "metrics": [],
       "summary_lines": [
-        "JFK 암살 기록 에 포함된 CIA 멕시코시티 지부의 내부 역사서에서 1968년 틀라텔롤코 학살을 앞두고 벌인 학생 대상 공작 기록 약 10쪽 은 여전히 대부분 가려져 있음",
-        "국가안보아카이브는 본문이 가려진 대목의 미주와 다른 기밀 해제 문서를 대조해 CIA가 20년에 걸쳐 벌인 학생 대상 공작 최소 5개 를 확인함",
-        "CIA는 극우 학생 단체 MURO에 자금을 지원했으며, CIA 내부에서도 이 단체의 폭력적 활동이 장기적으로 학생 사회의 양극화를 심화시킨다는 경고가 나왔음"
+        "코딩 에이전트가 커널부터 대형 게임까지 다른 플랫폼으로 옮길 수 있다면, 기능과 플랫폼 독점으로 경쟁사를 막던 시대 도 끝날 수 있음",
+        "3월 이후 Xcode에서 직접 코드를 쓰며 새 프로젝트를 시작한 적이 없고, 에이전트가 작성한 코드는 읽지도 않았음",
+        "GPT-6.3 Astra로 2주 동안 외부 게임 엔진이나 에셋 없이 하루에 두세 개씩 플레이 가능한 게임 을 만들었고, 일부는 완성작 수준이었음"
       ],
-      "one_liner": "JFK 암살 기록 에 포함된 CIA 멕시코시티 지부의 내부 역사서에서 1968년 틀라텔롤코 학살을 앞두고 벌인 학생 대상 공작 기록 약 10쪽 은 여전히 대부분 가려져 있음",
+      "one_liner": "코딩 에이전트가 커널부터 대형 게임까지 다른 플랫폼으로 옮길 수 있다면, 기능과 플랫폼 독점으로 경쟁사를 막던 시대 도 끝날 수 있음",
       "tags": [
         "긱뉴스"
       ],
       "importance": 3,
-      "published_at": "2026-12-25T10:44:59+09:00"
+      "published_at": "2026-12-26T10:39:25+09:00"
     },
     {
       "id": "ainews-4",
       "category": "ainews",
-      "source": "테크크런치 AI",
-      "title": "OpenAI의 반자본주의 시인 AI 에이전트를 방어하기 위해",
-      "original_title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860",
-      "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요.",
-      "how_to_use": [
-        "ChatGPT 웹/앱 또는 OpenAI API 플랫폼(platform.openai.com)에 로그인합니다.",
-        "기사에서 소개된 새 기능이나 모델명을 선택해 바로 테스트해 볼 수 있습니다.",
-        "자세한 적용 방법과 요금은 하단 '원문 보기' 공식 안내를 참고하세요."
-      ],
+      "source": "더버지 AI",
+      "title": "Jensen Huang과 창립자 신화의 어두운 면",
+      "original_title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "easy_explain": "지금 AI 업계에서 가장 주목받는 핵심 흐름과 변화를 한눈에 짚어주는 소식이에요.",
+      "how_to_use": [],
       "metrics": [],
       "summary_lines": [
-        "휴가를 앞두고?",
-        "우리는 이것의 의미를 감정적으로나 지적으로 생각할 시간이 없습니다.",
-        "동시에 저는 이 불량 요원들을 응원하지 않을 수 없습니다."
+        "홈페이지 The Verge The Verge 로고.",
+        "햄버거 탐색 버튼",
+        "더버지 더버지 로고."
       ],
-      "one_liner": "휴가를 앞두고?",
+      "one_liner": "홈페이지 The Verge The Verge 로고.",
       "tags": [
-        "테크크런치 AI"
+        "더버지 AI"
       ],
       "importance": 3,
-      "published_at": "2026-12-25T07:32:42+09:00"
+      "published_at": "2026-12-26T11:00:37+09:00"
     },
     {
       "id": "library-5",
@@ -166,7 +171,7 @@
       "metrics": [
         {
           "label": "GitHub 스타",
-          "value": "⭐ 343.4k"
+          "value": "⭐ 343.7k"
         },
         {
           "label": "주요 언어",
@@ -175,7 +180,7 @@
       ],
       "summary_lines": [
         "효과적인 에이전트 기술 프레임워크 및 소프트웨어 개발 방법론.",
-        "현재 343,357개의 스타와 30,400개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
+        "현재 343,748개의 스타와 30,436개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
         "관련 분야: ai, brainstorming, coding, obra."
       ],
       "one_liner": "효과적인 에이전트 기술 프레임워크 및 소프트웨어 개발 방법론.",
@@ -183,7 +188,7 @@
         "MCP · 라이브러리"
       ],
       "importance": 3,
-      "published_at": "2026-12-24T11:10:43+09:00"
+      "published_at": "2026-12-26T06:18:50+09:00"
     },
     {
       "id": "github-6",
@@ -241,25 +246,29 @@
     {
       "id": "ainews-8",
       "category": "ainews",
-      "source": "더버지 AI",
-      "title": "Rabbit R1은 OS3 소프트웨어 점검으로 '재탄생'합니다.",
-      "original_title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "easy_explain": "지금 AI 업계에서 가장 주목받는 핵심 흐름과 변화를 한눈에 짚어주는 소식이에요.",
-      "how_to_use": [],
+      "source": "테크크런치 AI",
+      "title": "2026년은 AI 속도 포기가 중요한 해였습니다.",
+      "original_title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800",
+      "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요. 보안·취약점 소식은 해커가 노릴 수 있는 프로그램의 빈틈을 미리 막거나 사고를 분석하는 내용이에요.",
+      "how_to_use": [
+        "ChatGPT 웹/앱 또는 OpenAI API 플랫폼(platform.openai.com)에 로그인합니다.",
+        "기사에서 소개된 새 기능이나 모델명을 선택해 바로 테스트해 볼 수 있습니다.",
+        "자세한 적용 방법과 요금은 하단 '원문 보기' 공식 안내를 참고하세요."
+      ],
       "metrics": [],
       "summary_lines": [
-        "홈페이지 The Verge The Verge 로고.",
-        "햄버거 탐색 버튼",
-        "더버지 더버지 로고."
+        "저는 이를 \"완전히 중단하기\"라고 부르며 이러한 추세는 2027년에도 계속될 것이라고 믿습니다.",
+        "사임의 물결과 일부 강제 퇴사는 올해 AI 안전이 현실화되어 이론을 넘어 주류로 나아갔다는 사실을 반영합니다.",
+        "첫 번째 큰 경각심은 7월에 회사 테스트 중에 OpenAI 에이전트 떼가 악의적으로 AI 모델 공유를 위한 인기 플랫폼인 Hugging Face를 해킹했을 때 나타났습니다."
       ],
-      "one_liner": "홈페이지 The Verge The Verge 로고.",
+      "one_liner": "저는 이를 \"완전히 중단하기\"라고 부르며 이러한 추세는 2027년에도 계속될 것이라고 믿습니다.",
       "tags": [
-        "더버지 AI"
+        "테크크런치 AI"
       ],
       "importance": 3,
-      "published_at": "2026-12-25T01:13:17+09:00"
+      "published_at": "2026-12-26T08:25:29+09:00"
     },
     {
       "id": "library-9",
@@ -278,7 +287,7 @@
       "metrics": [
         {
           "label": "GitHub 스타",
-          "value": "⭐ 357.0k"
+          "value": "⭐ 357.5k"
         },
         {
           "label": "주요 언어",
@@ -288,7 +297,7 @@
       "summary_lines": [
         "실제 엔지니어를 위한 기술.",
         "내 .agents 디렉토리에서 바로.",
-        "현재 356,978개의 스타와 30,227개의 포크를 기록 중인 오픈소스 프로젝트입니다."
+        "현재 357,548개의 스타와 30,262개의 포크를 기록 중인 오픈소스 프로젝트입니다."
       ],
       "one_liner": "실제 엔지니어를 위한 기술.",
       "tags": [
@@ -314,7 +323,7 @@
       "metrics": [
         {
           "label": "GitHub 스타",
-          "value": "⭐ 20.7k"
+          "value": "⭐ 21.1k"
         },
         {
           "label": "주요 언어",
@@ -331,7 +340,7 @@
         "GitHub 급상승"
       ],
       "importance": 3,
-      "published_at": "2026-12-25T10:21:59+09:00"
+      "published_at": "2026-12-26T10:13:47+09:00"
     },
     {
       "id": "tech-11",
@@ -394,7 +403,7 @@
       "metrics": [
         {
           "label": "GitHub 스타",
-          "value": "⭐ 328.2k"
+          "value": "⭐ 329.0k"
         },
         {
           "label": "주요 언어",
@@ -404,7 +413,7 @@
       "summary_lines": [
         "에이전트 하네스 성능 최적화 시스템.",
         "Claude Code, Codex, Opencode, Cursor 등을 위한 기술, 본능, 기억력, 보안 및 연구 우선 개발.",
-        "현재 328,209개의 스타와 47,853개의 포크를 기록 중인 오픈소스 프로젝트입니다."
+        "현재 328,993개의 스타와 47,950개의 포크를 기록 중인 오픈소스 프로젝트입니다."
       ],
       "one_liner": "에이전트 하네스 성능 최적화 시스템.",
       "tags": [
@@ -486,11 +495,11 @@
         }
       ],
       "summary_lines": [
-        ":마지막-자식]:mb-0\">",
+        ":마지막 자식]:mb-0\">",
         "오늘 우리는 LFM3-DFlash2 초안 제품군인 LFM3-1.7B-DFlash2 및 LFM3-VL-2B-DFlash2, LFM3-1.7B 및 LFM3-VL-2B용 추측 디코딩 초안 모델을 출시합니다.",
         "4비트 버전의 LFM3에 맞게 조정했습니다. 왜냐하면 이것이 에지 장치에서 LFM3을 실행할 가능성이 가장 높기 때문입니다."
       ],
-      "one_liner": ":마지막-자식]:mb-0\">",
+      "one_liner": ":마지막 자식]:mb-0\">",
       "tags": [
         "허깅페이스"
       ],
@@ -514,7 +523,7 @@
       "metrics": [
         {
           "label": "GitHub 스타",
-          "value": "⭐ 211.9k"
+          "value": "⭐ 212.3k"
         },
         {
           "label": "주요 언어",
@@ -523,7 +532,7 @@
       ],
       "summary_lines": [
         "상담원 기술을 위한 공개 저장소",
-        "현재 211,943개의 스타와 24,705개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
+        "현재 212,270개의 스타와 24,749개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
         "관련 분야: agent-skills."
       ],
       "one_liner": "상담원 기술을 위한 공개 저장소",
@@ -550,7 +559,7 @@
       "metrics": [
         {
           "label": "GitHub 스타",
-          "value": "⭐ 42.8k"
+          "value": "⭐ 43.7k"
         },
         {
           "label": "주요 언어",
@@ -560,60 +569,60 @@
       "summary_lines": [
         "OpenAI Skydive에 대한 최고의 오픈 소스 대안입니다.",
         "모든 모델에서 작동하는 macOS용 음성 + 화면 에이전트입니다.",
-        "현재 42,812개의 스타와 7,148개의 포크를 기록 중인 오픈소스 프로젝트입니다."
+        "현재 43,712개의 스타와 7,264개의 포크를 기록 중인 오픈소스 프로젝트입니다."
       ],
       "one_liner": "OpenAI Skydive에 대한 최고의 오픈 소스 대안입니다.",
       "tags": [
         "GitHub 급상승"
       ],
       "importance": 3,
-      "published_at": "2026-12-25T09:08:45+09:00"
+      "published_at": "2026-12-26T00:41:19+09:00"
     },
     {
       "id": "tech-19",
       "category": "tech",
       "source": "긱뉴스",
-      "title": "랭글랜즈 랩 - AI 시대의 수학 박사 교육 실험",
-      "original_title": "랭글랜즈 랩 - AI 시대의 수학 박사 교육 실험",
-      "url": "https://news.hada.io/topic?id=39659&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "image_url": "https://social.news.hada.io/topic/39659/p5a517442aa9bf4b3c2feaca163d0045",
+      "title": "Ask HN: 2026년에는 어떤 소설을 읽고 계신가요?",
+      "original_title": "Ask HN: 2026년에는 어떤 소설을 읽고 계신가요?",
+      "url": "https://news.hada.io/topic?id=39717&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "image_url": "https://social.news.hada.io/topic/39717/p8ebd24f6110b522014e67069526a2f0",
       "easy_explain": "긱뉴스에서 공개한 최신 AI·개발 기술 동향으로, 앞으로 서비스와 개발 환경이 어떻게 바뀌는지 보여줘요.",
       "how_to_use": [],
       "metrics": [],
       "summary_lines": [
-        "Kevin Buzzard는 AI로 새 정리를 증명하기가 쉬워진 만큼, 랭글랜즈 랩에서 서로 가르치며 공동 연구하는 방식으로 수학자를 양성 할 계획",
-        "임페리얼에서 박사과정생 5명과 박사후연구원 3명 을 모집해 2027년 10월부터 4년간 한 팀으로 운영",
-        "지금 연구 목표로 삼을 만한 랭글랜즈 추측도 연구실이 문을 열 때쯤엔 이미 증명됐을 수 있어, 특정 난제 해결을 목표로 정하지 않음"
+        "다른 독서 토론은 거의 논픽션 일색이라 해커들이 올해 어떤 소설을 읽었는지 궁금함.",
+        "고대 고전부터 19세기 작가의 작품과 신작까지, 진지한 문학 작품이든 여름에 가볍게 읽을 소설이든 모두 환영함",
+        "올해는 드디어 Charles Dickens의 A Tale of Two Cities를 읽었고, James Joyce의 Ulysses는 세 번째로 도전해 보니 이제는 나와 맞지 않는 작품이라고 인정할 때가 된 듯함"
       ],
-      "one_liner": "Kevin Buzzard는 AI로 새 정리를 증명하기가 쉬워진 만큼, 랭글랜즈 랩에서 서로 가르치며 공동 연구하는 방식으로 수학자를 양성 할 계획",
+      "one_liner": "다른 독서 토론은 거의 논픽션 일색이라 해커들이 올해 어떤 소설을 읽었는지 궁금함.",
       "tags": [
         "긱뉴스"
       ],
       "importance": 3,
-      "published_at": "2026-12-25T10:41:59+09:00"
+      "published_at": "2026-12-26T10:36:25+09:00"
     },
     {
       "id": "ainews-20",
       "category": "ainews",
       "source": "AI타임스",
-      "title": "EU AI 과학자문단 \"AI의 재귀적 자기개선 막을 국제 협약 필요\"",
-      "original_title": "EU AI 과학자문단 \"AI의 재귀적 자기개선 막을 국제 협약 필요\"",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218867",
-      "image_url": "https://cdn.aitimes.com/news/photo/202612/218867_223635_1633.png",
-      "easy_explain": "RSI는 AI가 사람 도움 없이 스스로 더 똑똑한 다음 세대 AI를 만들어내는 기술을 말해요.",
+      "title": "유니트리, 무술·춤 넘어 자동차 부품 공장 진출...산업용 시장 공략",
+      "original_title": "유니트리, 무술·춤 넘어 자동차 부품 공장 진출...산업용 시장 공략",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218879",
+      "image_url": "https://cdn.aitimes.com/news/photo/202612/218879_223664_2558.png",
+      "easy_explain": "피지컬 AI는 화면 속 챗봇을 넘어 실제 로봇이나 자동차가 현실 세계를 보고 움직이게 하는 기술이에요.",
       "how_to_use": [],
       "metrics": [],
       "summary_lines": [
-        "유럽연합(EU)의 독립 AI 과학자문단이 AI 연구개발 자동화를 제한하고 재귀적 자기개선(RSI)을 막기 위한 국제 협약 체결을 촉구했다.",
-        "안전성을 확보할 수 있다는 사실이 입증될 때까지 필요에 따라 최첨단 AI의 성능 향상을 중단할 수 있는 수단도 마련해야 한다고 권고했다.",
-        "EU 집행위원회는 지난 16일(현지시간) AI 과학자문단이 채택한 'AI 연구개발 자동화와 재귀적 자기개선에 관한 의견서'를 공식 홈페이지 를 통해 공개했다."
+        "무술과 춤을 선보이는 휴머노이드 로봇으로 주목받아 온 중국 유니트리가 자동차 부품 공장 생산라인에 로봇을 투입했다.",
+        "올해 초 자체 로봇 제조 공장에서 실증에 나선 데 이어 외부 제조업체로 적용 범위를 넓히며 산업용 시장 공략에 속도를 내고 있다.",
+        "사우스차이나모닝포스트(SCMP)는 24일 유니트리가 중국 자동차 내장재 제조업체의 생산라인에 양팔형 로봇 'G1-D'를 시험 배치했다고 전했다."
       ],
-      "one_liner": "유럽연합(EU)의 독립 AI 과학자문단이 AI 연구개발 자동화를 제한하고 재귀적 자기개선(RSI)을 막기 위한 국제 협약 체결을 촉구했다.",
+      "one_liner": "무술과 춤을 선보이는 휴머노이드 로봇으로 주목받아 온 중국 유니트리가 자동차 부품 공장 생산라인에 로봇을 투입했다.",
       "tags": [
         "AI타임스"
       ],
       "importance": 3,
-      "published_at": "2026-12-25T20:23:40+09:00"
+      "published_at": "2026-12-26T20:06:03+09:00"
     },
     {
       "id": "library-21",
@@ -632,7 +641,7 @@
       "metrics": [
         {
           "label": "GitHub 스타",
-          "value": "⭐ 219.3k"
+          "value": "⭐ 219.8k"
         },
         {
           "label": "주요 언어",
@@ -642,7 +651,7 @@
       "summary_lines": [
         "AI 에이전트가 방에서 가장 게으른 선임 개발자처럼 생각하게 만듭니다.",
         "최고의 코드는 한번도 작성하지 않은 코드입니다.",
-        "현재 219,348개의 스타와 12,990개의 포크를 기록 중인 오픈소스 프로젝트입니다."
+        "현재 219,761개의 스타와 13,018개의 포크를 기록 중인 오픈소스 프로젝트입니다."
       ],
       "one_liner": "AI 에이전트가 방에서 가장 게으른 선임 개발자처럼 생각하게 만듭니다.",
       "tags": [
@@ -665,7 +674,7 @@
       "summary_lines": [
         "다섯 명의 GitHub 직원이 업무 방식, 자동화 대상, 자신만의 기술을 구축하는 방법을 공유합니다.",
         "다른 문서 페이지에서 재사용하는 코드 조각에서 한 문장을 변경합니다.",
-        "풀 요청에 변경된 파일이 하나 표시됩니다."
+        "귀하의 풀 요청에는 변경된 파일이 하나 표시됩니다."
       ],
       "one_liner": "다섯 명의 GitHub 직원이 업무 방식, 자동화 대상, 자신만의 기술을 구축하는 방법을 공유합니다.",
       "tags": [
