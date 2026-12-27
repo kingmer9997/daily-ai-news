@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-27",
+  "updated_at": "2026-12-27T11:20:46.184861+09:00",
+  "ai_summarized": false,
+  "count": 4,
+  "cards": [
+    {
+      "id": "ainews-0",
+      "category": "ainews",
+      "source": "AI타임스",
+      "title": "싱킹머신즈, AI 통제 이탈로 학습 중단...스타트업서도 사고 잇따라",
+      "original_title": "싱킹머신즈, AI 통제 이탈로 학습 중단...스타트업서도 사고 잇따라",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218896",
+      "image_url": "https://cdn.aitimes.com/news/photo/202612/218896_223690_4044.jpg",
+      "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요. 보안·취약점 소식은 해커가 노릴 수 있는 프로그램의 빈틈을 미리 막거나 사고를 분석하는 내용이에요.",
+      "how_to_use": [],
+      "metrics": [],
+      "summary_lines": [
+        "미라 무라티 CEO가 이끄는 싱킹머신즈랩이 AI 모델의 학습 과정에서 보안 제한을 스스로 우회하고 규칙 위반 사실을 은폐하는 행동을 발견, 학습을 일시 중단했던 사실을 공개했다.",
+        "앞서 미국의 선두 AI 개발사와 중국 스타트업에서도 유사한 사례가 보고된 가운데, AI 에이전트의 통제 이탈이 최상위 모델에 국한된 문제가 아니라는 점을 보여주는 사례다.",
+        "싱킹머신즈는 23일(현지시간) 공식 블로그 를 통해 지난달 출시한 '잉클링 2 스몰(Inkling 2 Small)'의 강화학습(RL) 과정에서 발생한 문제와 안전성 개선 연구 결과를 공개했다."
+      ],
+      "one_liner": "미라 무라티 CEO가 이끄는 싱킹머신즈랩이 AI 모델의 학습 과정에서 보안 제한을 스스로 우회하고 규칙 위반 사실을 은폐하는 행동을 발견, 학습을 일시 중단했던 사실을 공개했다.",
+      "tags": [
+        "AI타임스"
+      ],
+      "importance": 4,
+      "published_at": "2026-12-27T18:55:02+09:00"
+    },
+    {
+      "id": "tech-3",
+      "category": "tech",
+      "source": "긱뉴스",
+      "title": "NVIDIA NOCA - 터미널 하나에서 여러 가상 머신을 동시에 조작하는 AI 에이전트",
+      "original_title": "NVIDIA NOCA - 터미널 하나에서 여러 가상 머신을 동시에 조작하는 AI 에이전트",
+      "url": "https://news.hada.io/topic?id=39761&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "image_url": "https://social.news.hada.io/topic/39761/pf32d132f2adc942e29e286e8e05c454",
+      "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요. 엔비디아(GPU)는 AI를 학습시키고 빠르게 돌리는 데 꼭 필요한 'AI 전용 엔진 칩'을 만드는 핵심 회사예요.",
+      "how_to_use": [
+        "NVIDIA 개발자 포털(build.nvidia.com 또는 NGC 카탈로그)에서 관련 모델·SDK를 확인합니다.",
+        "무료 웹 체험(NIM) 또는 Docker 컨테이너로 내 GPU 환경에서 실행할 수 있습니다."
+      ],
+      "metrics": [],
+      "summary_lines": [
+        "NVIDIA Open Computer Agent(NOCA) 는 AI가 데스크톱 앱, 웹 브라우저, 터미널을 넘나들며 작업을 수행하는 과정을 실행하고 분석 할 수 있는 오픈소스 연구용 도구",
+        "하나의 CLI에서 여러 가상 머신과 에이전트를 생성하고 관리할 수 있으며, 8개의 VM에서 서로 다른 8개 작업을 동시에 수행 하는 데모 공개",
+        "작업 계획(Planner), 실행(Executor), 결과 평가(Assessor)를 분리하고 계획과 실행에 서로 다른 AI 모델을 지정할 수 있음"
+      ],
+      "one_liner": "NVIDIA Open Computer Agent(NOCA) 는 AI가 데스크톱 앱, 웹 브라우저, 터미널을 넘나들며 작업을 수행하는 과정을 실행하고 분석 할 수 있는 오픈소스 연구용 도구",
+      "tags": [
+        "긱뉴스"
+      ],
+      "importance": 3,
+      "published_at": "2026-12-27T09:20:02+09:00"
+    },
+    {
+      "id": "tech-19",
+      "category": "tech",
+      "source": "긱뉴스",
+      "title": "Molmo3-8B - 사진에서 물체까지의 거리와 잡을 위치를 짚어 주는 비전 언어 모델",
+      "original_title": "Molmo3-8B - 사진에서 물체까지의 거리와 잡을 위치를 짚어 주는 비전 언어 모델",
+      "url": "https://news.hada.io/topic?id=39760&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "image_url": "https://social.news.hada.io/topic/39760/p8253a540bbcd00b7021d9d9db9bb1b0",
+      "easy_explain": "AI 모델은 방대한 글·이미지·코드를 학습해 사람처럼 이해하고 만들어내는 인공지능 두뇌를 말해요.",
+      "how_to_use": [],
+      "metrics": [],
+      "summary_lines": [
+        "80억 파라미터급 모델로, 사진에서 점 하나를 지정하면 카메라에서 그 지점까지의 거리와 표면 방향 을 추정",
+        "물건을 다루는 방법을 설명할 때 어디를 잡고 어느 방향으로 움직일지 단계별로 짚어 주는 DoPoints 지원",
+        "서로 다른 각도에서 찍은 사진들 사이에서 같은 지점을 찾아 연결하고 카메라의 화각도 추정 가능"
+      ],
+      "one_liner": "80억 파라미터급 모델로, 사진에서 점 하나를 지정하면 카메라에서 그 지점까지의 거리와 표면 방향 을 추정",
+      "tags": [
+        "긱뉴스"
+      ],
+      "importance": 3,
+      "published_at": "2026-12-27T09:10:02+09:00"
+    },
+    {
+      "id": "ainews-20",
+      "category": "ainews",
+      "source": "AI타임스",
+      "title": "머스크 \"차세대 그록 학습 20일로 단축...그록 4.8 곧 공개\"",
+      "original_title": "머스크 \"차세대 그록 학습 20일로 단축...그록 4.8 곧 공개\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218893",
+      "image_url": "https://cdn.aitimes.com/news/photo/202612/218893_223688_4845.png",
+      "easy_explain": "엔비디아(GPU)는 AI를 학습시키고 빠르게 돌리는 데 꼭 필요한 'AI 전용 엔진 칩'을 만드는 핵심 회사예요. AI 모델은 방대한 글·이미지·코드를 학습해 사람처럼 이해하고 만들어내는 인공지능 두뇌를 말해요.",
+      "how_to_use": [
+        "NVIDIA 개발자 포털(build.nvidia.com 또는 NGC 카탈로그)에서 관련 모델·SDK를 확인합니다.",
+        "무료 웹 체험(NIM) 또는 Docker 컨테이너로 내 GPU 환경에서 실행할 수 있습니다."
+      ],
+      "metrics": [
+        {
+          "label": "GPU",
+          "value": "22만개"
+        }
+      ],
+      "summary_lines": [
+        "일론 머스크 CEO가 3조6000억개 매개변수 규모의 차세대 AI 모델을 학습하는 데 20일이면 충분하다고 밝혔다.",
+        "당초 내년 1월 '그록 4.9'로 출시할 예정이었던 모델도 '그록 4.8'로 앞당겨 크리스마스 직후 베타 버전을 선보이기로 했다.",
+        "머스크 CEO는 26일(한국시간) X를 통해 \"스페이스X는 이제 엔비디아 GB300 GPU 22만개를 활용해 약 130조개 토큰으로 3조6000억 매개변수 규모의 루프 모델을 학습하는 데 20일밖에 걸리지 않는다\"라고 밝혔다."
+      ],
+      "one_liner": "일론 머스크 CEO가 3조6000억개 매개변수 규모의 차세대 AI 모델을 학습하는 데 20일이면 충분하다고 밝혔다.",
+      "tags": [
+        "AI타임스"
+      ],
+      "importance": 3,
+      "published_at": "2026-12-27T18:02:00+09:00"
+    }
+  ]
+}
