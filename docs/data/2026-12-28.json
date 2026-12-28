@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-28",
+  "updated_at": "2026-12-28T11:43:15.971574+09:00",
+  "ai_summarized": false,
+  "count": 4,
+  "cards": [
+    {
+      "id": "ainews-0",
+      "category": "ainews",
+      "source": "AI타임스",
+      "title": "코람코 컨소, 4조 춘천 AIDC 짓는다…240MW 사업계획 통과",
+      "original_title": "코람코 컨소, 4조 춘천 AIDC 짓는다…240MW 사업계획 통과",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218910",
+      "image_url": "https://cdn.aitimes.com/news/photo/202612/218910_223717_2627.jpg",
+      "easy_explain": "이 소식은 AI 스타트업이나 기술 기업이 시장에서 얼마나 큰 기대와 투자를 받고 있는지 보여줘요.",
+      "how_to_use": [],
+      "metrics": [
+        {
+          "label": "총사업비",
+          "value": "4조원"
+        }
+      ],
+      "summary_lines": [
+        "코람코 컨소시엄이 춘천 AI데이터센터 용지 공모에서 사업계획 평가를 통과했다.",
+        "컨소시엄은 총사업비 약 4조원을 들인 240MW 규모 AI 데이터센터 사업안을 제안했다.",
+        "춘천시는 지난 23일 수열에너지 융복합클러스터 데이터센터 용지 공모 평가위원회를 열고 컨소시엄의 투자이행 능력, 데이터센터 구축·운영 계획, 수열에너지 활용계획, 지역상생 방안 등을 평가해 코람코 컨소시엄이 통과했다고 28일 밝혔다."
+      ],
+      "one_liner": "코람코 컨소시엄이 춘천 AI데이터센터 용지 공모에서 사업계획 평가를 통과했다.",
+      "tags": [
+        "AI타임스"
+      ],
+      "importance": 4,
+      "published_at": "2026-12-28T20:39:02+09:00"
+    },
+    {
+      "id": "tech-3",
+      "category": "tech",
+      "source": "긱뉴스",
+      "title": "Show GN: pipden - 재부팅해도 탭과 Claude Code 대화가 돌아오는 맥 터미널",
+      "original_title": "Show GN: pipden - 재부팅해도 탭과 Claude Code 대화가 돌아오는 맥 터미널",
+      "url": "https://news.hada.io/topic?id=39836&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "image_url": "https://social.news.hada.io/topic/39836/p098236f9ebaec6b425c6d32ad7fa646",
+      "easy_explain": "긱뉴스에서 공개한 최신 AI·개발 기술 동향으로, 앞으로 서비스와 개발 환경이 어떻게 바뀌는지 보여줘요.",
+      "how_to_use": [],
+      "metrics": [],
+      "summary_lines": [
+        "여러 일을 한꺼번에 벌여 두고 쓰는 분들을 위한 맥 터미널입니다.",
+        "저는 워크스페이스 열 몇 개에 탭을 스무 개 안팎으로 늘 켜 두고 쓰는데, 재부팅하면 다 다시 열어야 하고 Claude Code 세션 중에 뭐가 나를 기다리는지 찾는 것도 번거로워서 만들었습니다.",
+        "앱을 끄거나 맥을 재부팅해도 창, 워크스페이스, 탭, 폴더가 돌아옵니다."
+      ],
+      "one_liner": "여러 일을 한꺼번에 벌여 두고 쓰는 분들을 위한 맥 터미널입니다.",
+      "tags": [
+        "긱뉴스"
+      ],
+      "importance": 3,
+      "published_at": "2026-12-28T10:21:42+09:00"
+    },
+    {
+      "id": "tech-19",
+      "category": "tech",
+      "source": "긱뉴스",
+      "title": "소프트웨어 공장이 내놓는 코드는 적어야 한다",
+      "original_title": "소프트웨어 공장이 내놓는 코드는 적어야 한다",
+      "url": "https://news.hada.io/topic?id=39833&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "image_url": "https://social.news.hada.io/topic/39833/pd32c68af36d509bda030949cc2de1b1",
+      "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요.",
+      "how_to_use": [],
+      "metrics": [
+        {
+          "label": "PR이",
+          "value": "100배"
+        },
+        {
+          "label": "PR이",
+          "value": "1,000배"
+        }
+      ],
+      "summary_lines": [
+        "AI 에이전트가 요구사항 분석부터 배포까지 맡는 소프트웨어 공장 에서는 수많은 해법을 시험하되 최종 코드에는 꼭 필요한 변경만 남겨야 함",
+        "PR이 100배, 1,000배로 늘면 어떻게 리뷰할지 논의하기 전에 매일 그만큼 코드를 바꿀 만한 일이 있는지부터 따져봐야 함",
+        "좋은 제품을 만드는 데 필요한 기능을 고르는 안목과 사용자가 중요하게 여기는 것을 읽는 감각 은 코드를 더 많이 쓴다고 생기지 않음"
+      ],
+      "one_liner": "AI 에이전트가 요구사항 분석부터 배포까지 맡는 소프트웨어 공장 에서는 수많은 해법을 시험하되 최종 코드에는 꼭 필요한 변경만 남겨야 함",
+      "tags": [
+        "긱뉴스"
+      ],
+      "importance": 3,
+      "published_at": "2026-12-28T09:50:03+09:00"
+    },
+    {
+      "id": "ainews-20",
+      "category": "ainews",
+      "source": "AI타임스",
+      "title": "구글도 '제미나이'의 암호 해독 연구 제한...인터넷 보안 위협 대응",
+      "original_title": "구글도 '제미나이'의 암호 해독 연구 제한...인터넷 보안 위협 대응",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218907",
+      "image_url": "https://cdn.aitimes.com/news/photo/202612/218907_223718_3154.png",
+      "easy_explain": "보안·취약점 소식은 해커가 노릴 수 있는 프로그램의 빈틈을 미리 막거나 사고를 분석하는 내용이에요. AI 모델은 방대한 글·이미지·코드를 학습해 사람처럼 이해하고 만들어내는 인공지능 두뇌를 말해요.",
+      "how_to_use": [
+        "ChatGPT 웹/앱 또는 OpenAI API 플랫폼(platform.openai.com)에 로그인합니다.",
+        "기사에서 소개된 새 기능이나 모델명을 선택해 바로 테스트해 볼 수 있습니다.",
+        "자세한 적용 방법과 요금은 하단 '원문 보기' 공식 안내를 참고하세요."
+      ],
+      "metrics": [],
+      "summary_lines": [
+        "구글이 최신 모델 '제미나이 카본'과 '제미나이 네온'에 암호 해독을 제한하는 안전장치를 도입했다.",
+        "AI의 수학적 추론 능력이 빠르게 향상되면서 기존 인터넷 보안 체계를 위협할 가능성이 커지자, 앤트로픽과 오픈AI에 이어 구글도 대응에 나섰다.",
+        "구글 딥마인드는 27일(현지시간) 공식 블로그 를 통해 최신 제미나이 모델에 암호 분석 관련 안전장치를 적용하기 시작했다고 밝혔다."
+      ],
+      "one_liner": "구글이 최신 모델 '제미나이 카본'과 '제미나이 네온'에 암호 해독을 제한하는 안전장치를 도입했다.",
+      "tags": [
+        "AI타임스"
+      ],
+      "importance": 3,
+      "published_at": "2026-12-28T20:36:00+09:00"
+    }
+  ]
+}
