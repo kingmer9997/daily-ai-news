@@ -1,0 +1,707 @@
+{
+  "date": "2026-12-30",
+  "updated_at": "2026-12-30T12:18:36.076251+09:00",
+  "ai_summarized": false,
+  "count": 24,
+  "cards": [
+    {
+      "id": "ainews-0",
+      "category": "ainews",
+      "source": "AI타임스",
+      "title": "미 의회, 알트먼·머스크 등 AI CEO 5명 청문회...규제 입법 시동",
+      "original_title": "미 의회, 알트먼·머스크 등 AI CEO 5명 청문회...규제 입법 시동",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218992",
+      "image_url": "https://cdn.aitimes.com/news/photo/202612/218992_223810_440.jpg",
+      "easy_explain": "지금 AI 업계에서 가장 주목받는 핵심 흐름과 변화를 한눈에 짚어주는 소식이에요.",
+      "how_to_use": [],
+      "metrics": [],
+      "summary_lines": [
+        "미국 의회가 샘 알트먼과 다리오 아모데이, 일론 머스크 등 주요 AI 기업 CEO 5명을 처음으로 한자리에 불러 청문회를 연다.",
+        "상·하원 주도권을 확보한 민주당이 AI 규제 입법에 본격적으로 나선 가운데, 공화당에서도 규제에 동참하는 움직임이 나타나고 있다.",
+        "미 하원 에너지상무위원회는 29일(현지시간) 공식 홈페이지 를 통해 내년 2월9일 주요 AI 기업 CEO 5명이 참석하는 청문회를 개최한다고 밝혔다."
+      ],
+      "one_liner": "미국 의회가 샘 알트먼과 다리오 아모데이, 일론 머스크 등 주요 AI 기업 CEO 5명을 처음으로 한자리에 불러 청문회를 연다.",
+      "tags": [
+        "AI타임스"
+      ],
+      "importance": 4,
+      "published_at": "2026-12-30T21:15:44+09:00"
+    },
+    {
+      "id": "library-1",
+      "category": "library",
+      "source": "MCP · 라이브러리",
+      "title": "NousResearch/hermes-agent — 당신과 함께 성장하는 에이전트",
+      "original_title": "NousResearch/hermes-agent — The agent that grows with you",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "image_url": "https://opengraph.githubassets.com/1/NousResearch/hermes-agent",
+      "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요. 오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요.",
+      "how_to_use": [
+        "저장소 복제: `git clone https://github.com/NousResearch/hermes-agent.git`",
+        "폴더로 이동 후 가상환경에서 `pip install -r requirements.txt` 또는 `uv sync`로 패키지를 설치합니다.",
+        "자세한 설정 옵션과 예제는 하단 '원문 보기'(https://github.com/NousResearch/hermes-agent)에서 확인하세요."
+      ],
+      "metrics": [
+        {
+          "label": "GitHub 스타",
+          "value": "⭐ 277.6k"
+        },
+        {
+          "label": "주요 언어",
+          "value": "Python"
+        }
+      ],
+      "summary_lines": [
+        "당신과 함께 성장하는 에이전트",
+        "현재 277,594개의 스타와 63,837개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
+        "관련 분야: ai, ai-agent, ai-agents, anthropic."
+      ],
+      "one_liner": "당신과 함께 성장하는 에이전트",
+      "tags": [
+        "MCP · 라이브러리"
+      ],
+      "importance": 4,
+      "published_at": "2026-12-30T12:17:19+09:00"
+    },
+    {
+      "id": "github-2",
+      "category": "github",
+      "source": "GitHub 급상승",
+      "title": "anomalyco/blood — 무엇이든 만들 수 있는 어리석을 정도로 빠른 언어입니다.",
+      "original_title": "anomalyco/blood — A stupidly fast language for building anything.",
+      "url": "https://github.com/anomalyco/blood",
+      "image_url": "https://opengraph.githubassets.com/1/anomalyco/blood",
+      "easy_explain": "오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요.",
+      "how_to_use": [
+        "저장소 복제: `git clone https://github.com/anomalyco/blood.git`",
+        "GitHub 릴리즈(Releases) 페이지에서 내 운영체제용 실행 파일을 내려받거나 소스에서 빌드합니다.",
+        "자세한 설정 옵션과 예제는 하단 '원문 보기'(https://github.com/anomalyco/blood)에서 확인하세요."
+      ],
+      "metrics": [
+        {
+          "label": "GitHub 스타",
+          "value": "⭐ 23.9k"
+        },
+        {
+          "label": "주요 언어",
+          "value": "C"
+        }
+      ],
+      "summary_lines": [
+        "무엇이든 만들 수 있는 어리석을 정도로 빠른 언어입니다.",
+        "현재 23,865개의 스타와 1,087개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
+        "관련 분야: blood, cli, compiler, programming-language."
+      ],
+      "one_liner": "무엇이든 만들 수 있는 어리석을 정도로 빠른 언어입니다.",
+      "tags": [
+        "GitHub 급상승"
+      ],
+      "importance": 4,
+      "published_at": "2026-12-30T12:13:20+09:00"
+    },
+    {
+      "id": "tech-3",
+      "category": "tech",
+      "source": "긱뉴스",
+      "title": "Show HN: Kanti Tiny - 엔진까지 254KB에 담은 오픈소스 신경망 TTS",
+      "original_title": "Show HN: Kanti Tiny - 엔진까지 254KB에 담은 오픈소스 신경망 TTS",
+      "url": "https://news.hada.io/topic?id=39981&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "image_url": "https://social.news.hada.io/topic/39981/p55ca4c9e5681949e616bc03bb575761",
+      "easy_explain": "오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요. AI 모델은 방대한 글·이미지·코드를 학습해 사람처럼 이해하고 만들어내는 인공지능 두뇌를 말해요.",
+      "how_to_use": [],
+      "metrics": [
+        {
+          "label": "사용해",
+          "value": "1초"
+        },
+        {
+          "label": "음성을",
+          "value": "0.50초"
+        }
+      ],
+      "summary_lines": [
+        "Kanti AI가 마이크로컨트롤러용 신경망 음성 합성 모델 Kanti Tiny를 공개했으며, 크기는 실행 엔진을 포함해 254KB 임",
+        "공식 홈페이지 에서 문장을 입력하면 Kanti Tiny가 합성한 음성을 브라우저에서 들어볼 수 있음",
+        "PSRAM을 갖춘 Olimex ESP32-P4-PC에서 CPU 코어 2개와 벡터 연산 장치를 사용해 1초 분량의 음성을 0.50초에 생성 함"
+      ],
+      "one_liner": "Kanti AI가 마이크로컨트롤러용 신경망 음성 합성 모델 Kanti Tiny를 공개했으며, 크기는 실행 엔진을 포함해 254KB 임",
+      "tags": [
+        "긱뉴스"
+      ],
+      "importance": 3,
+      "published_at": "2026-12-30T11:31:55+09:00"
+    },
+    {
+      "id": "ainews-4",
+      "category": "ainews",
+      "source": "테크크런치 AI",
+      "title": "Meta는 AI에 대한 밝은 이야기를 팔아왔지만 비공개적으로는 AI 최고 책임자가 다른 그림을 그렸습니다.",
+      "original_title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Alexandr-Wang.jpg?w=1024",
+      "easy_explain": "지금 AI 업계에서 가장 주목받는 핵심 흐름과 변화를 한눈에 짚어주는 소식이에요.",
+      "how_to_use": [],
+      "metrics": [],
+      "summary_lines": [
+        "그는 워싱턴이 어떤 것에 대해 거의 동의하지 않는다는 점을 고려할 때 미국인들이 믿기 훨씬 더 어려울 수 있는 예측에서 정부가 AI가 창출하는 막대한 부를 재분배할 것이라고 말했습니다.",
+        "타임즈가 입수한 기록에 따르면 그는 “세상이 노르웨이 같은 것처럼 보일 수도 있다”고 말했다.",
+        "그는 인터뷰어인 Greenoaks 창립자 Neil Mehta의 지원을 받았습니다."
+      ],
+      "one_liner": "그는 워싱턴이 어떤 것에 대해 거의 동의하지 않는다는 점을 고려할 때 미국인들이 믿기 훨씬 더 어려울 수 있는 예측에서 정부가 AI가 창출하는 막대한 부를 재분배할 것이라고 말했습니다.",
+      "tags": [
+        "테크크런치 AI"
+      ],
+      "importance": 3,
+      "published_at": "2026-12-30T09:02:26+09:00"
+    },
+    {
+      "id": "library-5",
+      "category": "library",
+      "source": "MCP · 라이브러리",
+      "title": "msitarzewski/agency-agents — 손끝에서 실행되는 완전한 AI 에이전시 - 프런트엔드 마법사부터 Reddit 커뮤니티 닌자까지, 기발한 인젝터부터 현실 체커까지. 각 상담원은 개성, 프로세스 및 검증된 결과물을 갖춘 전문 전문가입니다.",
+      "original_title": "msitarzewski/agency-agents — A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
+      "url": "https://github.com/msitarzewski/agency-agents",
+      "image_url": "https://opengraph.githubassets.com/1/msitarzewski/agency-agents",
+      "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요. 오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요.",
+      "how_to_use": [
+        "저장소 복제: `git clone https://github.com/msitarzewski/agency-agents.git`",
+        "GitHub 저장소의 README 안내에 따라 설치 및 실행 명령을 따라 합니다.",
+        "자세한 설정 옵션과 예제는 하단 '원문 보기'(https://github.com/msitarzewski/agency-agents)에서 확인하세요."
+      ],
+      "metrics": [
+        {
+          "label": "GitHub 스타",
+          "value": "⭐ 179.0k"
+        },
+        {
+          "label": "주요 언어",
+          "value": "Shell"
+        }
+      ],
+      "summary_lines": [
+        "손끝에서 이용할 수 있는 완전한 AI 에이전시 - 프런트엔드 마법사부터 Reddit 커뮤니티 닌자까지, 기발한 인젝터부터 현실 체커까지.",
+        "각 상담원은 개성, 프로세스 및 검증된 결과물을 갖춘 전문 전문가입니다.",
+        "현재 178,993개의 스타와 29,250개의 포크를 기록 중인 오픈소스 프로젝트입니다."
+      ],
+      "one_liner": "손끝에서 이용할 수 있는 완전한 AI 에이전시 - 프런트엔드 마법사부터 Reddit 커뮤니티 닌자까지, 기발한 인젝터부터 현실 체커까지.",
+      "tags": [
+        "MCP · 라이브러리"
+      ],
+      "importance": 3,
+      "published_at": "2026-12-29T23:52:43+09:00"
+    },
+    {
+      "id": "github-6",
+      "category": "github",
+      "source": "GitHub 블로그",
+      "title": "bcrypt, 허니팟, AI 에이전트에 대한 Niels Provos 및 상황이 어떻게 잘못되는지 상상해보기",
+      "original_title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "image_url": "https://blog.github.com/media/blog/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/header.png",
+      "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요. 보안·취약점 소식은 해커가 노릴 수 있는 프로그램의 빈틈을 미리 막거나 사고를 분석하는 내용이에요.",
+      "how_to_use": [
+        "하단 '원문 보기'에서 공식 문서나 설치 명령어를 확인합니다.",
+        "로컬 테스트 환경에서 예제 코드를 먼저 실행해 본 뒤 내 프로젝트에 적용하세요."
+      ],
+      "metrics": [],
+      "summary_lines": [
+        "bcrypt의 공동 제작자는 캐나다에서 암호화폐 코드 작성, 해커톤의 탄생, Google 세이프 브라우징, AI 에이전트 보안, 사이버 보안 EDM 및 위조에 대해 이야기합니다.",
+        "국경 너머에서 암호화 코드 작성",
+        "2026년 4월, Anthropic은 자사의 Mythos 모델이 보안 중심의 오픈 소스 운영 체제인 OpenBSD에서 심각한 취약점을 발견했다고 발표했습니다."
+      ],
+      "one_liner": "bcrypt의 공동 제작자는 캐나다에서 암호화폐 코드 작성, 해커톤의 탄생, Google 세이프 브라우징, AI 에이전트 보안, 사이버 보안 EDM 및 위조에 대해 이야기합니다.",
+      "tags": [
+        "GitHub 블로그"
+      ],
+      "importance": 3,
+      "published_at": "2026-12-30T01:00:00+09:00"
+    },
+    {
+      "id": "tech-7",
+      "category": "tech",
+      "source": "AWS AI/ML",
+      "title": "재사용 레이어: AI 엔지니어가 방을 떠날 때 어떤 합성이 발생합니까?",
+      "original_title": "Reuse Layer: What compounds when AI engineers leave the room",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+      "image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/16/ML-22059-featured-image-1121x630.png",
+      "easy_explain": "CI는 개발자가 코드를 고칠 때마다 자동으로 오류를 검사하고 테스트해 주는 자동화 과정이에요.",
+      "how_to_use": [],
+      "metrics": [],
+      "summary_lines": [
+        "전방 배포된 AI 엔지니어가 교체되면 그들이 조정한 프롬프트, 파이프라인 및 검토가 그대로 유지됩니다."
+      ],
+      "one_liner": "전방 배포된 AI 엔지니어가 교체되면 그들이 조정한 프롬프트, 파이프라인 및 검토가 그대로 유지됩니다.",
+      "tags": [
+        "AWS AI/ML"
+      ],
+      "importance": 3,
+      "published_at": "2026-12-30T01:52:04+09:00"
+    },
+    {
+      "id": "ainews-8",
+      "category": "ainews",
+      "source": "더버지 AI",
+      "title": "메타 AI 수장, 인간은 '멍청하다'며 인간이 일하지 않는 포스트 AI 사회 예견",
+      "original_title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+      "easy_explain": "지금 AI 업계에서 가장 주목받는 핵심 흐름과 변화를 한눈에 짚어주는 소식이에요.",
+      "how_to_use": [],
+      "metrics": [],
+      "summary_lines": [
+        "홈페이지 The Verge The Verge 로고.",
+        "햄버거 탐색 버튼",
+        "더버지 더버지 로고."
+      ],
+      "one_liner": "홈페이지 The Verge The Verge 로고.",
+      "tags": [
+        "더버지 AI"
+      ],
+      "importance": 3,
+      "published_at": "2026-12-30T08:02:50+09:00"
+    },
+    {
+      "id": "library-9",
+      "category": "library",
+      "source": "MCP · 라이브러리",
+      "title": "affaan-m/ECC — 에이전트 하네스 성능 최적화 시스템입니다. Claude Code, Codex, Opencode, Cursor 등을 위한 기술, 본능, 기억력, 보안 및 연구 우선 개발.",
+      "original_title": "affaan-m/ECC — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "url": "https://github.com/affaan-m/ECC",
+      "image_url": "https://opengraph.githubassets.com/1/affaan-m/ECC",
+      "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요. 보안·취약점 소식은 해커가 노릴 수 있는 프로그램의 빈틈을 미리 막거나 사고를 분석하는 내용이에요.",
+      "how_to_use": [
+        "저장소 복제: `git clone https://github.com/affaan-m/ECC.git`",
+        "폴더로 이동 후 `npm install` (또는 `pnpm install`)을 실행해 의존성을 설치합니다.",
+        "자세한 설정 옵션과 예제는 하단 '원문 보기'(https://github.com/affaan-m/ECC)에서 확인하세요."
+      ],
+      "metrics": [
+        {
+          "label": "GitHub 스타",
+          "value": "⭐ 331.8k"
+        },
+        {
+          "label": "주요 언어",
+          "value": "JavaScript"
+        }
+      ],
+      "summary_lines": [
+        "에이전트 하네스 성능 최적화 시스템.",
+        "Claude Code, Codex, Opencode, Cursor 등을 위한 기술, 본능, 기억력, 보안 및 연구 우선 개발.",
+        "현재 331,790개의 스타와 48,273개의 포크를 기록 중인 오픈소스 프로젝트입니다."
+      ],
+      "one_liner": "에이전트 하네스 성능 최적화 시스템.",
+      "tags": [
+        "MCP · 라이브러리"
+      ],
+      "importance": 3,
+      "published_at": "2026-12-29T09:17:44+09:00"
+    },
+    {
+      "id": "github-10",
+      "category": "github",
+      "source": "GitHub 급상승",
+      "title": "walidboulanouar/freefall — OpenAI Skydive에 대한 최고의 오픈 소스 대안입니다. 말하면 딸깍 소리가납니다. 모든 모델에서 작동하는 macOS용 음성 + 화면 에이전트입니다.",
+      "original_title": "walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "image_url": "https://opengraph.githubassets.com/1/walidboulanouar/freefall",
+      "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요. 오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요.",
+      "how_to_use": [
+        "저장소 복제: `git clone https://github.com/walidboulanouar/freefall.git`",
+        "폴더로 이동 후 가상환경에서 `pip install -r requirements.txt` 또는 `uv sync`로 패키지를 설치합니다.",
+        "자세한 설정 옵션과 예제는 하단 '원문 보기'(https://github.com/walidboulanouar/freefall)에서 확인하세요."
+      ],
+      "metrics": [
+        {
+          "label": "GitHub 스타",
+          "value": "⭐ 47.1k"
+        },
+        {
+          "label": "주요 언어",
+          "value": "Python"
+        }
+      ],
+      "summary_lines": [
+        "OpenAI Skydive에 대한 최고의 오픈 소스 대안입니다.",
+        "모든 모델에서 작동하는 macOS용 음성 + 화면 에이전트입니다.",
+        "현재 47,108개의 스타와 7,708개의 포크를 기록 중인 오픈소스 프로젝트입니다."
+      ],
+      "one_liner": "OpenAI Skydive에 대한 최고의 오픈 소스 대안입니다.",
+      "tags": [
+        "GitHub 급상승"
+      ],
+      "importance": 3,
+      "published_at": "2026-12-30T12:00:51+09:00"
+    },
+    {
+      "id": "tech-11",
+      "category": "tech",
+      "source": "Google AI",
+      "title": "2026년 가장 큰 발표 60가지",
+      "original_title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp",
+      "easy_explain": "Google AI에서 공개한 최신 AI·개발 기술 동향으로, 앞으로 서비스와 개발 환경이 어떻게 바뀌는지 보여줘요.",
+      "how_to_use": [],
+      "metrics": [],
+      "summary_lines": [
+        "2026년부터 60개의 주요 Google 출시 소식을 월 단위로 확인하세요.",
+        "전체 타임라인에서 새로운 기능을 확인하세요."
+      ],
+      "one_liner": "2026년부터 60개의 주요 Google 출시 소식을 월 단위로 확인하세요.",
+      "tags": [
+        "Google AI"
+      ],
+      "importance": 3,
+      "published_at": "2026-12-30T00:00:00+09:00"
+    },
+    {
+      "id": "ainews-12",
+      "category": "ainews",
+      "source": "오픈AI 공식",
+      "title": "애니메이션 세계",
+      "original_title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
+      "easy_explain": "AI 모델은 방대한 글·이미지·코드를 학습해 사람처럼 이해하고 만들어내는 인공지능 두뇌를 말해요.",
+      "how_to_use": [],
+      "metrics": [],
+      "summary_lines": [
+        "지금 보시는 것은 보이저(Voyager) 모델 중 하나를 사용하여 인간이 만든 것입니다.",
+        "svg]:opacity-60\" aria-label=\"동영상 재생\">",
+        "아티스트가 AI를 사용하여 완전히 편집 가능한 애니메이션을 만들고 다듬는 방법에 대한 심층 미리보기입니다."
+      ],
+      "one_liner": "지금 보시는 것은 보이저(Voyager) 모델 중 하나를 사용하여 인간이 만든 것입니다.",
+      "tags": [
+        "오픈AI 공식"
+      ],
+      "importance": 3,
+      "published_at": "2026-12-23T09:00:00+09:00"
+    },
+    {
+      "id": "library-13",
+      "category": "library",
+      "source": "MCP · 라이브러리",
+      "title": "mattpocock/skills — 실제 엔지니어를 위한 기술. 내 .agents 디렉토리에서 바로.",
+      "original_title": "mattpocock/skills — Skills for Real Engineers. Straight from my .agents directory.",
+      "url": "https://github.com/mattpocock/skills",
+      "image_url": "https://opengraph.githubassets.com/1/mattpocock/skills",
+      "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요. 오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요.",
+      "how_to_use": [
+        "저장소 복제: `git clone https://github.com/mattpocock/skills.git`",
+        "GitHub 저장소의 README 안내에 따라 설치 및 실행 명령을 따라 합니다.",
+        "자세한 설정 옵션과 예제는 하단 '원문 보기'(https://github.com/mattpocock/skills)에서 확인하세요."
+      ],
+      "metrics": [
+        {
+          "label": "GitHub 스타",
+          "value": "⭐ 361.0k"
+        },
+        {
+          "label": "주요 언어",
+          "value": "Shell"
+        }
+      ],
+      "summary_lines": [
+        "실제 엔지니어를 위한 기술.",
+        "내 .agents 디렉토리에서 바로.",
+        "현재 361,024개의 스타와 30,553개의 포크를 기록 중인 오픈소스 프로젝트입니다."
+      ],
+      "one_liner": "실제 엔지니어를 위한 기술.",
+      "tags": [
+        "MCP · 라이브러리"
+      ],
+      "importance": 3,
+      "published_at": "2026-12-29T01:13:44+09:00"
+    },
+    {
+      "id": "github-14",
+      "category": "github",
+      "source": "GitHub 블로그",
+      "title": "GitHub의 DNS 재설계: 더욱 단순하고 탄력적인 스택 구축",
+      "original_title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "image_url": "https://blog.github.com/media/blog/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/header.png",
+      "easy_explain": "오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요.",
+      "how_to_use": [],
+      "metrics": [],
+      "summary_lines": [
+        "GitHub에서 내부 DNS 조회가 실패했을 때 근본 원인을 식별하는 것이 항상 간단하지는 않았습니다.",
+        "GitHub의 인프라는 수년에 걸쳐 크게 발전했습니다.",
+        "플랫폼이 성장하고 인프라 요구 사항이 더욱 복잡해짐에 따라 소수의 베어메탈 데이터 센터에서 시작된 작업이 Azure로 확장되었습니다."
+      ],
+      "one_liner": "GitHub에서 내부 DNS 조회가 실패했을 때 근본 원인을 식별하는 것이 항상 간단하지는 않았습니다.",
+      "tags": [
+        "GitHub 블로그"
+      ],
+      "importance": 3,
+      "published_at": "2026-12-29T01:00:00+09:00"
+    },
+    {
+      "id": "tech-15",
+      "category": "tech",
+      "source": "NVIDIA 공식",
+      "title": "옴니버스 속으로: 개발자가 프론티어 AI 에이전트를 사용하여 아이디어를 시뮬레이션으로 전환하는 방법",
+      "original_title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "image_url": "https://blogs.nvidia.com/wp-content/uploads/2026/10/Copy-of-nvidia-ov-x-astra-4up-KV-r1-press-4k-r2-scaled.png",
+      "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요. 엔비디아(GPU)는 AI를 학습시키고 빠르게 돌리는 데 꼭 필요한 'AI 전용 엔진 칩'을 만드는 핵심 회사예요.",
+      "how_to_use": [],
+      "metrics": [],
+      "summary_lines": [
+        "시뮬레이션 아이디어를 작동하는 응용 프로그램으로 전환한다는 것은 자산을 조립하고, 물리학과 렌더링을 연결하고, 장면이 의도한 대로 작동하는지 확인하는 것을 의미합니다.",
+        "개발자는 자연어 지침을 통해 AI 에이전트를 지시하고 결과를 검토하며 변경 사항을 안내합니다.",
+        "Omniverse 라이브러리는 GPU 가속 물리, 렌더링 및 센서 시뮬레이션 기능을 제공합니다."
+      ],
+      "one_liner": "시뮬레이션 아이디어를 작동하는 응용 프로그램으로 전환한다는 것은 자산을 조립하고, 물리학과 렌더링을 연결하고, 장면이 의도한 대로 작동하는지 확인하는 것을 의미합니다.",
+      "tags": [
+        "NVIDIA 공식"
+      ],
+      "importance": 3,
+      "published_at": "2026-12-18T02:00:35+09:00"
+    },
+    {
+      "id": "ainews-16",
+      "category": "ainews",
+      "source": "허깅페이스",
+      "title": "DFlash2 드래프터가 탑재된 노트북 및 휴대폰에서 최대 4.5배 더 빠른 LFM3",
+      "original_title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "image_url": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/zL80fmYMJe1WkOzclSjco.gif",
+      "easy_explain": "AI 모델은 방대한 글·이미지·코드를 학습해 사람처럼 이해하고 만들어내는 인공지능 두뇌를 말해요.",
+      "how_to_use": [
+        "하단 '원문 보기'로 Hugging Face 모델/스페이스 페이지에 접속합니다.",
+        "웹 데모(Spaces)에서 바로 체험하거나, `transformers` 라이브러리로 모델을 불러와 사용합니다."
+      ],
+      "metrics": [
+        {
+          "label": "최대",
+          "value": "4.5배"
+        },
+        {
+          "label": "DFlash",
+          "value": "2 초"
+        }
+      ],
+      "summary_lines": [
+        ":마지막 자식]:mb-0\">",
+        "오늘 우리는 LFM3-DFlash2 초안 제품군인 LFM3-1.7B-DFlash2 및 LFM3-VL-2B-DFlash2, LFM3-1.7B 및 LFM3-VL-2B용 추측 디코딩 초안 모델을 출시합니다.",
+        "4비트 버전의 LFM3에 맞게 조정했습니다. 왜냐하면 이것이 에지 장치에서 LFM3을 실행할 가능성이 가장 높기 때문입니다."
+      ],
+      "one_liner": ":마지막 자식]:mb-0\">",
+      "tags": [
+        "허깅페이스"
+      ],
+      "importance": 3,
+      "published_at": "2026-12-22T03:12:39+09:00"
+    },
+    {
+      "id": "library-17",
+      "category": "library",
+      "source": "MCP · 라이브러리",
+      "title": "obra/superpowers — 작동하는 에이전트 기술 프레임워크 및 소프트웨어 개발 방법론입니다.",
+      "original_title": "obra/superpowers — An agentic skills framework & software development methodology that works.",
+      "url": "https://github.com/obra/superpowers",
+      "image_url": "https://opengraph.githubassets.com/1/obra/superpowers",
+      "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요. 오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요.",
+      "how_to_use": [
+        "저장소 복제: `git clone https://github.com/obra/superpowers.git`",
+        "GitHub 저장소의 README 안내에 따라 설치 및 실행 명령을 따라 합니다.",
+        "자세한 설정 옵션과 예제는 하단 '원문 보기'(https://github.com/obra/superpowers)에서 확인하세요."
+      ],
+      "metrics": [
+        {
+          "label": "GitHub 스타",
+          "value": "⭐ 345.6k"
+        },
+        {
+          "label": "주요 언어",
+          "value": "Shell"
+        }
+      ],
+      "summary_lines": [
+        "작동하는 에이전트 기술 프레임워크 및 소프트웨어 개발 방법론.",
+        "현재 345,637개의 스타와 30,634개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
+        "관련 분야: ai, brainstorming, coding, obra."
+      ],
+      "one_liner": "작동하는 에이전트 기술 프레임워크 및 소프트웨어 개발 방법론.",
+      "tags": [
+        "MCP · 라이브러리"
+      ],
+      "importance": 3,
+      "published_at": "2026-12-26T06:18:50+09:00"
+    },
+    {
+      "id": "github-18",
+      "category": "github",
+      "source": "GitHub 급상승",
+      "title": "jonathanmuller/NoModem — $5 ESP32-S3의 LTE: 모뎀 칩도 없고 SIM 카드도 없습니다. Wi-Fi 라디오는 SoftSIM, 실제 IP, UDP 및 TCP 소켓을 갖춘 소프트웨어 정의 LTE 전화가 됩니다. 수신 전용 셀 스캐너가 포함되어 있습니다.",
+      "original_title": "jonathanmuller/NoModem — LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "image_url": "https://opengraph.githubassets.com/1/jonathanmuller/NoModem",
+      "easy_explain": "이 소식은 AI 스타트업이나 기술 기업이 시장에서 얼마나 큰 기대와 투자를 받고 있는지 보여줘요.",
+      "how_to_use": [
+        "저장소 복제: `git clone https://github.com/jonathanmuller/NoModem.git`",
+        "GitHub 릴리즈(Releases) 페이지에서 내 운영체제용 실행 파일을 내려받거나 소스에서 빌드합니다.",
+        "자세한 설정 옵션과 예제는 하단 '원문 보기'(https://github.com/jonathanmuller/NoModem)에서 확인하세요."
+      ],
+      "metrics": [
+        {
+          "label": "GitHub 스타",
+          "value": "⭐ 12.4k"
+        },
+        {
+          "label": "주요 언어",
+          "value": "C"
+        }
+      ],
+      "summary_lines": [
+        "5달러 ESP32-S3의 LTE: 모뎀 칩도 없고 SIM 카드도 없습니다.",
+        "Wi-Fi 라디오는 SoftSIM, 실제 IP, UDP 및 TCP 소켓을 갖춘 소프트웨어 정의 LTE 전화가 됩니다.",
+        "수신 전용 셀 스캐너가 포함되어 있습니다."
+      ],
+      "one_liner": "5달러 ESP32-S3의 LTE: 모뎀 칩도 없고 SIM 카드도 없습니다.",
+      "tags": [
+        "GitHub 급상승"
+      ],
+      "importance": 3,
+      "published_at": "2026-12-30T02:08:54+09:00"
+    },
+    {
+      "id": "tech-19",
+      "category": "tech",
+      "source": "긱뉴스",
+      "title": "Show GN: AmberBeak - Rust GPUI로 만든 가벼운 DB 클라이언트",
+      "original_title": "Show GN: AmberBeak - Rust GPUI로 만든 가벼운 DB 클라이언트",
+      "url": "https://news.hada.io/topic?id=39980&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "image_url": "https://social.news.hada.io/topic/39980/p15eee27c9165cdbc8e8a7f2b41ccba3",
+      "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요. 엔비디아(GPU)는 AI를 학습시키고 빠르게 돌리는 데 꼭 필요한 'AI 전용 엔진 칩'을 만드는 핵심 회사예요.",
+      "how_to_use": [],
+      "metrics": [],
+      "summary_lines": [
+        "요즘 ai 에이전트로 다수의 프로젝트를 병렬로 돌려서 자원이 부족한데",
+        "DataGrip 너무 무겁고 TablePlus까지 또 결제하긴 좀 그래서 고민하다가",
+        "만들어본 db client AmberBeak(fork from dbui)을 소개합니다"
+      ],
+      "one_liner": "요즘 ai 에이전트로 다수의 프로젝트를 병렬로 돌려서 자원이 부족한데",
+      "tags": [
+        "긱뉴스"
+      ],
+      "importance": 3,
+      "published_at": "2026-12-30T11:23:26+09:00"
+    },
+    {
+      "id": "ainews-20",
+      "category": "ainews",
+      "source": "AI타임스",
+      "title": "엔비디아 독주 흔들리나...고객사 이탈 조짐·쿠다 장벽 약화",
+      "original_title": "엔비디아 독주 흔들리나...고객사 이탈 조짐·쿠다 장벽 약화",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218995",
+      "image_url": "https://cdn.aitimes.com/news/photo/202612/218995_223811_5913.png",
+      "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요. 엔비디아(GPU)는 AI를 학습시키고 빠르게 돌리는 데 꼭 필요한 'AI 전용 엔진 칩'을 만드는 핵심 회사예요.",
+      "how_to_use": [
+        "NVIDIA 개발자 포털(build.nvidia.com 또는 NGC 카탈로그)에서 관련 모델·SDK를 확인합니다.",
+        "무료 웹 체험(NIM) 또는 Docker 컨테이너로 내 GPU 환경에서 실행할 수 있습니다."
+      ],
+      "metrics": [],
+      "summary_lines": [
+        "젠슨 황 엔비디아 CEO의 복귀에도 주요 고객사들이 엔비디아에 대한 의존도를 낮추고 경쟁사 AI 칩 도입에 나서고 있다.",
+        "특히 AI 코딩 에이전트의 발전으로 엔비디아의 핵심 경쟁력인 소프트웨어 생태계 '쿠다(CUDA)'에 대한 의존도를 낮추기도 쉬워지고 있다.",
+        "로이터는 29일(현지시간) 업계 관계자와 전문가 등 12명을 인터뷰한 결과, 황 CEO의 경영 위기와 경쟁사들의 기술 발전으로 엔비디아와 고객사 간 힘의 균형에 변화가 나타나고 있다고 보도했다."
+      ],
+      "one_liner": "젠슨 황 엔비디아 CEO의 복귀에도 주요 고객사들이 엔비디아에 대한 의존도를 낮추고 경쟁사 AI 칩 도입에 나서고 있다.",
+      "tags": [
+        "AI타임스"
+      ],
+      "importance": 3,
+      "published_at": "2026-12-30T20:11:22+09:00"
+    },
+    {
+      "id": "library-21",
+      "category": "library",
+      "source": "MCP · 라이브러리",
+      "title": "anthropics/skills — 에이전트 스킬을 위한 공개 저장소",
+      "original_title": "anthropics/skills — Public repository for Agent Skills",
+      "url": "https://github.com/anthropics/skills",
+      "image_url": "https://opengraph.githubassets.com/1/anthropics/skills",
+      "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요. 오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요.",
+      "how_to_use": [
+        "저장소 복제: `git clone https://github.com/anthropics/skills.git`",
+        "폴더로 이동 후 가상환경에서 `pip install -r requirements.txt` 또는 `uv sync`로 패키지를 설치합니다.",
+        "자세한 설정 옵션과 예제는 하단 '원문 보기'(https://github.com/anthropics/skills)에서 확인하세요."
+      ],
+      "metrics": [
+        {
+          "label": "GitHub 스타",
+          "value": "⭐ 213.6k"
+        },
+        {
+          "label": "주요 언어",
+          "value": "Python"
+        }
+      ],
+      "summary_lines": [
+        "상담원 기술을 위한 공개 저장소",
+        "현재 213,553개의 스타와 24,908개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
+        "관련 분야: agent-skills."
+      ],
+      "one_liner": "상담원 기술을 위한 공개 저장소",
+      "tags": [
+        "MCP · 라이브러리"
+      ],
+      "importance": 3,
+      "published_at": "2026-12-23T04:50:01+09:00"
+    },
+    {
+      "id": "github-22",
+      "category": "github",
+      "source": "GitHub 블로그",
+      "title": "데이터 분석 에이전트가 요청 사이에 학습할 수 있다면 어떨까요?",
+      "original_title": "What if your data analytics agent can learn in between requests?",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "image_url": "https://blog.github.com/media/blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/header.png",
+      "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요. 오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요.",
+      "how_to_use": [
+        "하단 '원문 보기'에서 공식 문서나 설치 명령어를 확인합니다.",
+        "로컬 테스트 환경에서 예제 코드를 먼저 실행해 본 뒤 내 프로젝트에 적용하세요."
+      ],
+      "metrics": [
+        {
+          "label": "정확하고",
+          "value": "3배"
+        }
+      ],
+      "summary_lines": [
+        "이는 스스로 발전하는 분석 에이전트를 향한 첫 번째 단계입니다.",
+        "올해 초 우리는 데이터를 검색하고 팀이 자체 데이터와 통찰력을 쉽게 셀프 서비스할 수 있도록 Copilot 기반 분석 에이전트를 구축했습니다.",
+        "선별된 컨텍스트 레이어는 우리가 Qubot이라고 부르는 에이전트가 실험에서 GitHub의 데이터 웨어하우스에 대한 질문에 더 정확하고 3배 더 빠르게 답변하는 데 도움이 되었습니다."
+      ],
+      "one_liner": "이는 스스로 발전하는 분석 에이전트를 향한 첫 번째 단계입니다.",
+      "tags": [
+        "GitHub 블로그"
+      ],
+      "importance": 3,
+      "published_at": "2026-12-23T01:00:00+09:00"
+    },
+    {
+      "id": "tech-23",
+      "category": "tech",
+      "source": "AWS AI/ML",
+      "title": "사람도 없고, 브라우저도 없고, 문제도 없습니다. Amazon Bedrock AgentCore를 사용한 관리형 모델 액세스",
+      "original_title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+      "image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-21862-featured-image-1121x630.png",
+      "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요. AWS는 내 컴퓨터 대신 인터넷 너머의 초대형 서버를 빌려 AI 서비스를 쉽게 만들고 운영하게 해주는 플랫폼이에요.",
+      "how_to_use": [],
+      "metrics": [],
+      "summary_lines": [
+        "코딩 에이전트는 점점 더 무인으로 실행되고, 브라우저 로그인을 완료하기 위해 사람이 존재하지 않습니다."
+      ],
+      "one_liner": "코딩 에이전트는 점점 더 무인으로 실행되고, 브라우저 로그인을 완료하기 위해 사람이 존재하지 않습니다.",
+      "tags": [
+        "AWS AI/ML"
+      ],
+      "importance": 3,
+      "published_at": "2026-12-30T01:50:05+09:00"
+    }
+  ]
+}
