@@ -1,6 +1,6 @@
 {
-  "date": "2027-01-01",
-  "updated_at": "2027-01-01T12:36:38.984656+09:00",
+  "date": "2027-01-02",
+  "updated_at": "2027-01-02T12:11:29.161705+09:00",
   "ai_summarized": false,
   "count": 24,
   "cards": [
@@ -8,24 +8,24 @@
       "id": "ainews-0",
       "category": "ainews",
       "source": "AI타임스",
-      "title": "테슬라, '옵티머스 3세대' 공개...원격 조종 없이 축구·물체 운반",
-      "original_title": "테슬라, '옵티머스 3세대' 공개...원격 조종 없이 축구·물체 운반",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=219089",
-      "image_url": "https://cdn.aitimes.com/news/photo/202701/219089_223939_5142.png",
-      "easy_explain": "AI 모델은 방대한 글·이미지·코드를 학습해 사람처럼 이해하고 만들어내는 인공지능 두뇌를 말해요. 피지컬 AI는 화면 속 챗봇을 넘어 실제 로봇이나 자동차가 현실 세계를 보고 움직이게 하는 기술이에요.",
+      "title": "중국, AI 기본법 초안 공개...위험 AI 가동 중단·파기 권한",
+      "original_title": "중국, AI 기본법 초안 공개...위험 AI 가동 중단·파기 권한",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219106",
+      "image_url": "https://cdn.aitimes.com/news/photo/202701/219106_223979_521.jpg",
+      "easy_explain": "지금 AI 업계에서 가장 주목받는 핵심 흐름과 변화를 한눈에 짚어주는 소식이에요.",
       "how_to_use": [],
       "metrics": [],
       "summary_lines": [
-        "테슬라가 원격 조종 없이 축구를 하거나 물체를 운반하는 휴머노이드 로봇 '옵티머스(Optimus)' 3세대 모델을 공개했다.",
-        "로봇 스스로 다양한 환경에 적응하고 작업 실패에도 대응할 수 있도록 자율 제어 기술을 강화했다.",
-        "테슬라는 31일(현지시간) 옵티머스 3세대 시연 영상을 공개했다."
+        "중국이 AI 개발과 활용을 포괄적으로 규율하는 첫 종합 법률 초안을 공개했다.",
+        "AI가 인간의 통제를 벗어나는 등 중대한 안전사고가 발생하면 정부가 가동을 중단할 수 있도록 하고, 특히 심각한 법 위반에 대해서는 AI 시스템 파기 명령까지 내릴 수 있도록 했다.",
+        "중국 전국인민대표대회(전인대) 상무위원회는 지난달 31일 총 6장 81개 조항으로 구성된 AI법 초안 을 공개하고 오는 29일까지 의견 수렴에 들어갔다."
       ],
-      "one_liner": "테슬라가 원격 조종 없이 축구를 하거나 물체를 운반하는 휴머노이드 로봇 '옵티머스(Optimus)' 3세대 모델을 공개했다.",
+      "one_liner": "중국이 AI 개발과 활용을 포괄적으로 규율하는 첫 종합 법률 초안을 공개했다.",
       "tags": [
         "AI타임스"
       ],
       "importance": 4,
-      "published_at": "2027-01-01T20:55:06+09:00"
+      "published_at": "2027-01-02T20:03:52+09:00"
     },
     {
       "id": "library-1",
@@ -44,7 +44,7 @@
       "metrics": [
         {
           "label": "GitHub 스타",
-          "value": "⭐ 278.6k"
+          "value": "⭐ 278.8k"
         },
         {
           "label": "주요 언어",
@@ -53,7 +53,7 @@
       ],
       "summary_lines": [
         "당신과 함께 성장하는 에이전트",
-        "현재 278,598개의 스타와 64,045개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
+        "현재 278,832개의 스타와 64,160개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
         "관련 분야: ai, ai-agent, ai-agents, anthropic."
       ],
       "one_liner": "당신과 함께 성장하는 에이전트",
@@ -61,75 +61,75 @@
         "MCP · 라이브러리"
       ],
       "importance": 4,
-      "published_at": "2027-01-01T12:35:34+09:00"
+      "published_at": "2027-01-02T12:09:55+09:00"
     },
     {
       "id": "github-2",
       "category": "github",
       "source": "GitHub 급상승",
-      "title": "anomalyco/blood — 무엇이든 만들 수 있는 어리석을 정도로 빠른 언어입니다.",
-      "original_title": "anomalyco/blood — A stupidly fast language for building anything.",
-      "url": "https://github.com/anomalyco/blood",
-      "image_url": "https://opengraph.githubassets.com/1/anomalyco/blood",
-      "easy_explain": "오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요.",
+      "title": "saadkamal/opensky — macOS, Windows 및 Linux용 OpenAI Skydive에 대한 최고의 오픈 소스 대안입니다. ChatGPT 또는 Gemini Live를 사용하여 음성이나 문자로 데스크톱을 제어하거나 Ollama 및 Whisper를 사용하여 오프라인으로 실행하세요.",
+      "original_title": "saadkamal/opensky — The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "url": "https://github.com/saadkamal/opensky",
+      "image_url": "https://opengraph.githubassets.com/1/saadkamal/opensky",
+      "easy_explain": "오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요. AI 모델은 방대한 글·이미지·코드를 학습해 사람처럼 이해하고 만들어내는 인공지능 두뇌를 말해요.",
       "how_to_use": [
-        "저장소 복제: `git clone https://github.com/anomalyco/blood.git`",
-        "GitHub 릴리즈(Releases) 페이지에서 내 운영체제용 실행 파일을 내려받거나 소스에서 빌드합니다.",
-        "자세한 설정 옵션과 예제는 하단 '원문 보기'(https://github.com/anomalyco/blood)에서 확인하세요."
+        "저장소 복제: `git clone https://github.com/saadkamal/opensky.git`",
+        "폴더로 이동 후 `npm install` (또는 `pnpm install`)을 실행해 의존성을 설치합니다.",
+        "자세한 설정 옵션과 예제는 하단 '원문 보기'(https://github.com/saadkamal/opensky)에서 확인하세요."
       ],
       "metrics": [
         {
           "label": "GitHub 스타",
-          "value": "⭐ 32.8k"
+          "value": "⭐ 10.3k"
         },
         {
           "label": "주요 언어",
-          "value": "C"
+          "value": "JavaScript"
         }
       ],
       "summary_lines": [
-        "무엇이든 만들 수 있는 어리석을 정도로 빠른 언어입니다.",
-        "현재 32,829개의 스타와 1,667개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
-        "관련 분야: blood, cli, compiler, programming-language."
+        "macOS, Windows 및 Linux용 OpenAI Skydive에 대한 최고의 오픈 소스 대안입니다.",
+        "ChatGPT 또는 Gemini Live를 사용하여 음성이나 문자로 데스크톱을 제어하거나 Ollama 및 Whisper를 사용하여 오프라인으로 실행하세요.",
+        "현재 10,325개의 스타와 1,565개의 포크를 기록 중인 오픈소스 프로젝트입니다."
       ],
-      "one_liner": "무엇이든 만들 수 있는 어리석을 정도로 빠른 언어입니다.",
+      "one_liner": "macOS, Windows 및 Linux용 OpenAI Skydive에 대한 최고의 오픈 소스 대안입니다.",
       "tags": [
         "GitHub 급상승"
       ],
       "importance": 4,
-      "published_at": "2027-01-01T12:33:07+09:00"
+      "published_at": "2027-01-02T08:10:35+09:00"
     },
     {
       "id": "tech-3",
       "category": "tech",
       "source": "긱뉴스",
-      "title": "사람들은 하루 종일 무슨 일을 할까?",
-      "original_title": "사람들은 하루 종일 무슨 일을 할까?",
-      "url": "https://news.hada.io/topic?id=40117&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "image_url": "https://social.news.hada.io/topic/40117/pee6871832258281ddd818162e9beeb7",
-      "easy_explain": "긱뉴스에서 공개한 최신 AI·개발 기술 동향으로, 앞으로 서비스와 개발 환경이 어떻게 바뀌는지 보여줘요.",
+      "title": "Ask HN: 특정 AI 업체에 종속되지 않기 위해 어떤 도구를 쓰시나요?",
+      "original_title": "Ask HN: 특정 AI 업체에 종속되지 않기 위해 어떤 도구를 쓰시나요?",
+      "url": "https://news.hada.io/topic?id=40171&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "image_url": "https://social.news.hada.io/topic/40171/pd925f6becc266e3953a4307a72bf4f6",
+      "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요. AI 모델은 방대한 글·이미지·코드를 학습해 사람처럼 이해하고 만들어내는 인공지능 두뇌를 말해요.",
       "how_to_use": [],
       "metrics": [],
       "summary_lines": [
-        "AI 때문에 모두가 일자리를 잃고 영영 다시 취업할 수 없으리라는 전망 은 사람들이 실제로 하는 일과 지능이나 전문 지식만으로는 설명할 수 없는 사람의 역할 을 놓치고 있음",
-        "수도꼭지에서 물이 나오고 식탁에 음식이 오르기까지 어떤 일을 누가 하는지, AI가 그 일을 어떻게 대신할지 설명하지 않은 채 경제 전체의 자동화 를 단언하는 경우가 많음",
-        "1968년에 나온 리처드 스캐리의 그림책 《What Do People Do All Day?》가 지금도 현실과 맞닿아 있는 건 전문가에 대한 신뢰가 얼마나 오래가는지 보여주기 때문"
+        "2026년 들어 AI 코딩 에이전트 는 대체할 수 없는 핵심 업무 인프라로 자리 잡았고 앞으로도 중요성이 더 커질 전망",
+        "최근 Anthropic의 평판이 추락하면서 핵심 업무에서 한 업체에만 의존하는 게 얼마나 위험한지 새삼 실감함",
+        "몇 주마다 더 뛰어난 모델이 나오고, 가중치 공개 모델을 금지하자는 논의도 있는 데다 거품이 꺼지면 줄도산이 일어날 수 있다는 우려도 끊이지 않음"
       ],
-      "one_liner": "AI 때문에 모두가 일자리를 잃고 영영 다시 취업할 수 없으리라는 전망 은 사람들이 실제로 하는 일과 지능이나 전문 지식만으로는 설명할 수 없는 사람의 역할 을 놓치고 있음",
+      "one_liner": "2026년 들어 AI 코딩 에이전트 는 대체할 수 없는 핵심 업무 인프라로 자리 잡았고 앞으로도 중요성이 더 커질 전망",
       "tags": [
         "긱뉴스"
       ],
       "importance": 3,
-      "published_at": "2027-01-01T11:32:41+09:00"
+      "published_at": "2027-01-02T10:31:59+09:00"
     },
     {
       "id": "ainews-4",
       "category": "ainews",
       "source": "더버지 AI",
-      "title": "2026년 최대의 파워플레이",
-      "original_title": "2026’s biggest power play",
-      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "title": "Plaud는 해커가 귀하의 개인 녹음 및 대화에 액세스했을 수 있다고 말했습니다.",
+      "original_title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0%2C3.4707365942178%2C100%2C93.058526811564&w=1200",
       "easy_explain": "지금 AI 업계에서 가장 주목받는 핵심 흐름과 변화를 한눈에 짚어주는 소식이에요.",
       "how_to_use": [],
       "metrics": [],
@@ -143,26 +143,26 @@
         "더버지 AI"
       ],
       "importance": 3,
-      "published_at": "2027-01-01T07:50:12+09:00"
+      "published_at": "2027-01-02T06:55:18+09:00"
     },
     {
       "id": "library-5",
       "category": "library",
       "source": "MCP · 라이브러리",
-      "title": "obra/superpowers — 작동하는 에이전트 기술 프레임워크 및 소프트웨어 개발 방법론입니다.",
-      "original_title": "obra/superpowers — An agentic skills framework & software development methodology that works.",
-      "url": "https://github.com/obra/superpowers",
-      "image_url": "https://opengraph.githubassets.com/1/obra/superpowers",
+      "title": "msitarzewski/agency-agents — 손끝에서 실행되는 완전한 AI 에이전시 - 프런트엔드 마법사부터 Reddit 커뮤니티 닌자까지, 기발한 인젝터부터 현실 체커까지. 각 상담원은 성격, 프로세스 및 입증된 결과물을 갖춘 전문 전문가입니다.",
+      "original_title": "msitarzewski/agency-agents — A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
+      "url": "https://github.com/msitarzewski/agency-agents",
+      "image_url": "https://opengraph.githubassets.com/1/msitarzewski/agency-agents",
       "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요. 오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요.",
       "how_to_use": [
-        "저장소 복제: `git clone https://github.com/obra/superpowers.git`",
+        "저장소 복제: `git clone https://github.com/msitarzewski/agency-agents.git`",
         "GitHub 저장소의 README 안내에 따라 설치 및 실행 명령을 따라 합니다.",
-        "자세한 설정 옵션과 예제는 하단 '원문 보기'(https://github.com/obra/superpowers)에서 확인하세요."
+        "자세한 설정 옵션과 예제는 하단 '원문 보기'(https://github.com/msitarzewski/agency-agents)에서 확인하세요."
       ],
       "metrics": [
         {
           "label": "GitHub 스타",
-          "value": "⭐ 346.6k"
+          "value": "⭐ 179.5k"
         },
         {
           "label": "주요 언어",
@@ -170,22 +170,22 @@
         }
       ],
       "summary_lines": [
-        "효과적인 에이전트 기술 프레임워크 및 소프트웨어 개발 방법론.",
-        "현재 346,605개의 스타와 30,708개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
-        "관련 분야: ai, brainstorming, coding, obra."
+        "손끝에서 이용할 수 있는 완전한 AI 에이전시 - 프런트엔드 마법사부터 Reddit 커뮤니티 닌자까지, 기발한 인젝터부터 현실 체커까지.",
+        "각 상담원은 성격, 프로세스 및 입증된 결과물을 갖춘 전문 전문가입니다.",
+        "현재 179,539개의 스타와 29,336개의 포크를 기록 중인 오픈소스 프로젝트입니다."
       ],
-      "one_liner": "효과적인 에이전트 기술 프레임워크 및 소프트웨어 개발 방법론.",
+      "one_liner": "손끝에서 이용할 수 있는 완전한 AI 에이전시 - 프런트엔드 마법사부터 Reddit 커뮤니티 닌자까지, 기발한 인젝터부터 현실 체커까지.",
       "tags": [
         "MCP · 라이브러리"
       ],
       "importance": 3,
-      "published_at": "2027-01-01T09:50:39+09:00"
+      "published_at": "2027-01-02T07:06:52+09:00"
     },
     {
       "id": "github-6",
       "category": "github",
       "source": "GitHub 블로그",
-      "title": "코딩 에이전트, 자동화, Git 내부: 2026년 최고의 블로그 게시물",
+      "title": "코딩 에이전트, 자동화, Git 내부: 2026년 인기 블로그 게시물",
       "original_title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
       "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
       "image_url": "https://blog.github.com/media/blog/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/header.png",
@@ -196,11 +196,11 @@
       ],
       "metrics": [],
       "summary_lines": [
-        "GitHub 블로그 독자들이 에이전트를 구축하고 바쁜 업무를 자동화하기 위해 참고한 이야기를 다시 살펴보세요.",
+        "GitHub 블로그 독자들이 에이전트를 구축하고 업무를 자동화하기 위해 참고한 이야기를 다시 살펴보세요.",
         "동일한 저장소에서 여러 코딩 에이전트 작업을 제공할 때 다음과 같은 친숙한 질문을 들을 수 있습니다. 변경 사항을 어떻게 별도로 유지합니까?",
         "작업은 누가 확인하나요?"
       ],
-      "one_liner": "GitHub 블로그 독자들이 에이전트를 구축하고 바쁜 업무를 자동화하기 위해 참고한 이야기를 다시 살펴보세요.",
+      "one_liner": "GitHub 블로그 독자들이 에이전트를 구축하고 업무를 자동화하기 위해 참고한 이야기를 다시 살펴보세요.",
       "tags": [
         "GitHub 블로그"
       ],
@@ -232,34 +232,30 @@
       "id": "ainews-8",
       "category": "ainews",
       "source": "테크크런치 AI",
-      "title": "AI는 전문가도 이상하게 생각하는 수학을 내놓는다",
-      "original_title": "AI is coming up with math that even experts find strange",
-      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900",
-      "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요.",
-      "how_to_use": [
-        "ChatGPT 웹/앱 또는 OpenAI API 플랫폼(platform.openai.com)에 로그인합니다.",
-        "기사에서 소개된 새 기능이나 모델명을 선택해 바로 테스트해 볼 수 있습니다.",
-        "자세한 적용 방법과 요금은 하단 '원문 보기' 공식 안내를 참고하세요."
-      ],
+      "title": "소셜 미디어를 계속 사용하는 경우 피드에 대한 통제권을 다시 얻는 방법",
+      "original_title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2024/06/social-media-icons.jpg?resize=1200,798",
+      "easy_explain": "지금 AI 업계에서 가장 주목받는 핵심 흐름과 변화를 한눈에 짚어주는 소식이에요.",
+      "how_to_use": [],
       "metrics": [],
       "summary_lines": [
-        "New York Times의 새로운 기사에 따르면 OpenAI는 올 가을 AI 에이전트를 풀어 수학과 컴퓨터 과학 분야의 혁신을 모색했습니다.",
-        "현재 \"텐서 기하학\"이라고 불리는 두 가지의 혼합을 사용하여 그들은 종종 수학에서 가장 큰 미해결 문제로 묘사되는 리만 가설을 깨뜨렸습니다.",
-        "이 방법은 컴퓨터 칩 내부의 논리 회로에 관한 문제에 대한 AI의 작업에서 발전했습니다."
+        "수년 동안 거대 소셜 미디어 기업은 사용자가 피드에서 보는 내용을 통제했습니다.",
+        "사람들은 게시물과 같은 계정을 팔로우하거나 마음에 들지 않는 콘텐츠를 숨길 수 있었지만 추천 알고리즘은 그들에게 표시되는 내용을 제어했습니다.",
+        "이제 소셜 플랫폼은 사용자가 AI의 도움으로 알고리즘을 개인화할 수 있도록 함으로써 그 힘의 일부를 넘겨주고 있습니다."
       ],
-      "one_liner": "New York Times의 새로운 기사에 따르면 OpenAI는 올 가을 AI 에이전트를 풀어 수학과 컴퓨터 과학 분야의 혁신을 모색했습니다.",
+      "one_liner": "수년 동안 거대 소셜 미디어 기업은 사용자가 피드에서 보는 내용을 통제했습니다.",
       "tags": [
         "테크크런치 AI"
       ],
       "importance": 3,
-      "published_at": "2027-01-01T04:27:58+09:00"
+      "published_at": "2027-01-02T03:00:00+09:00"
     },
     {
       "id": "library-9",
       "category": "library",
       "source": "MCP · 라이브러리",
-      "title": "affaan-m/ECC — 에이전트 하네스 성능 최적화 시스템입니다. Claude Code, Codex, Opencode, Cursor 등을 위한 기술, 본능, 기억력, 보안 및 연구 우선 개발.",
+      "title": "affaan-m/ECC — 에이전트 하네스 성능 최적화 시스템입니다. Claude Code, Codex, Opencode, Cursor 등을 위한 기술, 본능, 기억, 보안 및 연구 우선 개발.",
       "original_title": "affaan-m/ECC — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "url": "https://github.com/affaan-m/ECC",
       "image_url": "https://opengraph.githubassets.com/1/affaan-m/ECC",
@@ -272,7 +268,7 @@
       "metrics": [
         {
           "label": "GitHub 스타",
-          "value": "⭐ 332.8k"
+          "value": "⭐ 333.2k"
         },
         {
           "label": "주요 언어",
@@ -281,15 +277,15 @@
       ],
       "summary_lines": [
         "에이전트 하네스 성능 최적화 시스템.",
-        "Claude Code, Codex, Opencode, Cursor 등을 위한 기술, 본능, 기억력, 보안 및 연구 우선 개발.",
-        "현재 332,752개의 스타와 48,404개의 포크를 기록 중인 오픈소스 프로젝트입니다."
+        "Claude Code, Codex, Opencode, Cursor 등을 위한 기술, 본능, 기억, 보안 및 연구 우선 개발.",
+        "현재 333,201개의 스타와 48,472개의 포크를 기록 중인 오픈소스 프로젝트입니다."
       ],
       "one_liner": "에이전트 하네스 성능 최적화 시스템.",
       "tags": [
         "MCP · 라이브러리"
       ],
       "importance": 3,
-      "published_at": "2026-12-31T17:57:08+09:00"
+      "published_at": "2027-01-01T23:37:42+09:00"
     },
     {
       "id": "github-10",
@@ -308,7 +304,7 @@
       "metrics": [
         {
           "label": "GitHub 스타",
-          "value": "⭐ 12.5k"
+          "value": "⭐ 12.6k"
         },
         {
           "label": "주요 언어",
@@ -325,7 +321,7 @@
         "GitHub 급상승"
       ],
       "importance": 3,
-      "published_at": "2026-12-31T20:09:58+09:00"
+      "published_at": "2027-01-02T06:51:11+09:00"
     },
     {
       "id": "tech-11",
@@ -340,7 +336,7 @@
       "metrics": [],
       "summary_lines": [
         "2026년부터 60개의 주요 Google 출시 소식을 월 단위로 확인하세요.",
-        "전체 타임라인에서 새로운 기능을 확인하세요."
+        "전체 타임라인에서 새로운 내용을 확인하세요."
       ],
       "one_liner": "2026년부터 60개의 주요 Google 출시 소식을 월 단위로 확인하세요.",
       "tags": [
@@ -364,35 +360,35 @@
       ],
       "metrics": [],
       "summary_lines": [
-        "2026년 12월 30일 GitHub 업데이트",
+        "2026년 12월 31일 GitHub 업데이트",
         ":마지막 자식]:mb-0\">",
         "핵심요약: ARD(Agentic Resource Discovery) 1.0 및 OKF(Open Knowledge Format)는 에이전트에게 데이터를 찾고 사용하는 표준 방법을 제공합니다."
       ],
-      "one_liner": "2026년 12월 30일 GitHub 업데이트",
+      "one_liner": "2026년 12월 31일 GitHub 업데이트",
       "tags": [
         "허깅페이스"
       ],
       "importance": 3,
-      "published_at": "2026-12-30T09:00:00+09:00"
+      "published_at": "2026-12-31T09:00:00+09:00"
     },
     {
       "id": "library-13",
       "category": "library",
       "source": "MCP · 라이브러리",
-      "title": "msitarzewski/agency-agents — 손끝에서 실행되는 완전한 AI 에이전시 - 프런트엔드 마법사부터 Reddit 커뮤니티 닌자까지, 기발한 인젝터부터 현실 체커까지. 각 상담원은 개성, 프로세스 및 검증된 결과물을 갖춘 전문 전문가입니다.",
-      "original_title": "msitarzewski/agency-agents — A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
-      "url": "https://github.com/msitarzewski/agency-agents",
-      "image_url": "https://opengraph.githubassets.com/1/msitarzewski/agency-agents",
+      "title": "obra/superpowers — 작동하는 에이전트 기술 프레임워크 및 소프트웨어 개발 방법론입니다.",
+      "original_title": "obra/superpowers — An agentic skills framework & software development methodology that works.",
+      "url": "https://github.com/obra/superpowers",
+      "image_url": "https://opengraph.githubassets.com/1/obra/superpowers",
       "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요. 오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요.",
       "how_to_use": [
-        "저장소 복제: `git clone https://github.com/msitarzewski/agency-agents.git`",
+        "저장소 복제: `git clone https://github.com/obra/superpowers.git`",
         "GitHub 저장소의 README 안내에 따라 설치 및 실행 명령을 따라 합니다.",
-        "자세한 설정 옵션과 예제는 하단 '원문 보기'(https://github.com/msitarzewski/agency-agents)에서 확인하세요."
+        "자세한 설정 옵션과 예제는 하단 '원문 보기'(https://github.com/obra/superpowers)에서 확인하세요."
       ],
       "metrics": [
         {
           "label": "GitHub 스타",
-          "value": "⭐ 179.3k"
+          "value": "⭐ 347.0k"
         },
         {
           "label": "주요 언어",
@@ -400,16 +396,16 @@
         }
       ],
       "summary_lines": [
-        "손끝에서 이용할 수 있는 완전한 AI 에이전시 - 프런트엔드 마법사부터 Reddit 커뮤니티 닌자까지, 기발한 인젝터부터 현실 체커까지.",
-        "각 상담원은 개성, 프로세스 및 검증된 결과물을 갖춘 전문 전문가입니다.",
-        "현재 179,318개의 스타와 29,298개의 포크를 기록 중인 오픈소스 프로젝트입니다."
+        "효과적인 에이전트 기술 프레임워크 및 소프트웨어 개발 방법론.",
+        "현재 347,031개의 스타와 30,755개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
+        "관련 분야: ai, brainstorming, coding, obra."
       ],
-      "one_liner": "손끝에서 이용할 수 있는 완전한 AI 에이전시 - 프런트엔드 마법사부터 Reddit 커뮤니티 닌자까지, 기발한 인젝터부터 현실 체커까지.",
+      "one_liner": "효과적인 에이전트 기술 프레임워크 및 소프트웨어 개발 방법론.",
       "tags": [
         "MCP · 라이브러리"
       ],
       "importance": 3,
-      "published_at": "2026-12-29T23:52:43+09:00"
+      "published_at": "2027-01-01T09:50:39+09:00"
     },
     {
       "id": "github-14",
@@ -428,7 +424,7 @@
       "summary_lines": [
         "bcrypt의 공동 제작자는 캐나다에서 암호화폐 코드 작성, 해커톤의 탄생, Google 세이프 브라우징, AI 에이전트 보안, 사이버 보안 EDM 및 위조에 대해 이야기합니다.",
         "국경 너머에서 암호화 코드 작성",
-        "2026년 4월, Anthropic은 자사의 Mythos 모델이 보안 중심의 오픈 소스 운영 체제인 OpenBSD에서 심각한 취약점을 발견했다고 발표했습니다."
+        "2026년 4월, Anthropic은 자사의 Mythos 모델이 보안 중심 오픈 소스 운영 체제인 OpenBSD에서 심각한 취약점을 발견했다고 발표했습니다."
       ],
       "one_liner": "bcrypt의 공동 제작자는 캐나다에서 암호화폐 코드 작성, 해커톤의 탄생, Google 세이프 브라우징, AI 에이전트 보안, 사이버 보안 EDM 및 위조에 대해 이야기합니다.",
       "tags": [
@@ -500,7 +496,7 @@
       "metrics": [
         {
           "label": "GitHub 스타",
-          "value": "⭐ 363.7k"
+          "value": "⭐ 365.0k"
         },
         {
           "label": "주요 언어",
@@ -510,7 +506,7 @@
       "summary_lines": [
         "실제 엔지니어를 위한 기술.",
         "내 .agents 디렉토리에서 바로.",
-        "현재 363,695개의 스타와 30,755개의 포크를 기록 중인 오픈소스 프로젝트입니다."
+        "현재 364,976개의 스타와 30,858개의 포크를 기록 중인 오픈소스 프로젝트입니다."
       ],
       "one_liner": "실제 엔지니어를 위한 기술.",
       "tags": [
@@ -523,83 +519,85 @@
       "id": "github-18",
       "category": "github",
       "source": "GitHub 급상승",
-      "title": "walidboulanouar/freefall — OpenAI Skydive에 대한 최고의 오픈 소스 대안입니다. 말하면 딸깍 소리가납니다. 모든 모델에서 작동하는 macOS용 음성 + 화면 에이전트입니다.",
-      "original_title": "walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "url": "https://github.com/walidboulanouar/freefall",
-      "image_url": "https://opengraph.githubassets.com/1/walidboulanouar/freefall",
-      "easy_explain": "AI 에이전트는 질문에만 답하는 챗봇을 넘어, 스스로 계획을 세우고 여러 작업을 끝까지 대신 처리하는 AI 비서예요. 오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요.",
+      "title": "fursonek/smooth — Rust로 작성된 Windows 11용 바, 홈 패널, 시작 및 창 전환기",
+      "original_title": "fursonek/smooth — A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "url": "https://github.com/fursonek/smooth",
+      "image_url": "https://opengraph.githubassets.com/1/fursonek/smooth",
+      "easy_explain": "오픈소스는 누구나 무료로 코드를 열어보고, 내 프로젝트에 가져다 쓰거나 함께 발전시킬 수 있게 공개한 프로그램이에요.",
       "how_to_use": [
-        "저장소 복제: `git clone https://github.com/walidboulanouar/freefall.git`",
-        "폴더로 이동 후 가상환경에서 `pip install -r requirements.txt` 또는 `uv sync`로 패키지를 설치합니다.",
-        "자세한 설정 옵션과 예제는 하단 '원문 보기'(https://github.com/walidboulanouar/freefall)에서 확인하세요."
+        "저장소 복제: `git clone https://github.com/fursonek/smooth.git`",
+        "GitHub 릴리즈(Releases) 페이지에서 내 운영체제용 실행 파일을 내려받거나 소스에서 빌드합니다.",
+        "자세한 설정 옵션과 예제는 하단 '원문 보기'(https://github.com/fursonek/smooth)에서 확인하세요."
       ],
       "metrics": [
         {
           "label": "GitHub 스타",
-          "value": "⭐ 48.3k"
+          "value": "⭐ 15.6k"
         },
         {
           "label": "주요 언어",
-          "value": "Python"
+          "value": "Rust"
         }
       ],
       "summary_lines": [
-        "OpenAI Skydive에 대한 최고의 오픈 소스 대안입니다.",
-        "모든 모델에서 작동하는 macOS용 음성 + 화면 에이전트입니다.",
-        "현재 48,337개의 스타와 7,869개의 포크를 기록 중인 오픈소스 프로젝트입니다."
+        "Rust로 작성된 Windows 11용 바, 홈 패널, 시작 및 창 전환기",
+        "현재 15,560개의 스타와 1,686개의 포크를 기록 중인 오픈소스 프로젝트입니다."
       ],
-      "one_liner": "OpenAI Skydive에 대한 최고의 오픈 소스 대안입니다.",
+      "one_liner": "Rust로 작성된 Windows 11용 바, 홈 패널, 시작 및 창 전환기",
       "tags": [
         "GitHub 급상승"
       ],
       "importance": 3,
-      "published_at": "2026-12-31T02:25:09+09:00"
+      "published_at": "2027-01-02T05:32:32+09:00"
     },
     {
       "id": "tech-19",
       "category": "tech",
       "source": "긱뉴스",
-      "title": "Show GN: 등불길 - 목록 대신 지도를 그려 주는 메모 앱",
-      "original_title": "Show GN: 등불길 - 목록 대신 지도를 그려 주는 메모 앱",
-      "url": "https://news.hada.io/topic?id=40116&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "image_url": "https://social.news.hada.io/topic/40116/pf7fdb1c707a7a554386e85104085c4f",
+      "title": "사이버펑크 35mm 필름으로 찍은 충칭",
+      "original_title": "사이버펑크 35mm 필름으로 찍은 충칭",
+      "url": "https://news.hada.io/topic?id=40169&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "image_url": "https://social.news.hada.io/topic/40169/p84869c888d20f0798807f95f3d59076",
       "easy_explain": "긱뉴스에서 공개한 최신 AI·개발 기술 동향으로, 앞으로 서비스와 개발 환경이 어떻게 바뀌는지 보여줘요.",
       "how_to_use": [],
       "metrics": [],
       "summary_lines": [
-        "기존 메모앱들과 조금 다른 방식으로 메모를 기록하고 싶어 기록이 쌓이는 지도가 그려지는 형태의 앱을 만들어 봤습니다.",
-        "로그인 없이 사용가능하며, 데이터는 개인 기기에만 저장됩니다.",
-        "사용한 그림을 메트로폴리탄 미술관 공개판화를 사용했습니다."
+        "사이버펑크 35mm 필름으로 찍은 충칭"
       ],
-      "one_liner": "기존 메모앱들과 조금 다른 방식으로 메모를 기록하고 싶어 기록이 쌓이는 지도가 그려지는 형태의 앱을 만들어 봤습니다.",
+      "one_liner": "사이버펑크 35mm 필름으로 찍은 충칭",
       "tags": [
         "긱뉴스"
       ],
       "importance": 3,
-      "published_at": "2027-01-01T11:16:45+09:00"
+      "published_at": "2027-01-02T09:31:20+09:00"
     },
     {
       "id": "ainews-20",
       "category": "ainews",
       "source": "AI타임스",
-      "title": "앤트로픽, 이번엔 외부 업체에 클로드 대화 제목 전송...건강 상담까지 포함",
-      "original_title": "앤트로픽, 이번엔 외부 업체에 클로드 대화 제목 전송...건강 상담까지 포함",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=219082",
-      "image_url": "https://cdn.aitimes.com/news/photo/202701/219082_223924_2711.jpg",
+      "title": "앤트로픽, 잇단 개인정보 수집 사고 사과...전면 감사 착수",
+      "original_title": "앤트로픽, 잇단 개인정보 수집 사고 사과...전면 감사 착수",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219114",
+      "image_url": "https://cdn.aitimes.com/news/photo/202701/219114_223976_2425.jpg",
       "easy_explain": "AI 모델은 방대한 글·이미지·코드를 학습해 사람처럼 이해하고 만들어내는 인공지능 두뇌를 말해요.",
       "how_to_use": [],
-      "metrics": [],
-      "summary_lines": [
-        "앤트로픽이 '클로드' 데스크톱 앱에서 사용자의 비공개 대화 제목과 기기 정보 등을 외부 업체에 전송한 사실이 드러났다.",
-        "최근 중단한 비공개 기기 정보 수집 기능과는 별개로, 개인 건강 상담처럼 민감한 정보까지 전달됐으며 기업 고객도 추적 대상에서 제외되지 않은 것으로 조사됐다.",
-        "AI 연구원 데이비드 벨라미는 31일(현지시간) 깃허브 를 통해 맥OS용 클로드 데스크톱 앱이 사기 및 부정 이용 방지 서비스 업체 시프트(Sift)에 사용자 정보를 전송한 기록을 공개했다."
+      "metrics": [
+        {
+          "label": "기간이",
+          "value": "6개월"
+        }
       ],
-      "one_liner": "앤트로픽이 '클로드' 데스크톱 앱에서 사용자의 비공개 대화 제목과 기기 정보 등을 외부 업체에 전송한 사실이 드러났다.",
+      "summary_lines": [
+        "앤트로픽이 최근 잇따라 발생한 '클로드'의 개인정보 수집 및 외부 업체 전송 사고에 대해 공식 사과하고 전면 감사에 착수했다.",
+        "외부 업체에 사용자 정보를 전달한 기간이 2년6개월에 달하며, 일부 스마트폰 이용자의 위치 정보까지 전송한 사실도 인정했다.",
+        "라훌 파틸 앤트로픽 최고기술책임자(CTO)는 31일(현지시간) X를 통해 \"사용자 개인정보 보호와 부정 이용 방지 시스템을 검토하는 과정에서 몇가지 잘못을 발견했다\"라며 \"엔지니어링 책임자로서 이를 무겁게 받아들이며 직접 사과하고 싶다\"라고 밝혔다."
+      ],
+      "one_liner": "앤트로픽이 최근 잇따라 발생한 '클로드'의 개인정보 수집 및 외부 업체 전송 사고에 대해 공식 사과하고 전면 감사에 착수했다.",
       "tags": [
         "AI타임스"
       ],
       "importance": 3,
-      "published_at": "2027-01-01T20:46:26+09:00"
+      "published_at": "2027-01-02T19:46:14+09:00"
     },
     {
       "id": "library-21",
@@ -618,7 +616,7 @@
       "metrics": [
         {
           "label": "GitHub 스타",
-          "value": "⭐ 214.1k"
+          "value": "⭐ 214.3k"
         },
         {
           "label": "주요 언어",
@@ -627,7 +625,7 @@
       ],
       "summary_lines": [
         "상담원 기술을 위한 공개 저장소",
-        "현재 214,077개의 스타와 24,987개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
+        "현재 214,318개의 스타와 25,008개의 포크를 기록 중인 오픈소스 프로젝트입니다.",
         "관련 분야: agent-skills."
       ],
       "one_liner": "상담원 기술을 위한 공개 저장소",
@@ -664,7 +662,7 @@
       "id": "tech-23",
       "category": "tech",
       "source": "AWS AI/ML",
-      "title": "이제 Amazon SageMaker HyperPod 클러스터에서 Amazon SageMaker 최적화된 생성 AI 추론 권장 사항을 사용할 수 있습니다.",
+      "title": "이제 Amazon SageMaker HyperPod 클러스터에서 Amazon SageMaker 최적화 Generative AI 추론 권장 사항을 사용할 수 있습니다.",
       "original_title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
       "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
       "image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/24/ML-22347-featured-image-1121x630.png",
